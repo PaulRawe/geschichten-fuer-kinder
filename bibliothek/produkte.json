@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-12",
+ "stand": "2026-11-26",
  "themen": [
   {
    "key": "gefuehle",
@@ -236,6 +236,114 @@
    "etsy": null,
    "seite": "/buecher/der-kuemmerer-funke/",
    "bild": "/bilder/produkte/kdp-014.jpg"
+  },
+  {
+   "id": "kdp-049",
+   "typ": "buch",
+   "titel": "Mathe Klasse 1 – einfach erklärt – Übungsheft Grundschule mit Lösungen und Elternseiten",
+   "kurz": "45 Arbeitsblätter in drei Stufen, alle Lösungen und zu jedem Thema eine Elternseite: Zahlen bis 20, Plus und Minus, Zehnerübergang, Formen und Geld",
+   "alter": "6–7",
+   "reihe": "Lernolotl – einfach erklärt",
+   "band": "1",
+   "hauptthema": "schule-lernen",
+   "themen": [
+    "schule-lernen"
+   ],
+   "amazon": "https://www.amazon.de/dp/B0HRKHJDX2",
+   "asin": "B0HRKHJDX2",
+   "etsy": null,
+   "seite": "/buecher/einfach-erklaert/#mathe-1",
+   "bild": "/bilder/produkte/kdp-049.jpg"
+  },
+  {
+   "id": "kdp-050",
+   "typ": "buch",
+   "titel": "Mathe Klasse 2 – einfach erklärt – Übungsheft Grundschule mit Lösungen und Elternseiten",
+   "kurz": "45 Arbeitsblätter in drei Stufen, alle Lösungen und zu jedem Thema eine Elternseite: Zahlen bis 100, Einmaleins, Uhr, Geld und Längen",
+   "alter": "7–8",
+   "reihe": "Lernolotl – einfach erklärt",
+   "band": "2",
+   "hauptthema": "schule-lernen",
+   "themen": [
+    "schule-lernen"
+   ],
+   "amazon": "https://www.amazon.de/dp/B0HRKWNJ56",
+   "asin": "B0HRKWNJ56",
+   "etsy": null,
+   "seite": "/buecher/einfach-erklaert/#mathe-2",
+   "bild": "/bilder/produkte/kdp-050.jpg"
+  },
+  {
+   "id": "kdp-051",
+   "typ": "buch",
+   "titel": "Mathe Klasse 3 – einfach erklärt – Übungsheft Grundschule mit Lösungen und Elternseiten",
+   "kurz": "45 Arbeitsblätter in drei Stufen, alle Lösungen und zu jedem Thema eine Elternseite: Zahlen bis 1000, schriftliches Rechnen, Einmaleins und Größen",
+   "alter": "8–9",
+   "reihe": "Lernolotl – einfach erklärt",
+   "band": "3",
+   "hauptthema": "schule-lernen",
+   "themen": [
+    "schule-lernen"
+   ],
+   "amazon": "https://www.amazon.de/dp/B0HRTT3KXH",
+   "asin": "B0HRTT3KXH",
+   "etsy": null,
+   "seite": "/buecher/einfach-erklaert/#mathe-3",
+   "bild": "/bilder/produkte/kdp-051.jpg"
+  },
+  {
+   "id": "kdp-052",
+   "typ": "buch",
+   "titel": "Mathe Klasse 4 – einfach erklärt – Übungsheft Grundschule mit Lösungen und Elternseiten",
+   "kurz": "45 Arbeitsblätter in drei Stufen, alle Lösungen und zu jedem Thema eine Elternseite: Zahlen bis zur Million, schriftlich multiplizieren und dividieren, Größen und Geometrie",
+   "alter": "9–10",
+   "reihe": "Lernolotl – einfach erklärt",
+   "band": "4",
+   "hauptthema": "schule-lernen",
+   "themen": [
+    "schule-lernen"
+   ],
+   "amazon": "https://www.amazon.de/dp/B0HRTNT2BR",
+   "asin": "B0HRTNT2BR",
+   "etsy": null,
+   "seite": "/buecher/einfach-erklaert/#mathe-4",
+   "bild": "/bilder/produkte/kdp-052.jpg"
+  },
+  {
+   "id": "kdp-053",
+   "typ": "buch",
+   "titel": "Deutsch Klasse 1 – einfach erklärt – Übungsheft Grundschule mit Lösungen und Elternseiten",
+   "kurz": "30 Arbeitsblätter in drei Stufen, alle Lösungen und zu jedem Thema eine Elternseite: Buchstaben, Anlaute, Silben, erstes Lesen und Schreiben",
+   "alter": "6–7",
+   "reihe": "Lernolotl – einfach erklärt",
+   "band": "5",
+   "hauptthema": "schule-lernen",
+   "themen": [
+    "schule-lernen"
+   ],
+   "amazon": "https://www.amazon.de/dp/B0HSXWQSQ5",
+   "asin": "B0HSXWQSQ5",
+   "etsy": null,
+   "seite": "/buecher/einfach-erklaert/#deutsch-1",
+   "bild": "/bilder/produkte/kdp-053.jpg"
+  },
+  {
+   "id": "kdp-054",
+   "typ": "buch",
+   "titel": "Deutsch Klasse 2 – einfach erklärt – Übungsheft Grundschule mit Lösungen und Elternseiten",
+   "kurz": "45 Arbeitsblätter in drei Stufen, alle Lösungen und zu jedem Thema eine Elternseite: Wortarten, Rechtschreibung, ie, ck und tz, Lesen und Verstehen",
+   "alter": "7–8",
+   "reihe": "Lernolotl – einfach erklärt",
+   "band": "6",
+   "hauptthema": "schule-lernen",
+   "themen": [
+    "schule-lernen"
+   ],
+   "amazon": "https://www.amazon.de/dp/B0HSPH7P5Z",
+   "asin": "B0HSPH7P5Z",
+   "etsy": null,
+   "seite": "/buecher/einfach-erklaert/#deutsch-2",
+   "bild": "/bilder/produkte/kdp-054.jpg"
   },
   {
    "id": "kdp-015",

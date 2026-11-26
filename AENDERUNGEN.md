@@ -1,3 +1,20 @@
+# Elternbereich, Übungshefte „einfach erklärt“, Kontaktdaten — 26.11.2026
+
+Dateien zum Drüberkopieren und Committen (GitHub: „Add file → Upload files“, Ordner einfach hineinziehen):
+
+- `index.html`: neuer Kasten **„Für Eltern“** direkt unter dem Kopfbereich (Elternbereich im Creator, Mein Lernzimmer,
+  Hilfen für Zuhause, Übungshefte), Menüpunkt „Für Eltern“; alle Hinweise auf die „Testphase“ entfernt; Fußzeile mit Link
+  zu den Übungsheften.
+- `buecher/einfach-erklaert/index.html` (neu): Reihenseite „Lernolotl – einfach erklärt“ mit Vorteilen, allen erschienenen
+  Heften (Mathe 1–4, Deutsch 1–2) und „Demnächst“ (Deutsch 3–4, Englisch 3–4).
+- `buecher/mathe-einfach-erklaert/index.html` (neu): leitet den alten Link (…#klasse-N) auf die neue Seite um.
+- `buecher/index.html`: neuer Abschnitt mit den Übungsheften.
+- `bibliothek/produkte.json`: kdp-049 bis kdp-054 (Thema „Schule & Lernen“); die Themenseiten baut der Workflow
+  „Bibliothek-Themenseiten neu bauen“ selbst nach (liegen hier aber schon fertig bei).
+- Bilder: `bilder/buecher/einfach-erklaert/*.webp` (Cover), `bilder/produkte/kdp-049.jpg` … `kdp-054.jpg`.
+- Kontakt: E-Mail überall `kontakt@lernolotl.de` (Datenschutz, Cookie-Richtlinie, Lernolotl-Kontakt); Telefon im Impressum
+  (zweiter schneller Kontaktweg nach § 5 DDG).
+
 # Etsy-Abgleich: gelöschte Listings automatisch entfernen — November 2026
 
 Dateien zum Drüberkopieren und Committen:
