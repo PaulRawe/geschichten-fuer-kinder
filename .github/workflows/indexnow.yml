@@ -1,0 +1,44 @@
+# IndexNow (28.11.2026, Reichweite): Nach jedem Hochladen werden neue und geänderte Seiten sofort an
+# Bing, Yandex, Seznam & Co. gemeldet (Bing gibt sie an Copilot, DuckDuckGo, Ecosia, Yahoo weiter).
+# Von Hand: Reiter „Actions“ → „IndexNow melden“ → „Run workflow“ → Häkchen „alle“ = alle Seiten aus der Sitemap.
+name: IndexNow melden
+
+on:
+  push:
+    branches: [main]
+    paths: ["**.html", "sitemap*.xml"]
+  workflow_dispatch:
+    inputs:
+      alle:
+        description: "Alle Seiten aus der Sitemap melden (höchstens 1x im Monat)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  melden:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Warten, bis GitHub Pages die neue Fassung ausliefert
+        run: sleep 120
+      - name: Melden
+        env:
+          VORHER: ${{ github.event.before }}
+          NACHHER: ${{ github.sha }}
+          ALLE: ${{ github.event_name == 'workflow_dispatch' && inputs.alle }}
+        run: |
+          HOST="$(tr -d ' \r\n' < CNAME)"
+          if [ "$ALLE" = "true" ]; then
+            python .github/indexnow/indexnow.py --host "$HOST" --alle
+          else
+            python .github/indexnow/indexnow.py --host "$HOST" --vorher "$VORHER" --nachher "$NACHHER"
+          fi
