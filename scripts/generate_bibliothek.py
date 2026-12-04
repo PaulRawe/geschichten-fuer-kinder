@@ -119,6 +119,8 @@ def karte_produkt(p):
     if p.get("amazon"):
         knoepfe += ('<a class="btn amazon" href="%s" target="_blank" rel="noopener sponsored">'
                     'Bei Amazon ansehen</a>' % esc(p["amazon"]))
+    if p.get("leseprobe"):   # 04.12.2026: Leseprobe-Seite im Lernolotl Creator (/uebungshefte/…)
+        knoepfe += '<a class="btn lesen" href="%s">Leseprobe ansehen</a>' % esc(p["leseprobe"])
     if p.get("etsy"):
         knoepfe += ('<a class="btn etsy" href="%s" target="_blank" rel="noopener sponsored">'
                     'Auf Etsy ansehen</a>' % esc(p["etsy"]))
