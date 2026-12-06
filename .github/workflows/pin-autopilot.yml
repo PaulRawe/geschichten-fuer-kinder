@@ -1,0 +1,39 @@
+# Pin-Autopilot (06.12.2026, Reichweite): Jeden Morgen werden die Pins des Tages aus pins/plan.json
+# in die Pinterest-Listen pins/feed-<pinnwand>.xml gestellt. Pinterest holt sie dort selbst ab.
+# Von Hand: Reiter „Actions“ → „Pin-Autopilot“ → „Run workflow“.
+name: Pin-Autopilot
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lernolotl-site-writes
+  cancel-in-progress: false
+
+jobs:
+  feeds:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pins des Tages freigeben
+        run: python3 scripts/pin_feed.py
+      - name: Commit & Push
+        run: |
+          git config user.name "GitHub Actions"
+          git config user.email "github-actions@github.com"
+          git add pins/feed-*.xml
+          if git diff --staged --quiet; then
+            echo "Heute keine neuen Pins."
+            exit 0
+          fi
+          git commit -m "Pin-Autopilot: Pins des Tages freigegeben"
+          git pull --rebase origin main
+          git push origin main
