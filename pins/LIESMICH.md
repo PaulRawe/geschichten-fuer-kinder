@@ -16,3 +16,11 @@
 - Schulhefte verlinken auf creator.lernolotl.de/uebungshefte/…, Bilderbücher auf lernolotl.de/buecher/….
 - Dafür gibt es eine 22. Pinnwand: „Bilderbücher über Gefühle und Familienalltag“
   → Feed `https://www.lernolotl.de/pins/feed-bilderbuecher-gefuehle-familienalltag.xml`.
+
+## Aufräumen (damit die Website nicht vollläuft)
+
+- Jeden Morgen löscht `scripts/pin_aufraeumen.py` die Bilder aller Pins, deren Datum mehr als 30 Tage zurückliegt.
+  Pinterest hat sie dann längst übernommen und speichert die Bilder selbst – die Pins bei Pinterest bleiben.
+- Der Text dieser Pins wandert aus `plan.json` nach `erledigt.json` (Nachweis, was wann gepinnt wurde).
+- Pro Pinnwand bleibt immer der neueste Pin stehen, damit keine Liste leer wird.
+- Frist ändern: `FRIST_TAGE` oben in `scripts/pin_aufraeumen.py`.

@@ -1,5 +1,7 @@
 # Pin-Autopilot (06.12.2026, Reichweite): Jeden Morgen werden die Pins des Tages aus pins/plan.json
 # in die Pinterest-Listen pins/feed-<pinnwand>.xml gestellt. Pinterest holt sie dort selbst ab.
+# Außerdem räumt er auf: Bilder von Pins, die älter als 30 Tage sind, werden gelöscht
+# (Pinterest hat dann längst eine eigene Kopie), der Text wandert nach pins/erledigt.json.
 # Von Hand: Reiter „Actions“ → „Pin-Autopilot“ → „Run workflow“.
 name: Pin-Autopilot
 
@@ -23,13 +25,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Alte Pins aufräumen (älter als 30 Tage)
+        run: python3 scripts/pin_aufraeumen.py
       - name: Pins des Tages freigeben
         run: python3 scripts/pin_feed.py
       - name: Commit & Push
         run: |
           git config user.name "GitHub Actions"
           git config user.email "github-actions@github.com"
-          git add pins/feed-*.xml
+          git add -A pins/
           if git diff --staged --quiet; then
             echo "Heute keine neuen Pins."
             exit 0
