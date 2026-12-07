@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Lernolotl – Bilderbücher über Gefühle und Familienalltag</title>
+<link>https://www.lernolotl.de/</link>
+<description>Pins von Lernolotl für die Pinnwand Bilderbücher über Gefühle und Familienalltag</description>
+<language>de-de</language>
+<atom:link href="https://www.lernolotl.de/pins/feed-bilderbuecher-gefuehle-familienalltag.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Der Ruhe-Same – Bilderbuch übers Einschlafen ohne Druck</title>
+<link>https://www.lernolotl.de/buecher/der-ruhe-same/</link>
+<description>„Bleibst du noch?“ – wenn abends immer jemand dableiben muss. Der Ruhe-Same erzählt aus Timos Sicht vom Einschlafen und zeigt: Niemand ist schuld. Ein Bilderbuch für Kinder von 3–8 Jahren über Einschlafen, Geborgenheit und Zeit für die ganze Familie – mit Ruhe-Same-Tafel und ausführlichem Elternteil.
+
+#Bilderbuch #Einschlafen #Schlafen #Elternalltag #Lernolotl</description>
+<guid isPermaLink="false">lernolotl-pin-BU01</guid>
+<pubDate>Mon, 07 Dec 2026 07:00:00 +0100</pubDate>
+<enclosure url="https://www.lernolotl.de/pins/bilder/BU01.jpg" length="203743" type="image/jpeg"/>
+<media:content url="https://www.lernolotl.de/pins/bilder/BU01.jpg" medium="image" type="image/jpeg"/>
+</item>
+</channel>
+</rss>
