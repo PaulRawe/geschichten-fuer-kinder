@@ -34,6 +34,7 @@ Der Lernolotl ist ein freundlicher, pastellgrüner Axolotl mit runder Brille. Di
 - [Lernolotl Creator](https://creator.lernolotl.de/): Arbeitsblätter für Klasse 1–4 mit Lösung, in drei Stufen
 - [Was lernt mein Kind in der Grundschule?](https://creator.lernolotl.de/fuer/eltern/was-lernt-mein-kind/): Themen je Klasse und Fach, mit Tipps für Eltern
 - [Kostenlose Arbeitsblätter](https://creator.lernolotl.de/arbeitsblaetter/): Beispielblätter mit Lösung als PDF, ohne Anmeldung
+- [Feste und Jahreszeiten](https://creator.lernolotl.de/arbeitsblaetter/feste-und-jahreszeiten/): Arbeitsblätter und Ideen zu Ostern, Fasching, Herbst, Advent und mehr
 
 ## Optional
 
