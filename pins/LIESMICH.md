@@ -24,3 +24,4 @@
 - Der Text dieser Pins wandert aus `plan.json` nach `erledigt.json` (Nachweis, was wann gepinnt wurde).
 - Pro Pinnwand bleibt immer der neueste Pin stehen, damit keine Liste leer wird.
 - Frist ändern: `FRIST_TAGE` oben in `scripts/pin_aufraeumen.py`.
+- `quellen/` – große Cover (aus den KDP-Cover-PDFs), aus denen die Buch-Pins gebaut werden. Werden nicht automatisch gelöscht.

@@ -248,7 +248,7 @@ def mitte_themen(leinwand, pin, oben):
     runde_box(d, karte, 28, WEISS)
     abzeichen(leinwand, pin["abzeichen"], karte[2] - 30, karte[1] - 26)
     f_vor = schrift(800, 30)
-    d.text((karte[0] + 48, karte[1] + 52), "Diese Themen kommen dran:", font=f_vor, fill=GRUEN, anchor="lt")
+    d.text((karte[0] + 48, karte[1] + 52), pin.get("vorspann", "Diese Themen kommen dran:"), font=f_vor, fill=GRUEN, anchor="lt")
     f_thema = schrift(900, 40)
     y = karte[1] + 120
     zeilen_h = (karte[3] - 150 - y) / len(pin["themen"])
@@ -272,7 +272,7 @@ def mitte_themen(leinwand, pin, oben):
     ax = karte[0] + 48
     d.line((ax, pfeil_y, ax + 26, pfeil_y), fill=GRUEN, width=5)
     d.polygon([(ax + 22, pfeil_y - 10), (ax + 36, pfeil_y), (ax + 22, pfeil_y + 10)], fill=GRUEN)
-    d.text((ax + 50, pfeil_y), "Zu jedem Thema: Elternseite + Übungsblätter",
+    d.text((ax + 50, pfeil_y), pin.get("hinweis", "Zu jedem Thema: Elternseite + Übungsblätter"),
            font=schrift(800, 29), fill=GRUEN, anchor="lm")
     chip_reihe(leinwand, pin["chips"], unten_chips)
 
