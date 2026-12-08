@@ -174,8 +174,9 @@ def kopf(leinwand, pin):
     d = ImageDraw.Draw(leinwand)
     # Zeile "für Eltern · [Marke]"
     f_klein = schrift(700, 30)
-    d.text((56, 52), "für Eltern ·", font=f_klein, fill=HELL, anchor="lm")
-    x = 56 + breite(d, "für Eltern ·", f_klein) + 14
+    fuer = pin.get("fuer", "für Eltern") + " ·"   # Feld "fuer" in buch_pins.json, z. B. "für Lehrkräfte"
+    d.text((56, 52), fuer, font=f_klein, fill=HELL, anchor="lm")
+    x = 56 + breite(d, fuer, f_klein) + 14
     f_marke = schrift(800, 26)
     mb = breite(d, pin["marke"], f_marke) + 32
     runde_box(d, (x, 32, x + mb, 72), 20, WEISS)

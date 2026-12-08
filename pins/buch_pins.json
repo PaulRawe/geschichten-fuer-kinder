@@ -804,6 +804,158 @@
    "beschreibung": "Ob ein Kind gut in der Schule ankommt, hängt nicht nur an Buchstaben. Das Lernolotl Schulstarter-Heft übt in 7 Lernbereichen: Grobmotorik, Feinmotorik, visuelle Wahrnehmung, Zahlen und Mengen, Sprache und Laute, Gefühle und Soziales sowie Schulvorbereitung im Alltag. Jede Seite zeigt leichtere und schwerere Varianten – auch für Kinder mit ADHS, Autismus oder sensorischen Besonderheiten.",
    "hashtags": "#Schulreife #ADHS #Autismus #Vorschule #Lernolotl",
    "link": "https://www.lernolotl.de/buecher/schulstarter-heft/"
+  },
+  {
+   "id": "BU33",
+   "art": "cover",
+   "fuss": "schule",
+   "datum": "2026-12-10",
+   "feed": "englisch-grundschule-ueben-zu-hause",
+   "pinnwand": "Englisch Grundschule – üben zu Hause",
+   "marke": "Lernolotl Übungsheft",
+   "kopf": "Englisch Klasse 3 – zu Hause üben",
+   "unter": "auch wenn dein Englisch eingerostet ist",
+   "bild": "bilder/buecher/einfach-erklaert/englisch-3.webp",
+   "abzeichen": "Leseprobe online",
+   "chips": [
+    "45 Arbeitsblätter",
+    "alle Lösungen",
+    "Elternseiten"
+   ],
+   "titel": "Englisch Klasse 3 üben – Übungsheft mit Elternseiten",
+   "beschreibung": "Englisch Klasse 3 zu Hause üben – du musst selbst kein Englisch können. 15 Themen von Colours und Numbers über Pets und Food bis Christmas. Zu jedem Thema erklärt dir eine Elternseite, wie du dein Kind begleitest, dazu drei Blätter (leicht, mittel, schwer). 45 Arbeitsblätter, alle Lösungen hinten im Heft. Auf der Buchseite kannst du ins Heft schauen.",
+   "hashtags": "#Englisch #EnglischKlasse3 #Grundschule #LernenZuHause #Lernolotl",
+   "link": "https://creator.lernolotl.de/uebungshefte/englisch-klasse-3-einfach-erklaert/"
+  },
+  {
+   "id": "BU34",
+   "art": "cover",
+   "fuss": "schule",
+   "datum": "2026-12-11",
+   "feed": "daz-unterrichtsmaterial-grundschule",
+   "pinnwand": "DaZ Unterrichtsmaterial Grundschule",
+   "marke": "Lernolotl DaZ-Heft",
+   "kopf": "Deutsch lernen mit Bildern",
+   "unter": "DaZ-Heft: die ersten deutschen Wörter",
+   "bild": "bilder/buecher/daz-1/cover.webp",
+   "abzeichen": "mit Unterrichtslizenz",
+   "chips": [
+    "45 Arbeitsblätter",
+    "der · die · das",
+    "alle Lösungen"
+   ],
+   "titel": "DaZ-Übungsheft: Deutsch lernen mit Bildern – erste Wörter",
+   "beschreibung": "Für Willkommens-, Vorbereitungs- und Regelklassen: 15 Themen mit 45 Übungsblättern in drei Stufen. Jedes Wort mit Bild, Artikel und Mehrzahl, Artikel-Zeichen für der, die, das – auch im Schwarzweißdruck gut zu erkennen. Alle Lösungen im Heft. Mit Unterrichtslizenz: Lehrkräfte dürfen die Blätter für ihre feste Lerngruppe kopieren. Leseprobe auf der Buchseite.",
+   "hashtags": "#DaZ #DeutschAlsZweitsprache #Willkommensklasse #Grundschule #Lernolotl",
+   "link": "https://creator.lernolotl.de/uebungshefte/daz-deutsch-lernen-mit-bildern-band-1/",
+   "fuer": "für Lehrkräfte"
+  },
+  {
+   "id": "BU35",
+   "art": "einblick",
+   "fuss": "schule",
+   "datum": "2026-12-17",
+   "feed": "englisch-grundschule-ueben-zu-hause",
+   "pinnwand": "Englisch Grundschule – üben zu Hause",
+   "marke": "Lernolotl Übungsheft",
+   "kopf": "Englisch üben ohne Stress",
+   "unter": "ein Blick ins Heft „Englisch Klasse 3“",
+   "seiten": [
+    "bilder/buecher/einfach-erklaert/englisch-3-elternseite.webp",
+    "bilder/buecher/einfach-erklaert/englisch-3-blatt.webp"
+   ],
+   "abzeichen": "Blick ins Heft",
+   "chips": [
+    "Elternseite",
+    "3 Stufen",
+    "mit Lösungen"
+   ],
+   "titel": "Englisch Klasse 3: Elternseite und Übungsblatt – Blick ins Heft",
+   "beschreibung": "So sieht es im Heft aus: Links die Elternseite zum Thema „Pets – Haustiere“ – worum es geht, wie du es erklärst, typische Stolpersteine und Spielideen ohne Arbeitsblatt. Rechts das leichte Übungsblatt dazu. Für jedes der 15 Themen gibt es das genauso, dazu mittel und schwer und alle Lösungen.",
+   "hashtags": "#Englisch #EnglischKlasse3 #EnglischLernen #Grundschule #Lernolotl",
+   "link": "https://creator.lernolotl.de/uebungshefte/englisch-klasse-3-einfach-erklaert/"
+  },
+  {
+   "id": "BU36",
+   "art": "einblick",
+   "fuss": "schule",
+   "datum": "2026-12-19",
+   "feed": "deutsch-lernen-zu-hause-daz-fuer-familien",
+   "pinnwand": "Deutsch lernen zu Hause – DaZ für Familien",
+   "marke": "Lernolotl DaZ-Heft",
+   "kopf": "Erste deutsche Wörter mit Bild",
+   "unter": "ein Blick ins DaZ-Heft",
+   "seiten": [
+    "bilder/buecher/daz-1/wortspeicher.webp",
+    "bilder/buecher/daz-1/blatt.webp"
+   ],
+   "abzeichen": "Blick ins Heft",
+   "chips": [
+    "Wortspeicher",
+    "der · die · das",
+    "einfache Sprache"
+   ],
+   "titel": "Deutsch lernen mit Bildern: Wortspeicher und Übungsblatt – Blick ins Heft",
+   "beschreibung": "Zu jedem Thema gibt es zuerst einen Wortspeicher: jedes Wort mit Bild, Artikel und Mehrzahl. Zeig auf ein Bild, sag das Wort, dein Kind spricht nach. Danach kommen drei Übungsblätter. Die Elternseiten sind in einfacher Sprache geschrieben. Hier siehst du das Thema „Tiere“.",
+   "hashtags": "#DaZ #DeutschLernen #DeutschAlsZweitsprache #LernenZuHause #Lernolotl",
+   "link": "https://creator.lernolotl.de/uebungshefte/daz-deutsch-lernen-mit-bildern-band-1/"
+  },
+  {
+   "id": "BU37",
+   "art": "themen",
+   "fuss": "schule",
+   "datum": "2026-12-28",
+   "feed": "englisch-grundschule-ueben-zu-hause",
+   "pinnwand": "Englisch Grundschule – üben zu Hause",
+   "marke": "Lernolotl Übungsheft",
+   "kopf": "Englisch Klasse 3: Was kommt dran?",
+   "unter": "die wichtigsten Themen im Überblick",
+   "bild": "bilder/buecher/einfach-erklaert/englisch-3.webp",
+   "abzeichen": "Klasse 3",
+   "themen": [
+    "Colours und Numbers",
+    "School things und Family",
+    "Pets, Zoo und Farm",
+    "Food, Weather, Clothes"
+   ],
+   "chips": [
+    "Elternseiten",
+    "3 Stufen",
+    "mit Lösungen"
+   ],
+   "titel": "Was lernt mein Kind in Englisch Klasse 3? Die wichtigsten Themen",
+   "beschreibung": "Was kommt in Englisch Klasse 3 dran? Begrüßen und Gefühle, Farben, Zahlen, Schulsachen, Familie, Körper, Kleidung, Spielsachen, Haustiere, Zoo- und Bauernhoftiere, Essen, Wetter, Halloween und Christmas. Im Übungsheft „Englisch Klasse 3 – einfach erklärt“ gibt es zu jedem Thema eine Elternseite und Übungsblätter mit Lösung.",
+   "hashtags": "#EnglischKlasse3 #EnglischGrundschule #Vokabeln #Grundschule #Lernolotl",
+   "link": "https://creator.lernolotl.de/uebungshefte/englisch-klasse-3-einfach-erklaert/"
+  },
+  {
+   "id": "BU38",
+   "art": "themen",
+   "fuss": "schule",
+   "datum": "2027-01-04",
+   "feed": "daz-unterrichtsmaterial-grundschule",
+   "pinnwand": "DaZ Unterrichtsmaterial Grundschule",
+   "marke": "Lernolotl DaZ-Heft",
+   "kopf": "DaZ: die ersten 15 Themen",
+   "unter": "Wortschatz mit Bildern für den Anfang",
+   "bild": "bilder/buecher/daz-1/cover.webp",
+   "abzeichen": "DaZ Band 1",
+   "themen": [
+    "Schule, Körper, Kleidung",
+    "Essen, Zuhause, Tiere",
+    "Wetter, Unterwegs, Feste",
+    "der, die, das und Mehrzahl"
+   ],
+   "chips": [
+    "45 Blätter",
+    "mit Bildern",
+    "Unterrichtslizenz"
+   ],
+   "titel": "DaZ Grundschule: die ersten 15 Wortschatz-Themen mit Bildern",
+   "beschreibung": "Womit fängt man im DaZ-Unterricht an? Im Heft „Deutsch lernen mit Bildern“: In der Schule, Mein Körper, Kleidung, Essen und Trinken, Zuhause, Menschen, Spielzeug, Tiere, Natur, Wetter und Jahreszeiten, Unterwegs, Feste feiern, dazu der/die/das, Einzahl und Mehrzahl und erste Verben. Je Thema drei Stufen, alle Lösungen im Heft.",
+   "hashtags": "#DaZ #DaZMaterial #Willkommensklasse #Wortschatz #Lernolotl",
+   "link": "https://creator.lernolotl.de/uebungshefte/daz-deutsch-lernen-mit-bildern-band-1/",
+   "fuer": "für Lehrkräfte"
   }
  ]
 }
