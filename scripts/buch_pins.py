@@ -316,7 +316,7 @@ def main():
         pfad = os.path.join(ZIEL, pin["id"] + ".jpg")
         bild.save(pfad, "JPEG", quality=86, optimize=True, progressive=True)
         eintrag = {k: pin.get(k) for k in PLAN_FELDER}
-        eintrag["gruppe"] = "buecher"
+        eintrag["gruppe"] = pin.get("gruppe", "buecher")   # Saison-Pins: "saison"
         eintrag["bild"] = pfad.replace(os.sep, "/")
         assert len(eintrag["titel"]) <= 100, pin["id"] + ": Titel zu lang"
         neue.append(eintrag)

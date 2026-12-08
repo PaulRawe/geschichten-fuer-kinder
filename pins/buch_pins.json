@@ -1,5 +1,5 @@
 {
- "_info": "Buch-Pins fuer den Pin-Autopilot. Bilder baut scripts/buch_pins.py, die Termine stehen danach in pins/plan.json (IDs BU..). Nur Buecher, die schon bei Amazon erschienen sind.",
+ "_info": "Buch-Pins fuer den Pin-Autopilot. Bilder baut scripts/buch_pins.py, die Termine stehen danach in pins/plan.json (IDs BU..). Nur Buecher, die schon bei Amazon erschienen sind. Saison-Pins (IDs SA..) nutzen denselben Baukasten: gruppe \"saison\", Fusszeile \"creator\", Bilder in bilder/saison/.",
  "fusszeilen": {
   "schule": {
    "spruch": [
@@ -36,6 +36,15 @@
    "zeile": "50 Aufgaben · 7 Lernbereiche",
    "adresse": "lernolotl.de/buecher",
    "figur": "lernolotl-waving.png"
+  },
+  "creator": {
+   "spruch": [
+    "Jedes Blatt",
+    "mit Lösung."
+   ],
+   "zeile": "kostenlos · Klasse 1–4 · eigenes Kopfbild",
+   "adresse": "creator.lernolotl.de",
+   "figur": "lernolotl-happy.png"
   }
  },
  "pins": [
@@ -956,6 +965,247 @@
    "hashtags": "#DaZ #DaZMaterial #Willkommensklasse #Wortschatz #Lernolotl",
    "link": "https://creator.lernolotl.de/uebungshefte/daz-deutsch-lernen-mit-bildern-band-1/",
    "fuer": "für Lehrkräfte"
+  },
+  {
+   "id": "SA01",
+   "gruppe": "saison",
+   "art": "einblick",
+   "fuss": "creator",
+   "datum": "2026-12-13",
+   "feed": "klassentiere-und-klassenmaskottchen-arbeitsblaetter",
+   "pinnwand": "Klassentiere & Klassenmaskottchen – Arbeitsblätter",
+   "marke": "Lernolotl Creator",
+   "fuer": "für Klasse 1–4",
+   "kopf": "Winter-Arbeitsblätter",
+   "unter": "Schneeflocke oder Pinguin im Kopf",
+   "seiten": [
+    "bilder/saison/schneeflocke-plus-bis-10.webp",
+    "bilder/saison/pinguin-einmaleins-klasse-2.webp"
+   ],
+   "abzeichen": "kostenlos",
+   "chips": [
+    "Klasse 1–4",
+    "mit Lösung",
+    "Mathe · Deutsch · Englisch"
+   ],
+   "titel": "Winter-Arbeitsblätter Grundschule – kostenlos mit Lösung",
+   "beschreibung": "Arbeitsblätter zum Winter für Klasse 1–4: Wetter, Jahreszeiten, Vögel im Winter und Englisch (Clothes) – kostenlos mit Lösung. Dazu Ideen für Klasse und Zuhause, ein Wortspeicher und der Trick, wie jedes Blatt aus dem Lernolotl Creator mit Schneeflocke oder Pinguin im Kopf winterlich aussieht.",
+   "hashtags": "#Winter #Arbeitsblätter #Grundschule #Sachunterricht #Lernolotl",
+   "link": "https://creator.lernolotl.de/arbeitsblaetter/feste-und-jahreszeiten/winter/"
+  },
+  {
+   "id": "SA02",
+   "gruppe": "saison",
+   "art": "themen",
+   "fuss": "creator",
+   "datum": "2027-01-10",
+   "feed": "lernen-zu-hause-tipps-fuer-grundschuleltern",
+   "pinnwand": "Lernen zu Hause – Tipps für Grundschuleltern",
+   "marke": "Lernolotl Creator",
+   "fuer": "für Klasse 1–4",
+   "kopf": "Winter: Ideen für zu Hause",
+   "unter": "kurz, draußen, ohne Stress",
+   "bild": "bilder/saison/schneeflocke-plus-bis-10.webp",
+   "abzeichen": "Winter",
+   "vorspann": "So lernt dein Kind im Winter mit:",
+   "themen": [
+    "Spuren im Schnee suchen",
+    "Thermometer ablesen",
+    "Winterwörter nach ABC ordnen",
+    "Lieber 10 Minuten als eine Stunde"
+   ],
+   "chips": [
+    "kostenlose Blätter",
+    "mit Lösung",
+    "Wortspeicher"
+   ],
+   "titel": "Lernen im Winter: 4 einfache Ideen für Grundschulkinder zu Hause",
+   "beschreibung": "Lernen im Winter ohne Stress: beim Spaziergang Spuren suchen, morgens und mittags das Thermometer ablesen, Winterwörter sammeln und nach dem ABC ordnen – und an dunklen Nachmittagen lieber kurz üben. Dazu kostenlose Winter-Arbeitsblätter mit Lösung für Klasse 1–4.",
+   "hashtags": "#LernenZuHause #Winter #Grundschule #Elterntipps #Lernolotl",
+   "link": "https://creator.lernolotl.de/arbeitsblaetter/feste-und-jahreszeiten/winter/",
+   "hinweis": "Dazu: kostenlose Blätter mit Lösung"
+  },
+  {
+   "id": "SA03",
+   "gruppe": "saison",
+   "art": "einblick",
+   "fuss": "creator",
+   "datum": "2027-01-07",
+   "feed": "klassentiere-und-klassenmaskottchen-arbeitsblaetter",
+   "pinnwand": "Klassentiere & Klassenmaskottchen – Arbeitsblätter",
+   "marke": "Lernolotl Creator",
+   "fuer": "für Klasse 1–4",
+   "kopf": "Fasching-Arbeitsblätter",
+   "unter": "Krone oder Einhorn im Kopf",
+   "seiten": [
+    "bilder/saison/krone-minus-bis-10.webp",
+    "bilder/saison/einhorn-silben-klatschen.webp"
+   ],
+   "abzeichen": "kostenlos",
+   "chips": [
+    "Klasse 1–4",
+    "mit Lösung",
+    "Reime · Symmetrie"
+   ],
+   "titel": "Fasching Arbeitsblätter Grundschule – Karneval kostenlos mit Lösung",
+   "beschreibung": "Fasching und Karneval in der Grundschule: kostenlose Blätter zu Symmetrie, Reimen, Adjektiven, zusammengesetzten Nomen und Englisch (Clothes) – alle mit Lösung. Dazu Ideen für Klasse und Zuhause und ein Wortspeicher. So bekommt jedes Blatt aus dem Lernolotl Creator eine Krone oder ein Einhorn im Kopf.",
+   "hashtags": "#Fasching #Karneval #Arbeitsblätter #Grundschule #Lernolotl",
+   "link": "https://creator.lernolotl.de/arbeitsblaetter/feste-und-jahreszeiten/fasching/"
+  },
+  {
+   "id": "SA04",
+   "gruppe": "saison",
+   "art": "themen",
+   "fuss": "creator",
+   "datum": "2027-01-17",
+   "feed": "klassenfuehrung-und-organisation-grundschule",
+   "pinnwand": "Klassenführung & Organisation – Grundschule",
+   "marke": "Lernolotl Creator",
+   "fuer": "für Klasse 1–4",
+   "kopf": "Fasching in der Klasse",
+   "unter": "4 Ideen mit Lerneffekt",
+   "bild": "bilder/saison/krone-minus-bis-10.webp",
+   "abzeichen": "Fasching",
+   "vorspann": "Diese Ideen passen zur närrischen Zeit:",
+   "themen": [
+    "Masken und Symmetrie",
+    "Kostüme mit Adjektiven",
+    "Fasching + Umzug = ?",
+    "„I’m a pirate.“ auf Englisch"
+   ],
+   "chips": [
+    "kostenlose Blätter",
+    "mit Lösung",
+    "Wortspeicher"
+   ],
+   "titel": "Fasching in der Grundschule: 4 Unterrichtsideen mit Lerneffekt",
+   "beschreibung": "Fasching in der Grundschule mit Lerneffekt: halbe Masken malen und vom Partnerkind symmetrisch ergänzen lassen, Kostüme mit Adjektiven beschreiben, zusammengesetzte Nomen bilden (Fasching + Umzug = der Faschingsumzug) und Kostüme auf Englisch vorstellen. Dazu kostenlose Arbeitsblätter mit Lösung.",
+   "hashtags": "#Fasching #Karneval #Unterrichtsideen #Grundschule #Lernolotl",
+   "link": "https://creator.lernolotl.de/arbeitsblaetter/feste-und-jahreszeiten/fasching/",
+   "hinweis": "Dazu: kostenlose Blätter mit Lösung"
+  },
+  {
+   "id": "SA05",
+   "gruppe": "saison",
+   "art": "themen",
+   "fuss": "creator",
+   "datum": "2027-01-27",
+   "feed": "lernen-zu-hause-tipps-fuer-grundschuleltern",
+   "pinnwand": "Lernen zu Hause – Tipps für Grundschuleltern",
+   "marke": "Lernolotl Creator",
+   "fuer": "für Klasse 1–4",
+   "kopf": "Fasching zu Hause",
+   "unter": "Reime, Konfetti, Kostüm planen",
+   "bild": "bilder/saison/einhorn-silben-klatschen.webp",
+   "abzeichen": "Fasching",
+   "vorspann": "So lernt dein Kind ganz nebenbei:",
+   "themen": [
+    "Kostüm planen und Liste schreiben",
+    "Reime erfinden: Hut – gut",
+    "Konfetti in Zehnern zählen",
+    "Vom Umzug erzählen"
+   ],
+   "chips": [
+    "kostenlose Blätter",
+    "mit Lösung",
+    "Klasse 1–4"
+   ],
+   "titel": "Fasching zu Hause: 4 Ideen, wie Grundschulkinder nebenbei lernen",
+   "beschreibung": "Fasching zu Hause: Kostüm planen und eine Einkaufsliste schreiben, Reime erfinden (Clown – braun, Hut – gut), Konfetti zählen und in Zehnerhäufchen legen, nach dem Umzug erzählen lassen. Dazu kostenlose Faschings-Arbeitsblätter mit Lösung.",
+   "hashtags": "#Fasching #LernenZuHause #Grundschule #Elterntipps #Lernolotl",
+   "link": "https://creator.lernolotl.de/arbeitsblaetter/feste-und-jahreszeiten/fasching/",
+   "hinweis": "Dazu: kostenlose Blätter mit Lösung"
+  },
+  {
+   "id": "SA06",
+   "gruppe": "saison",
+   "art": "einblick",
+   "fuss": "creator",
+   "datum": "2027-02-15",
+   "feed": "klassentiere-und-klassenmaskottchen-arbeitsblaetter",
+   "pinnwand": "Klassentiere & Klassenmaskottchen – Arbeitsblätter",
+   "marke": "Lernolotl Creator",
+   "fuer": "für Klasse 1–4",
+   "kopf": "Oster-Arbeitsblätter",
+   "unter": "Hase oder Küken im Kopf",
+   "seiten": [
+    "bilder/saison/hase-rechnen-bis-20-zehneruebergang.webp",
+    "bilder/saison/kueken-englisch-farben.webp"
+   ],
+   "abzeichen": "kostenlos",
+   "chips": [
+    "Klasse 1–4",
+    "mit Lösung",
+    "Mathe · Englisch · Kresse"
+   ],
+   "titel": "Ostern Arbeitsblätter Grundschule – kostenlos mit Lösung",
+   "beschreibung": "Ostern in der Grundschule: kostenlose Blätter zu Easter auf Englisch, Verdoppeln und Halbieren, Zahlen zerlegen, Rechengeschichten und Kresse – alle mit Lösung. Dazu Ideen für Klasse und Zuhause und ein Wortspeicher. So bekommt jedes Blatt aus dem Lernolotl Creator einen Hasen oder ein Küken im Kopf.",
+   "hashtags": "#Ostern #Arbeitsblätter #Grundschule #Osterhase #Lernolotl",
+   "link": "https://creator.lernolotl.de/arbeitsblaetter/feste-und-jahreszeiten/ostern/"
+  },
+  {
+   "id": "SA07",
+   "gruppe": "saison",
+   "art": "themen",
+   "fuss": "creator",
+   "datum": "2027-02-26",
+   "feed": "klassenfuehrung-und-organisation-grundschule",
+   "pinnwand": "Klassenführung & Organisation – Grundschule",
+   "marke": "Lernolotl Creator",
+   "fuer": "für Klasse 1–4",
+   "kopf": "Ostern in der Klasse",
+   "unter": "4 Ideen mit Lerneffekt",
+   "bild": "bilder/saison/hase-rechnen-bis-20-zehneruebergang.webp",
+   "abzeichen": "Ostern",
+   "vorspann": "Diese Ideen passen zu Ostern:",
+   "themen": [
+    "Eierkarton-Mathe",
+    "Kresse im Eierbecher",
+    "Osterhase, Osternest …",
+    "Easter: egg, bunny, basket"
+   ],
+   "chips": [
+    "kostenlose Blätter",
+    "mit Lösung",
+    "Wortspeicher"
+   ],
+   "titel": "Ostern in der Grundschule: 4 Unterrichtsideen mit Lerneffekt",
+   "beschreibung": "Ostern in der Grundschule: Eierkarton-Mathe mit 6 oder 10 Plätzen (verdoppeln, halbieren, zerlegen), Kresse im Eierbecher säen und messen, zusammengesetzte Nomen sammeln und Easter auf Englisch. Dazu kostenlose Oster-Arbeitsblätter mit Lösung.",
+   "hashtags": "#Ostern #Unterrichtsideen #Grundschule #Kresse #Lernolotl",
+   "link": "https://creator.lernolotl.de/arbeitsblaetter/feste-und-jahreszeiten/ostern/",
+   "hinweis": "Dazu: kostenlose Blätter mit Lösung"
+  },
+  {
+   "id": "SA08",
+   "gruppe": "saison",
+   "art": "themen",
+   "fuss": "creator",
+   "datum": "2027-03-09",
+   "feed": "lernen-zu-hause-tipps-fuer-grundschuleltern",
+   "pinnwand": "Lernen zu Hause – Tipps für Grundschuleltern",
+   "marke": "Lernolotl Creator",
+   "fuer": "für Klasse 1–4",
+   "kopf": "Ostern zu Hause",
+   "unter": "Eier zählen, Muster beschreiben",
+   "bild": "bilder/saison/kueken-englisch-farben.webp",
+   "abzeichen": "Ostern",
+   "vorspann": "So lernt dein Kind ganz nebenbei:",
+   "themen": [
+    "Ostereier suchen und zählen",
+    "Muster beschreiben",
+    "Eine Ostergeschichte schreiben",
+    "10 Minuten am Tag reichen"
+   ],
+   "chips": [
+    "kostenlose Blätter",
+    "mit Lösung",
+    "Klasse 1–4"
+   ],
+   "titel": "Ostern zu Hause: 4 Ideen, wie Grundschulkinder nebenbei lernen",
+   "beschreibung": "Ostern zu Hause: Ostereier suchen und danach zählen – wie viele sind es zusammen? Eier bemalen und die Muster beschreiben (gestreift, gepunktet, kariert), eine kleine Ostergeschichte schreiben und in den Ferien kurz üben. Dazu kostenlose Oster-Arbeitsblätter mit Lösung.",
+   "hashtags": "#Ostern #LernenZuHause #Osterferien #Grundschule #Lernolotl",
+   "link": "https://creator.lernolotl.de/arbeitsblaetter/feste-und-jahreszeiten/ostern/",
+   "hinweis": "Dazu: kostenlose Blätter mit Lösung"
   }
  ]
 }
