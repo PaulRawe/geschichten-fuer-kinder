@@ -5,6 +5,7 @@
 (function () {
     // Zähler sofort starten – nicht erst nach „Verstanden“ (GoatCounter ist cookielos, keine Einwilligung nötig).
     loadGoatCounter();
+    klicksZaehlen();
     const consent = localStorage.getItem('cookieConsent');
     if (!consent) {
         showBanner();
@@ -83,6 +84,54 @@ function loadGoatCounter() {
     document.head.appendChild(s);
     window.goatcounterLoaded = true;
     console.log('✓ GoatCounter geladen (anonym)');
+}
+
+/* =====================
+   Klickzählung (seit 11.12.2026)
+   Zählt anonym, WELCHER Link oder Knopf angeklickt wurde – als GoatCounter-Ereignis „klick:<Ziel>“,
+   z. B. klick:creator.lernolotl.de/fuer/vorschule/ oder klick:amazon.de/dp/…
+   Nie Eingaben, nie Suchzusätze (?…), nie E-Mail-Adressen/Telefonnummern.
+   Nicht in den Lernspielen (/spiele/) – dort zählt das Spiel nur Start/Ende einer Runde.
+   Beschrieben in datenschutz.html (Abschnitt 4) und cookie-richtlinie.html (3.2).
+   ===================== */
+function klicksZaehlen() {
+    if (window.lernolotlKlicks) return;
+    window.lernolotlKlicks = true;
+    if (location.pathname.indexOf('/spiele/') === 0) return;
+
+    function kurz(t, n) { return (t || '').replace(/\s+/g, ' ').trim().slice(0, n); }
+
+    function ziel(el) {
+        if (el.tagName === 'A' && el.getAttribute('href')) {
+            let u;
+            try { u = new URL(el.href, location.href); } catch (x) { return ''; }
+            if (u.protocol === 'mailto:') return 'mail';
+            if (u.protocol === 'tel:') return 'telefon';
+            if (u.protocol !== 'http:' && u.protocol !== 'https:') return '';
+            if (u.host === location.host) {
+                return u.pathname + (u.pathname === location.pathname && u.hash ? u.hash : '');
+            }
+            return u.host.replace(/^www\./, '') + u.pathname;
+        }
+        const name = el.getAttribute('aria-label') || el.getAttribute('title') || el.textContent;
+        return 'knopf:' + (kurz(name, 50) || 'ohne-text');
+    }
+
+    document.addEventListener('click', function (e) {
+        const el = e.target && e.target.closest ? e.target.closest('a, button, summary, [role=button]') : null;
+        if (!el) return;
+        const z = ziel(el);
+        if (!z) return;
+        const gc = window.goatcounter;
+        if (!gc || typeof gc.count !== 'function') return;
+        try {
+            gc.count({
+                path: 'klick:' + z.slice(0, 180),
+                title: 'Klick auf ' + location.pathname + ': ' + (kurz(el.textContent, 60) || z),
+                event: true
+            });
+        } catch (x) { /* Zählen darf nie etwas kaputt machen */ }
+    }, true);
 }
 
 /* =====================

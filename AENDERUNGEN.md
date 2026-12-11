@@ -1,3 +1,13 @@
+# Klickzählung mit GoatCounter — 11.12.2026
+
+- `cookies.js`: zählt jetzt zusätzlich anonym, **welcher** Link oder Knopf angeklickt wird (GoatCounter-Ereignis „klick:<Ziel>“,
+  z. B. `klick:creator.lernolotl.de/fuer/vorschule/` oder `klick:amazon.de/dp/…`). Ohne Eingaben, ohne `?…`-Zusätze, ohne
+  E-Mail-Adressen/Telefonnummern; nicht in den Lernspielen (/spiele/).
+- Zähler jetzt auch auf `datenschutz.html`, `impressum.html`, `kontakt.html`, `cookie-richtlinie.html`, `lernolotl/kontakt.html`
+  (die übrigen Seiten ohne `cookies.js` sind nur Weiterleitungen).
+- `datenschutz.html` (Abschnitt 4) und `cookie-richtlinie.html` (3.2): Klickzählung beschrieben, Stand Dezember 2026.
+- Gleiches auf creator.lernolotl.de (`Landingpage/zaehler.js`, Präfix „creator-klick:“).
+
 # Elternbereich, Übungshefte „einfach erklärt“, Kontaktdaten — 26.11.2026
 
 Dateien zum Drüberkopieren und Committen (GitHub: „Add file → Upload files“, Ordner einfach hineinziehen):
