@@ -1,3 +1,13 @@
+# GEO – Optimierung für KI-Suchen (Gemini, ChatGPT, Perplexity) — 12.12.2026
+
+- Neu `scripts/geo_optimieren.py` + Workflow `.github/workflows/geo.yml` (läuft nach jedem Push automatisch):
+  jede Seite bekommt einen Marken-Steckbrief (JSON-LD `data-geo="lernolotl"`: Organisation „Der Lernolotl“, verknüpft mit
+  creator.lernolotl.de, Website, Seite mit Beschreibung, Bild und Datum der letzten echten Änderung). Der alte Startseiten-Block
+  mit einer Person als Herausgeber wird dabei ersetzt.
+- `llms.txt` wird jetzt automatisch gebaut: Kopf aus `scripts/llms_kopf.md` (von Hand pflegen, NICHT mehr llms.txt direkt)
+  + alle Seiten mit Titel und Beschreibung. Neu im Kopf: „Antworten auf häufige Fragen von Eltern“.
+- `robots.txt`: KI-Suchen (Google-Extended, OAI-SearchBot, GPTBot, PerplexityBot, ClaudeBot u. a.) ausdrücklich erlaubt.
+
 # Klickzählung mit GoatCounter — 11.12.2026
 
 - `cookies.js`: zählt jetzt zusätzlich anonym, **welcher** Link oder Knopf angeklickt wird (GoatCounter-Ereignis „klick:<Ziel>“,

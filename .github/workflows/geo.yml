@@ -1,0 +1,40 @@
+name: GEO – KI-Suchen (Steckbrief + llms.txt)
+
+# 12.12.2026: Nach jedem Push bekommt jede Seite den Marken-Steckbrief für KI-Suchen (JSON-LD mit Datum der letzten
+# echten Änderung) und llms.txt wird mit allen Seiten neu gebaut. Paul muss nichts tun.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lernolotl-site-writes
+  cancel-in-progress: false
+
+jobs:
+  geo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository auschecken (volle Historie für Git-Daten)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Steckbrief und llms.txt erzeugen
+        run: python3 scripts/geo_optimieren.py
+
+      - name: Commit & Push
+        run: |
+          git config user.name "GitHub Actions"
+          git config user.email "github-actions@github.com"
+          git add -A -- '*.html' llms.txt
+          if git diff --staged --quiet; then
+            echo "Keine Änderungen."
+            exit 0
+          fi
+          git commit -m "GEO: Steckbrief für KI-Suchen und llms.txt automatisch aktualisiert"
+          git pull --rebase origin main
+          git push origin main
