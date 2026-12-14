@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-26",
+ "stand": "2026-12-14",
  "themen": [
   {
    "key": "gefuehle",
@@ -350,6 +350,46 @@
    "seite": "/buecher/einfach-erklaert/#deutsch-2",
    "bild": "/bilder/produkte/kdp-054.jpg",
    "leseprobe": "https://creator.lernolotl.de/uebungshefte/deutsch-klasse-2-einfach-erklaert/?utm_source=lernolotl.de"
+  },
+  {
+   "id": "kdp-055",
+   "typ": "buch",
+   "titel": "Mathe Klasse 1 mit klarer Struktur – Üben und begleiten Schritt für Schritt (bei ADHS, Autismus oder Konzentrationsschwierigkeiten)",
+   "kurz": "75 kleine, immer gleich aufgebaute Schritte zu den wichtigsten Stellen von Klasse 1 – höchstens 6 Aufgaben pro Seite und eine Anleitung für Erwachsene auf jeder Seite",
+   "alter": "6–8",
+   "reihe": "Lernolotl – mit klarer Struktur",
+   "band": "",
+   "hauptthema": "schule-lernen",
+   "themen": [
+    "schule-lernen",
+    "autismus-adhs"
+   ],
+   "amazon": "https://www.amazon.de/dp/B0HW28XZ86",
+   "asin": "B0HW28XZ86",
+   "etsy": null,
+   "seite": "/buecher/#mathe-1-klare-struktur",
+   "bild": "/bilder/produkte/kdp-055.jpg",
+   "leseprobe": "https://creator.lernolotl.de/uebungshefte/mathe-klasse-1-mit-klarer-struktur/?utm_source=lernolotl.de"
+  },
+  {
+   "id": "kdp-056",
+   "typ": "buch",
+   "titel": "Lesen und Schreiben Klasse 1 mit klarer Struktur – Üben und begleiten Schritt für Schritt (bei ADHS, Autismus oder Konzentrationsschwierigkeiten)",
+   "kurz": "66 kleine, immer gleich aufgebaute Schritte vom Hören über die Buchstaben bis zu ersten Sätzen – nur Wörter mit schon bekannten Buchstaben und eine Anleitung für Erwachsene auf jeder Seite",
+   "alter": "6–8",
+   "reihe": "Lernolotl – mit klarer Struktur",
+   "band": "",
+   "hauptthema": "schule-lernen",
+   "themen": [
+    "schule-lernen",
+    "autismus-adhs"
+   ],
+   "amazon": "https://www.amazon.de/dp/B0HW21HDR2",
+   "asin": "B0HW21HDR2",
+   "etsy": null,
+   "seite": "/buecher/#lesen-1-klare-struktur",
+   "bild": "/bilder/produkte/kdp-056.jpg",
+   "leseprobe": "https://creator.lernolotl.de/uebungshefte/lesen-schreiben-klasse-1-mit-klarer-struktur/?utm_source=lernolotl.de"
   },
   {
    "id": "kdp-015",

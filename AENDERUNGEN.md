@@ -1,3 +1,10 @@
+# Bücher „mit klarer Struktur“ verlinkt — 14.12.2026
+
+- Erschienen: „Mathe Klasse 1 mit klarer Struktur“ (B0HW28XZ86) und „Lesen und Schreiben Klasse 1 mit klarer Struktur“ (B0HW21HDR2).
+- `buecher/index.html`: neuer Abschnitt `#klare-struktur` (Cover in `bilder/buecher/klare-struktur/`, Amazon, Leseprobe im Creator, reizarme Blätter).
+- `bibliothek/produkte.json`: kdp-055 / kdp-056 (Themen schule-lernen + autismus-adhs; Bilder `bilder/produkte/kdp-055.jpg`, `kdp-056.jpg`) – Bibliothek-Seiten baut der Workflow.
+- `index.html`: Eltern-Kasten verlinkt die Reihe.
+
 # GEO – Optimierung für KI-Suchen (Gemini, ChatGPT, Perplexity) — 12.12.2026
 
 - Neu `scripts/geo_optimieren.py` + Workflow `.github/workflows/geo.yml` (läuft nach jedem Push automatisch):
