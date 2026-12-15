@@ -60,7 +60,7 @@ jobs:
               REPLACEMENT="${REPLACEMENTS[$NAME]}"
 
               # Zeilennummern + Treffer zählen (case-sensitive, ganzes Wort)
-              MATCHES=$(grep -nw "$NAME" "$FILE" 2>/dev/null || true)
+              MATCHES=$(grep -nE "\b${NAME}s?\b" "$FILE" 2>/dev/null || true)
 
               if [ -n "$MATCHES" ]; then
                 COUNT=$(echo "$MATCHES" | wc -l)
@@ -70,7 +70,7 @@ jobs:
 
                 if [ "$DRY_RUN" = "false" ]; then
                   # Exakte Wort-Ersetzung, case-sensitive
-                  sed -i "s/\b$NAME\b/$REPLACEMENT/g" "$FILE"
+                  sed -i -E "s/\b${NAME}(s?)\b/${REPLACEMENT}\1/g" "$FILE"
                 fi
               fi
             done

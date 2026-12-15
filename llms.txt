@@ -98,35 +98,35 @@ Der Lernolotl ist ein freundlicher, pastellgrüner Axolotl mit runder Brille. Di
 - [Emma und der Wolkenzauberer - Märchen](https://www.lernolotl.de/emma-wolkenzauberer.html): Emma und der Wolkenzauberer - Ein magisches Märchen über Mut, Kreativität und Abenteuer
 - [Emma und die mutige Frage](https://www.lernolotl.de/mut3.html): Emma und die mutige Frage - Eine Geschichte über Mut und Selbstvertrauen
 - [Episode 1: Alex und das Flüstergras - Alex' große kleine Welt](https://www.lernolotl.de/as1e1.html): Alex und das Flüstergras - Alex
-- [Episode 1: Der geheimnisvolle Funken - Lena und die Wunderwelt](https://www.lernolotl.de/johannas-wunderwelt-episode1.html): Der geheimnisvolle Funken - Lena und die Wunderwelt, Staffel 1 Episode 1
+- [Episode 1: Der geheimnisvolle Funken - Lena und die Wunderwelt](https://www.lernolotl.de/lenas-wunderwelt-episode1.html): Der geheimnisvolle Funken - Lena und die Wunderwelt, Staffel 1 Episode 1
 - [Episode 1: Die geheimnisvolle Pyramide - Willi, der Wurm](https://www.lernolotl.de/willis1e1.html): Die geheimnisvolle Pyramide - Willi, der Wurm, Staffel 1 Episode 1
 - [Episode 1: Die Insel unter der Wasserkuppel](https://www.lernolotl.de/willis2e1.html): Die Insel unter der Wasserkuppel - Willi, der Wurm, Staffel 2 Episode 1
 - [Episode 1: Toms großer Kindergarten-Tag - Tom und seine Abenteuer](https://www.lernolotl.de/ts1e1.html): Toms großer Kindergarten-Tag - Tom und seine Abenteuer, Staffel 1 Episode 1
 - [Episode 2: Das Geheimnis unter dem Teppich - Alex' große kleine Welt](https://www.lernolotl.de/as1e2.html): Das Geheimnis unter dem Teppich - Alex
 - [Episode 2: Der Strandtag mit Fizzi](https://www.lernolotl.de/willis2e2.html): Der Strandtag mit Fizzi - Willi, der Wurm, Staffel 2 Episode 2
-- [Episode 2: Die Jagd nach Wirbel-Wuzi - Lena und die Wunderwelt](https://www.lernolotl.de/johannas-wunderwelt-episode2.html): Die Jagd nach Wirbel-Wuzi - Lena und die Wunderwelt, Staffel 1 Episode 2
+- [Episode 2: Die Jagd nach Wirbel-Wuzi - Lena und die Wunderwelt](https://www.lernolotl.de/lenas-wunderwelt-episode2.html): Die Jagd nach Wirbel-Wuzi - Lena und die Wunderwelt, Staffel 1 Episode 2
 - [Episode 2: Die Stimme aus der Tiefe - Willi, der Wurm](https://www.lernolotl.de/willis1e2.html): Die Stimme aus der Tiefe - Willi, der Wurm, Staffel 1 Episode 2
 - [Episode 3: Das Geheimnis der plätschernden Quelle - Tom und seine Abenteuer](https://www.lernolotl.de/ts1e2.html): Das Geheimnis der plätschernden Quelle - Tom und seine Abenteuer, Staffel 1 Episode 2
 - [Episode 3: Das Geheimnis der Wasserpumpe - Tom und seine Abenteuer](https://www.lernolotl.de/ts1e3.html): Das Geheimnis der Wasserpumpe - Tom und seine Abenteuer, Staffel 1 Episode 3
 - [Episode 3: Der schlafende Wächter - Willi, der Wurm](https://www.lernolotl.de/willis1e3.html): Der schlafende Wächter - Willi, der Wurm, Staffel 1 Episode 3
-- [Episode 3: Der Wolken-Garten der Träumchen-Tiere - Lena und die Wunderwelt](https://www.lernolotl.de/johannas-wunderwelt-episode3.html): Der Wolken-Garten der Träumchen-Tiere - Lena und die Wunderwelt, Staffel 1 Episode 3
+- [Episode 3: Der Wolken-Garten der Träumchen-Tiere - Lena und die Wunderwelt](https://www.lernolotl.de/lenas-wunderwelt-episode3.html): Der Wolken-Garten der Träumchen-Tiere - Lena und die Wunderwelt, Staffel 1 Episode 3
 - [Episode 3: Die Kokosnuss-Überraschung](https://www.lernolotl.de/willis2e3.html): Die Kokosnuss-Überraschung - Willi, der Wurm, Staffel 2 Episode 3
 - [Episode 3: Die Nacht, in der die Schatten spielten - Alex' große kleine Welt](https://www.lernolotl.de/as1e3.html): Die Nacht, in der die Schatten spielten - Alex
 - [Episode 4: Das Geheimnis des Apfelbaums - Tom und seine Abenteuer](https://www.lernolotl.de/ts1e4.html): Das Geheimnis des Apfelbaums - Tom und seine Abenteuer, Staffel 1 Episode 4
 - [Episode 4: Das singende Riff - Willi, der Wurm](https://www.lernolotl.de/willis1e4.html): Das singende Riff - Willi, der Wurm, Staffel 1 Episode 4
 - [Episode 4: Der Tag im Muschel-Spa](https://www.lernolotl.de/willis2e4.html): Der Tag im Muschel-Spa - Willi, der Wurm, Staffel 2 Episode 4
 - [Episode 4: Der verlorene Klang im Wald - Alex' große kleine Welt](https://www.lernolotl.de/as1e4.html): Der verlorene Klang im Wald - Alex
-- [Episode 4: Die Krachpiraten vom Poltersee - Lena und die Wunderwelt](https://www.lernolotl.de/johannas-wunderwelt-episode4.html): Die Krachpiraten vom Poltersee - Lena und die Wunderwelt, Staffel 1 Episode 4
+- [Episode 4: Die Krachpiraten vom Poltersee - Lena und die Wunderwelt](https://www.lernolotl.de/lenas-wunderwelt-episode4.html): Die Krachpiraten vom Poltersee - Lena und die Wunderwelt, Staffel 1 Episode 4
 - [Episode 5: Das Geheimnis unter dem Apfelbaum - Alex' große kleine Welt](https://www.lernolotl.de/as1e5.html): Das Geheimnis unter dem Apfelbaum - Alex
 - [Episode 5: Das Geheimnis unter dem Apfelbaum - Tom und seine Abenteuer](https://www.lernolotl.de/ts1e5.html): Das Geheimnis unter dem Apfelbaum - Tom und seine Abenteuer, Staffel 1 Episode 5
-- [Episode 5: Der Hüter der Stillebucht - Lena und die Wunderwelt](https://www.lernolotl.de/johannas-wunderwelt-episode5.html): Der Hüter der Stillebucht - Lena und die Wunderwelt, Staffel 1 Episode 5
+- [Episode 5: Der Hüter der Stillebucht - Lena und die Wunderwelt](https://www.lernolotl.de/lenas-wunderwelt-episode5.html): Der Hüter der Stillebucht - Lena und die Wunderwelt, Staffel 1 Episode 5
 - [Episode 5: Der Schlüssel aus Licht - Willi, der Wurm](https://www.lernolotl.de/willis1e5.html): Der Schlüssel aus Licht - Willi, der Wurm, Staffel 1 Episode 5
 - [Episode 5: Die Überraschung unter der Palme](https://www.lernolotl.de/willis2e5.html): Die Überraschung unter der Palme - Willi, der Wurm, Staffel 2 Episode 5
 - [Episode 6: Das Geheimnis der flüsternden Eiche - Tom und seine Abenteuer](https://www.lernolotl.de/ts1e6.html): Das Geheimnis der flüsternden Eiche - Tom und seine Abenteuer, Staffel 1 Episode 6
-- [Episode 6: Der Riss hinter dem Kleiderschrank - Lena und die Wunderwelt](https://www.lernolotl.de/johannas-wunderwelt-episode6.html): Der Riss hinter dem Kleiderschrank - Lena und die Wunderwelt, Staffel 1 Episode 6
+- [Episode 6: Der Riss hinter dem Kleiderschrank - Lena und die Wunderwelt](https://www.lernolotl.de/lenas-wunderwelt-episode6.html): Der Riss hinter dem Kleiderschrank - Lena und die Wunderwelt, Staffel 1 Episode 6
 - [Episode 6: Die erste Tiefseetür - Willi, der Wurm](https://www.lernolotl.de/willis1e6.html): Die erste Tiefseetür - Willi, der Wurm, Staffel 1 Episode 6
 - [Episode 7: Das Tor der wunderbaren Wege - Tom und seine Abenteuer](https://www.lernolotl.de/ts1e7.html): Das Tor der wunderbaren Wege - Tom und seine Abenteuer, Staffel 1 Episode 7 (Finale)
-- [Episode 7: Der Herzfunke der Wunderwelt - Lena und die Wunderwelt](https://www.lernolotl.de/johannas-wunderwelt-episode7.html): Der Herzfunke der Wunderwelt - Lena und die Wunderwelt, Staffel 1 Episode 7 - Das große Finale
+- [Episode 7: Der Herzfunke der Wunderwelt - Lena und die Wunderwelt](https://www.lernolotl.de/lenas-wunderwelt-episode7.html): Der Herzfunke der Wunderwelt - Lena und die Wunderwelt, Staffel 1 Episode 7 - Das große Finale
 - [Episode 7: Der Wächter der Schattenströmung - Willi, der Wurm](https://www.lernolotl.de/willis1e7.html): Der Wächter der Schattenströmung - Willi, der Wurm, Staffel 1 Episode 7
 - [Episode 8: Der Strom der Erinnerungen](https://www.lernolotl.de/willis1e8.html): Der Strom der Erinnerungen - Willi, der Wurm, Staffel 1 Episode 8
 - [Episode 9: Das Herz der Tiefsee](https://www.lernolotl.de/willis1e9.html): Das Herz der Tiefsee - Willi, der Wurm, Staffel 1 Episode 9 - Staffelfinale
@@ -164,7 +164,7 @@ Der Lernolotl ist ein freundlicher, pastellgrüner Axolotl mit runder Brille. Di
 - [Langeweile — und plötzlich kommt eine Idee | Lernolotl.de](https://www.lernolotl.de/lernolotl/ichbinich-geschichte-langeweile.html): Langeweile — und plötzlich kommt eine Idee. Vorlesegeschichte über kreative Langeweile für Kinder. Der Lernolotl entdeckt, was passiert wenn man einfach nichts tut. Für Kinder 5–10 Jahre.
 - [Lena und der Silberfisch Finn - Märchen](https://www.lernolotl.de/mia-regenbogenfisch.html): Lena und der Silberfisch Finn - Ein magisches Märchen über Mut, Freundschaft und das Strahlen von innen heraus
 - [Lena und die Pause ohne Plan](https://www.lernolotl.de/einsamkeit2.html): Lena und die Pause ohne Plan - Eine Geschichte über Einsamkeit und Alleinsein
-- [Lena und die Wunderwelt - Staffel 1](https://www.lernolotl.de/johanna-und-die-wunderwelt.html): Lena und die Wunderwelt - Staffel 1 mit 7 spannenden Episoden
+- [Lena und die Wunderwelt - Staffel 1](https://www.lernolotl.de/lena-und-die-wunderwelt.html): Lena und die Wunderwelt - Staffel 1 mit 7 spannenden Episoden
 - [Leni und das leise Gefühl](https://www.lernolotl.de/traurigkeit3.html): Leni und das leise Gefühl - Eine Geschichte über Traurigkeit
 - [Leo Löwe und das Feuer im Bauch](https://www.lernolotl.de/wut1.html): Leo Löwe und das Feuer im Bauch - Eine Geschichte über Wut
 - [Leon und das Zauberschloss im Nebel - Märchen](https://www.lernolotl.de/leon-zauberschloss.html): Leon und das Zauberschloss im Nebel - Ein magisches Märchen über Mut, Freundlichkeit und Abenteuer
