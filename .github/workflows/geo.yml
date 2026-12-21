@@ -27,14 +27,25 @@ jobs:
         run: python3 scripts/geo_optimieren.py
 
       - name: Commit & Push
+        # 21.12.2026: Andere Workflows pushen gleichzeitig. Bei einem Konflikt neu auf dem aktuellen Stand erzeugen (bis 5 Versuche).
         run: |
           git config user.name "GitHub Actions"
           git config user.email "github-actions@github.com"
-          git add -A -- '*.html' llms.txt
-          if git diff --staged --quiet; then
-            echo "Keine Änderungen."
-            exit 0
-          fi
-          git commit -m "GEO: Steckbrief für KI-Suchen und llms.txt automatisch aktualisiert"
-          git pull --rebase origin main
-          git push origin main
+          for versuch in 1 2 3 4 5; do
+            git add -A -- '*.html' llms.txt
+            if git diff --staged --quiet; then
+              echo "Keine Änderungen."
+              exit 0
+            fi
+            git commit -q -m "GEO: Steckbrief für KI-Suchen und llms.txt automatisch aktualisiert"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push abgelehnt (Versuch $versuch) - hole den neuen Stand und erzeuge neu."
+            sleep $((versuch * 5))
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python3 scripts/geo_optimieren.py
+          done
+          echo "Nach 5 Versuchen nicht geklappt."
+          exit 1
