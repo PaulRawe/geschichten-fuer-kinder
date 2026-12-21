@@ -157,11 +157,14 @@ document.addEventListener('DOMContentLoaded', function () {
             <p class="footer-tagline">Pädagogisch aufgewertete Vorlesegeschichten</p>
 
             <div class="footer-links">
+                <a href="/buecher/">Bücher</a>
                 <a href="/impressum.html">Impressum</a>
                 <a href="/datenschutz.html">Datenschutz</a>
                 <a href="/cookie-richtlinie.html">Cookie-Richtlinie</a>
                 <a href="/kontakt.html">Kontakt</a>
                 <a href="/ueber-uns.html">Über uns</a>
+                <a href="/fuer-kinder.html">Für Kinder</a>
+                <a href="/fuer-erwachsene.html">Für Eltern &amp; Fachkräfte</a>
             </div>
 
             <div class="footer-info">
@@ -182,6 +185,21 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     }
 });
+
+/* =====================================
+   Handy: „Zur Bibliothek“-Knopf nur als runder Knopf mit Symbol (seit 21.12.2026),
+   damit er keine Texte und Knöpfe mehr verdeckt.
+   ===================================== */
+(function () {
+    var st = document.createElement('style');
+    st.textContent = '@media (max-width:640px){' +
+        '.bib-sticky{padding:0 !important;width:48px;height:48px;justify-content:center;right:10px !important;bottom:10px;opacity:.92}' +
+        '.bib-sticky span:not(.bib-ico){position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}' +
+        '.bib-sticky .bib-ico{font-size:1.35rem}' +
+        'body{padding-bottom:64px}' +
+        'table{display:block;max-width:100%;overflow-x:auto}}';
+    (document.head || document.documentElement).appendChild(st);
+})();
 
 /* =====================================
    Hinweis beim Verlassen der Seite (seit 21.12.2026)

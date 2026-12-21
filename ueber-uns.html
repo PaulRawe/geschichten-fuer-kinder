@@ -132,7 +132,7 @@
 
         .values-list {
             display: grid;
-            grid-template-columns: 1fr;
+            grid-template-columns: minmax(0, 1fr);
             gap: 15px;
             margin-top: 20px;
         }
@@ -153,6 +153,8 @@
 
         .value-text {
             flex: 1;
+            min-width: 0;
+            overflow-wrap: anywhere;
         }
 
         .value-text strong {

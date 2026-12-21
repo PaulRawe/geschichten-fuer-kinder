@@ -710,7 +710,7 @@
             .lernolotl-spielt { grid-template-columns: 1fr; padding: 22px; text-align: center; }
             .lernolotl-spielt h2 { font-size: 1.6em; }
             .spielt-liste { justify-content: center; }
-            .bt-karte, header.hero-karte { grid-template-columns: 1fr; padding: 18px; gap: 18px; text-align: center; }
+            .bt-karte, header.hero-karte { grid-template-columns: minmax(0, 1fr); padding: 18px; gap: 18px; text-align: center; }
             .bt-karte h2 { font-size: 1.6em; }
             .hero-karte h1 { font-size: 2.1em; }
             .bt-knoepfe { justify-content: center; }
@@ -806,9 +806,6 @@
                     <span class="neu-ribbon">✨ Neu</span>
 
                     <!-- LERNOLOTL BADGE (Lernmaterialien) -->
-                    <div class="lernolotl-badge" title="Lernmaterialien verfügbar">
-                        <img loading="lazy" decoding="async" src="lernolotl-icon.webp" alt="Lernmaterialien verfügbar">
-                    </div>
 
                     <div class="category-icon">
                         <img src="lernolotl-icon.webp" alt="Lernolotls Welt" loading="lazy" class="lernolotl-welt-icon" style="width:120px;height:120px;">
@@ -860,9 +857,6 @@
                 <a href="geschichten-ueber-gefuehle.html" class="category-card" aria-label="Geschichten über Gefühle">
 
                     <!-- LERNOLOTL BADGE -->
-                    <div class="lernolotl-badge" title="Lernmaterialien verfügbar">
-                        <img loading="lazy" decoding="async" src="lernolotl-icon.webp" alt="Lernmaterialien verfügbar">
-                    </div>
 
                     <div class="category-icon">
                         <img src="bilder/gefühle/4.webp" alt="Geschichten über Gefühle" loading="lazy">
@@ -987,7 +981,7 @@
             <div>
                 <h2 id="bib-titel">Die Lernolotl-Bibliothek</h2>
                 <p>
-                    Über 170 kostenlose Geschichten und mehr als 250 Bücher und Materialien –
+                    Über 170 kostenlose Geschichten und die Lernolotl-Bücher –
                     nach Thema durchsuchbar. Such dir aus, was gerade zu deinem Kind passt.
                 </p>
                 <a href="/bibliothek/" class="bt-knopf">Zur Bibliothek</a>
@@ -1021,7 +1015,7 @@
             <div class="highlight">
                 <p style="margin: 0;">
                     ✨ <strong>Alle Geschichten bleiben kostenlos — für immer.</strong><br>
-                    📚 Die optionalen Arbeitsmaterialien sind unser Weg, diese Seite zu finanzieren.
+                    📚 Die Lernolotl-Bücher und der Lernolotl Creator sind unser Weg, diese Seite zu finanzieren.
                 </p>
             </div>
             <p class="small-print">
@@ -1036,24 +1030,11 @@
                 <span>So funktioniert's</span>
             </div>
             <p class="info-box-text">
-                <strong>Alle Geschichten sind kostenlos</strong> <br><br>
-                
-                Zu vielen Geschichten gibt es <strong>optional kostenpflichtige Arbeitsmaterialien</strong> 
-                (Arbeitsblätter, Ausmalbilder, Aufgaben für Kita &amp; Grundschule) – 
-                perfekt für Eltern und Lehrkräfte, die tiefer einsteigen möchten.<br><br>
-                
-                <strong>Geschichten lesen = gratis &nbsp;•&nbsp; Lernmaterialien = optional zum Download</strong>
+                <strong>Alle Geschichten sind kostenlos</strong> – ohne Anmeldung, ohne Werbung von fremden Firmen.<br><br>
+                Unter vielen Geschichten stehen <strong>Fragen zum Gespräch</strong> für die Zeit nach dem Vorlesen.
+                Viele Geschichten gibt es auch als gedrucktes <strong>Lernolotl-Buch</strong>; diese Hinweise sind als Anzeige gekennzeichnet.<br><br>
+                Kinder finden alles Wichtige auf der Seite <a href="fuer-kinder.html">Für Kinder</a>, Erwachsene unter <a href="fuer-erwachsene.html">Für Eltern &amp; Fachkräfte</a>.
             </p>
-
-            <!-- Badge-Erklärung -->
-            <div class="badge-erklaerung">
-                <img loading="lazy" decoding="async" src="lernolotl-icon.webp" alt="Lernolotl-Badge">
-                <span>
-                    <strong>Dieses Symbol</strong> auf einer Kategorie bedeutet: 
-                    Zu den Geschichten dort gibt es passende Lernmaterialien zum Download — 
-                    direkt bei der Geschichte verlinkt.
-                </span>
-            </div>
         </div>
 
         <!-- ===== FOOTER ===== -->
@@ -1063,9 +1044,8 @@
             
             <div class="footer-credits">
                 <strong>Vorlesegeschichten:</strong> Paul R.<br>
-                <strong>Lernmaterialien &amp; Vertrieb:</strong> Paul R.<br><br>
-                Die Geschichten sind ein kostenloses Angebot. 
-                Optionale Arbeitsmaterialien werden separat angeboten.
+                <strong>Bücher &amp; Vertrieb:</strong> Paul R.<br><br>
+                Die Geschichten sind ein kostenloses Angebot.
             </div>
             
             <div class="footer-links">
