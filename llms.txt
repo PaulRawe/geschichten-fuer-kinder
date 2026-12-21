@@ -133,6 +133,8 @@ Der Lernolotl ist ein freundlicher, pastellgrüner Axolotl mit runder Brille. Di
 - [Fahrrad fahren lernen — immer wieder hinfallen | Lernolotl beim Sport | Lernolotl.de](https://www.lernolotl.de/lernolotl/sport-geschichte-3-10-fahrrad.html): Fahrrad fahren lernen — immer wieder hinfallen. Vorlesegeschichte für Kinder über Ausdauer, Scheitern und wieder aufstehen. Für Kinder 5–10 Jahre.
 - [Fina, die kleine Fuchsfreundin - Tiergeschichte](https://www.lernolotl.de/fina-fuchsfreundin.html): Fina, die kleine Fuchsfreundin - Ein spannendes Abenteuer über Hilfsbereitschaft, Freundschaft und Entdeckungen
 - [Frieda Fuchs und der ganz gewöhnliche Tag](https://www.lernolotl.de/freude1.html): Frieda Fuchs und der ganz gewöhnliche Tag - Eine Geschichte über Freude und innere Zufriedenheit
+- [Für Eltern und Fachkräfte: Ziel, Alter, Werbung](https://www.lernolotl.de/fuer-erwachsene.html): Was der Lernolotl ist, für wen die kostenlosen Vorlesegeschichten gedacht sind und wie wir mit Werbung, eigenen Produkten und Daten umgehen.
+- [Für Kinder: Wer macht den Lernolotl?](https://www.lernolotl.de/fuer-kinder.html): Für Kinder erklärt: Wer macht die Lernolotl-Seite, was ist Werbung, was passiert mit deinen Daten und wen kannst du fragen? Mit Tipps für gute Kinderseiten.
 - [Geheimnis behalten — darf ich das sagen? | Lernolotl.de](https://www.lernolotl.de/lernolotl/freunde-geschichte-4-8-geheimnis.html): Geheimnis behalten — darf ich das sagen? – Eine Vorlesegeschichte über gute und schlechte Geheimnisse, Vertrauen in Freundschaft und wann Schweigen nicht richtig ist.
 - [Gemeinsam im Staffelrennen – Sport-Geschichte 3 | Lernolotls Welt](https://www.lernolotl.de/lernolotl/sport-geschichte-3-team.html): Gemeinsam im Staffelrennen – Eine Geschichte über Teamarbeit, Vertrauen und den Moment, wenn man Teil von etwas Größerem ist. Kostenlos vorlesen.
 - [Gemeinsam spielen, aber ich will meine Regeln | Lernolotl.de](https://www.lernolotl.de/lernolotl/freunde-geschichte-4-2-spielregeln.html): Gemeinsam spielen, aber ich will meine Regeln – Eine Vorlesegeschichte über Spielkonflikte, Kompromisse und warum es sich manchmal lohnt, die eigenen Regeln loszulassen.
@@ -239,7 +241,7 @@ Der Lernolotl ist ein freundlicher, pastellgrüner Axolotl mit runder Brille. Di
 
 - [Autismus & ADHS – Geschichten & Materialien für Kinder](https://www.lernolotl.de/bibliothek/autismus-adhs/): Vorbereitung statt Überraschung, Struktur statt Improvisation. Materialien für Situationen, die für andere Familien beiläufig sind und bei euch geplant …
 - [Beschäftigung & Ferien – Geschichten & Materialien für Kinder](https://www.lernolotl.de/bibliothek/beschaeftigung/): Regentage, Brückentage, Ferien. Fertige Ideen für Tage, an denen niemand Lust hat, sich etwas auszudenken.
-- [Bibliothek – alle Geschichten, Bücher und Materialien](https://www.lernolotl.de/bibliothek/): Über 170 kostenlose Geschichten und mehr als 250 Bücher und Materialien — nach Thema durchsuchbar. Finde genau das, was gerade zu deinem Kind passt.
+- [Bibliothek – alle Geschichten, Bücher und Materialien](https://www.lernolotl.de/bibliothek/): Über 170 kostenlose Geschichten und die Lernolotl-Bücher — nach Thema durchsuchbar. Finde genau das, was gerade zu deinem Kind passt.
 - [Entdecken & Wissen – Geschichten & Materialien für Kinder](https://www.lernolotl.de/bibliothek/entdecken/): Dinosaurier, Weltraum, Baufahrzeuge, Wetter. Und nebenbei das, was länger hält als jedes Einzelthema: wie man sich Wissen selbst erarbeitet.
 - [Familie & Alltag – Geschichten & Materialien für Kinder](https://www.lernolotl.de/bibliothek/familie-alltag/): Anziehen, Zähneputzen, Geschwisterstreit, Umzug, Großeltern besuchen. Der Familienalltag besteht aus vielen kleinen Übergängen — und genau die sind für …
 - [Freundschaft & Miteinander – Geschichten & Materialien für Kinder](https://www.lernolotl.de/bibliothek/freundschaft/): Teilen, warten, verlieren können, jemanden ansprechen, den man nicht kennt. Soziale Regeln wirken selbstverständlich — sind es für Kinder aber nicht.
@@ -249,7 +251,6 @@ Der Lernolotl ist ein freundlicher, pastellgrüner Axolotl mit runder Brille. Di
 - [Schlafen & Gute Nacht – Geschichten & Materialien für Kinder](https://www.lernolotl.de/bibliothek/schlafen/): Ruhige Geschichten zum Vorlesen, wenn der Tag zu Ende geht — und Material für Kinder, denen das Einschlafen schwerfällt.
 - [Schule & Lernen – Geschichten & Materialien für Kinder](https://www.lernolotl.de/bibliothek/schule-lernen/): Einschulung, Hausaufgaben, Gruppenarbeit, Pausenhof, Mensa. Schule bringt Anforderungen mit, die weit über den Unterricht hinausgehen.
 - [Sorgen & Ängste – Geschichten & Materialien für Kinder](https://www.lernolotl.de/bibliothek/sorgen-aengste/): Manche Sorgen sprechen Kinder aus. Viele nicht. Geschichten helfen, über etwas zu reden, das sich direkt nicht ansprechen lässt — weil es erst einmal jemand …
-- [Struktur & Bürokratie – Geschichten & Materialien für Kinder](https://www.lernolotl.de/bibliothek/pflege-organisation/): Anträge, Bescheide, Therapieberichte, Arztbriefe. Familien mit einem Kind mit Unterstützungsbedarf verwalten nebenbei ein kleines Archiv.
 
 ### Bücher
 
@@ -268,5 +269,4 @@ Der Lernolotl ist ein freundlicher, pastellgrüner Axolotl mit runder Brille. Di
 
 ### Spiele
 
-- [Lernolotls Teich – Lernspiele mit dem Lernolotl](https://www.lernolotl.de/spiele/spiele/teich/): Lernolotls Teich – kostenlose Lernspiele mit dem Lernolotl: Zahlen ergänzen, Muster fortsetzen, Wege planen, Tastaturschreiben lernen, Memory und Suchspiel. Ohne Werbung, ohne Zeitdruck, mit reizarmem Modus – gemacht mit Blick auf neurodivergente Kinder.
 - [Lernolotls Teich – Lernspiele mit dem Lernolotl](https://www.lernolotl.de/spiele/teich/): Lernolotls Teich – kostenlose Lernspiele mit dem Lernolotl: Zahlen ergänzen, Muster fortsetzen, Wege planen, Tastaturschreiben lernen, Memory und Suchspiel. Ohne Werbung, ohne Zeitdruck, mit reizarmem Modus – gemacht mit Blick auf neurodivergente Kinder.
