@@ -55,11 +55,6 @@
    "key": "maerchen",
    "label": "Märchen & Fantasie",
    "headline": "Zauberschlösser, Drachen und Wunderwelten"
-  },
-  {
-   "key": "pflege-organisation",
-   "label": "Struktur & Bürokratie",
-   "headline": "Wenn der Papierkram zur Dauerbelastung wird"
   }
  ],
  "produkte": [
@@ -79,7 +74,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HG71FZJX",
    "asin": "B0HG71FZJX",
-   "etsy": null,
    "seite": "/buecher/der-sorgenrucksack/",
    "bild": "/bilder/produkte/kdp-002.jpg"
   },
@@ -99,7 +93,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HG6ZHYKG",
    "asin": "B0HG6ZHYKG",
-   "etsy": null,
    "seite": "/buecher/guck-mich-an/",
    "bild": "/bilder/produkte/kdp-003.jpg"
   },
@@ -120,7 +113,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HG54SKJK",
    "asin": "B0HG54SKJK",
-   "etsy": null,
    "seite": "/buecher/der-familienakku/",
    "bild": "/bilder/produkte/kdp-004.jpg"
   },
@@ -139,7 +131,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HDK9QS6S",
    "asin": "B0HDK9QS6S",
-   "etsy": null,
    "seite": "/buecher/der-lernolotl-ist-besonders/",
    "bild": "/bilder/produkte/kdp-009.jpg"
   },
@@ -158,7 +149,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0H6VW1K92",
    "asin": "B0H6VW1K92",
-   "etsy": null,
    "seite": "/buecher/lernolotl-geschichten/",
    "bild": "/bilder/produkte/kdp-010.jpg"
   },
@@ -176,7 +166,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0H7BN2MDM",
    "asin": "B0H7BN2MDM",
-   "etsy": null,
    "seite": "/buecher/lernolotl-geschichten/",
    "bild": "/bilder/produkte/kdp-011.jpg"
   },
@@ -196,7 +185,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0H7KYDDQD",
    "asin": "B0H7KYDDQD",
-   "etsy": null,
    "seite": "/buecher/lernolotl-geschichten/",
    "bild": "/bilder/produkte/kdp-012.jpg"
   },
@@ -215,7 +203,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0H98D19WY",
    "asin": "B0H98D19WY",
-   "etsy": null,
    "seite": "/buecher/lernolotl-geschichten/",
    "bild": "/bilder/produkte/kdp-013.jpg"
   },
@@ -233,7 +220,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HGBH7D5S",
    "asin": "B0HGBH7D5S",
-   "etsy": null,
    "seite": "/buecher/der-kuemmerer-funke/",
    "bild": "/bilder/produkte/kdp-014.jpg"
   },
@@ -251,7 +237,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HRKHJDX2",
    "asin": "B0HRKHJDX2",
-   "etsy": null,
    "seite": "/buecher/einfach-erklaert/#mathe-1",
    "bild": "/bilder/produkte/kdp-049.jpg",
    "leseprobe": "https://creator.lernolotl.de/uebungshefte/mathe-klasse-1-einfach-erklaert/?utm_source=lernolotl.de"
@@ -270,7 +255,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HRKWNJ56",
    "asin": "B0HRKWNJ56",
-   "etsy": null,
    "seite": "/buecher/einfach-erklaert/#mathe-2",
    "bild": "/bilder/produkte/kdp-050.jpg",
    "leseprobe": "https://creator.lernolotl.de/uebungshefte/mathe-klasse-2-einfach-erklaert/?utm_source=lernolotl.de"
@@ -289,7 +273,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HRTT3KXH",
    "asin": "B0HRTT3KXH",
-   "etsy": null,
    "seite": "/buecher/einfach-erklaert/#mathe-3",
    "bild": "/bilder/produkte/kdp-051.jpg",
    "leseprobe": "https://creator.lernolotl.de/uebungshefte/mathe-klasse-3-einfach-erklaert/?utm_source=lernolotl.de"
@@ -308,7 +291,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HRTNT2BR",
    "asin": "B0HRTNT2BR",
-   "etsy": null,
    "seite": "/buecher/einfach-erklaert/#mathe-4",
    "bild": "/bilder/produkte/kdp-052.jpg",
    "leseprobe": "https://creator.lernolotl.de/uebungshefte/mathe-klasse-4-einfach-erklaert/?utm_source=lernolotl.de"
@@ -327,7 +309,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HSXWQSQ5",
    "asin": "B0HSXWQSQ5",
-   "etsy": null,
    "seite": "/buecher/einfach-erklaert/#deutsch-1",
    "bild": "/bilder/produkte/kdp-053.jpg",
    "leseprobe": "https://creator.lernolotl.de/uebungshefte/deutsch-klasse-1-einfach-erklaert/?utm_source=lernolotl.de"
@@ -346,7 +327,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HSPH7P5Z",
    "asin": "B0HSPH7P5Z",
-   "etsy": null,
    "seite": "/buecher/einfach-erklaert/#deutsch-2",
    "bild": "/bilder/produkte/kdp-054.jpg",
    "leseprobe": "https://creator.lernolotl.de/uebungshefte/deutsch-klasse-2-einfach-erklaert/?utm_source=lernolotl.de"
@@ -366,7 +346,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HW28XZ86",
    "asin": "B0HW28XZ86",
-   "etsy": null,
    "seite": "/buecher/#mathe-1-klare-struktur",
    "bild": "/bilder/produkte/kdp-055.jpg",
    "leseprobe": "https://creator.lernolotl.de/uebungshefte/mathe-klasse-1-mit-klarer-struktur/?utm_source=lernolotl.de"
@@ -386,7 +365,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HW21HDR2",
    "asin": "B0HW21HDR2",
-   "etsy": null,
    "seite": "/buecher/#lesen-1-klare-struktur",
    "bild": "/bilder/produkte/kdp-056.jpg",
    "leseprobe": "https://creator.lernolotl.de/uebungshefte/lesen-schreiben-klasse-1-mit-klarer-struktur/?utm_source=lernolotl.de"
@@ -407,7 +385,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0H6MN6YW9",
    "asin": "B0H6MN6YW9",
-   "etsy": null,
    "seite": "/buecher/schulstarter-heft/",
    "bild": "/bilder/produkte/kdp-015.jpg"
   },
@@ -425,7 +402,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0H6GN31S4",
    "asin": "B0H6GN31S4",
-   "etsy": null,
    "seite": "/buecher/lernolotl-geschichten/",
    "bild": "/bilder/produkte/kdp-017.jpg"
   },
@@ -444,7 +420,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HBX9Y735",
    "asin": "B0HBX9Y735",
-   "etsy": null,
    "seite": "/buecher/lernolotl-geschichten/",
    "bild": "/bilder/produkte/kdp-018.jpg"
   },
@@ -464,7 +439,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HCW112LB",
    "asin": "B0HCW112LB",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-019.jpg"
   },
@@ -484,7 +458,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HCWS2ND7",
    "asin": "B0HCWS2ND7",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-020.jpg"
   },
@@ -504,7 +477,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HCZP9Y23",
    "asin": "B0HCZP9Y23",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-021.jpg"
   },
@@ -524,7 +496,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HDHWC1YF",
    "asin": "B0HDHWC1YF",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-022.jpg"
   },
@@ -544,7 +515,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HDG217BP",
    "asin": "B0HDG217BP",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-023.jpg"
   },
@@ -564,7 +534,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HDKZSQ62",
    "asin": "B0HDKZSQ62",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-024.jpg"
   },
@@ -584,7 +553,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HDNT5PX5",
    "asin": "B0HDNT5PX5",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-025.jpg"
   },
@@ -604,7 +572,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HF7Y627F",
    "asin": "B0HF7Y627F",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-026.jpg"
   },
@@ -624,7 +591,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HDSX2N5P",
    "asin": "B0HDSX2N5P",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-027.jpg"
   },
@@ -644,7 +610,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HFCBYDBV",
    "asin": "B0HFCBYDBV",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-028.jpg"
   },
@@ -664,7 +629,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HDTVSZNV",
    "asin": "B0HDTVSZNV",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-029.jpg"
   },
@@ -684,7 +648,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HFCSK1F5",
    "asin": "B0HFCSK1F5",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-030.jpg"
   },
@@ -704,7 +667,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HFGKQD15",
    "asin": "B0HFGKQD15",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-031.jpg"
   },
@@ -724,7 +686,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HFJ5MQTW",
    "asin": "B0HFJ5MQTW",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-032.jpg"
   },
@@ -744,7 +705,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HFK5PB25",
    "asin": "B0HFK5PB25",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-033.jpg"
   },
@@ -764,7 +724,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HH9KKLZS",
    "asin": "B0HH9KKLZS",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-036.jpg"
   },
@@ -784,7 +743,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HH98P74W",
    "asin": "B0HH98P74W",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-037.jpg"
   },
@@ -804,7 +762,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HH9GVCFL",
    "asin": "B0HH9GVCFL",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-038.jpg"
   },
@@ -824,7 +781,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HH9W6XG4",
    "asin": "B0HH9W6XG4",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-039.jpg"
   },
@@ -844,7 +800,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HH9ZDDHC",
    "asin": "B0HH9ZDDHC",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-040.jpg"
   },
@@ -864,7 +819,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HH9XX8NP",
    "asin": "B0HH9XX8NP",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-041.jpg"
   },
@@ -884,7 +838,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HHDLCGBR",
    "asin": "B0HHDLCGBR",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-042.jpg"
   },
@@ -904,7 +857,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HHSB9FCX",
    "asin": "B0HHSB9FCX",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-043.jpg"
   },
@@ -924,7 +876,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HHS8JRXX",
    "asin": "B0HHS8JRXX",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-044.jpg"
   },
@@ -944,7 +895,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HJ1KH87K",
    "asin": "B0HJ1KH87K",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-045.jpg"
   },
@@ -964,7 +914,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HHMNP832",
    "asin": "B0HHMNP832",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-046.jpg"
   },
@@ -984,2410 +933,8 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HJ1BQJ6B",
    "asin": "B0HJ1BQJ6B",
-   "etsy": null,
    "seite": "/buecher/die-kleinen-entdecker/",
    "bild": "/bilder/produkte/kdp-047.jpg"
-  },
-  {
-   "id": "etsy-001",
-   "typ": "pdf",
-   "titel": "Ich bin anders",
-   "kurz": "Ich bin anders — und das ist okay.\" Dein Kind merkt, dass es Dinge anders wahrnimmt als andere Kinder. Lauter.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "gefuehle",
-    "entdecken",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4477424820/ich-bin-anders-vorlesegeschichte",
-   "bild": "/bilder/produkte/etsy-001.jpg"
-  },
-  {
-   "id": "etsy-003",
-   "typ": "pdf",
-   "titel": "Armut erklären Kinder",
-   "kurz": "Kinder sehen mehr als wir ihnen zeigen. Die Frage ist nur: begleiten wir sie — oder lassen wir sie allein damit?\" Dein Kind hat einen Obdachlosen gesehen.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "sorgen-aengste",
-   "themen": [
-    "sorgen-aengste",
-    "gefuehle",
-    "freundschaft",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4503277482/armut-erklaren-kinder-vorlesegeschichte",
-   "bild": "/bilder/produkte/etsy-003.jpg"
-  },
-  {
-   "id": "etsy-004",
-   "typ": "pdf",
-   "titel": "Krieg erklären Kinder",
-   "kurz": "Kinder hören mehr als wir denken. Die Frage ist nur: begleiten wir sie — oder lassen wir sie allein damit?\" Dein Kind hat etwas im Fernsehen gesehen.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "sorgen-aengste",
-   "themen": [
-    "sorgen-aengste",
-    "handy-medien",
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4503276850/krieg-erklaren-kinder-vorlesegeschichte",
-   "bild": "/bilder/produkte/etsy-004.jpg"
-  },
-  {
-   "id": "etsy-005",
-   "typ": "pdf",
-   "titel": "Krankheit erklären Kinder",
-   "kurz": "Du musst keine vollständige Antwort haben. Du musst nur ehrlich sein — und bleiben.\" Jemand in der Familie ist ernsthaft krank.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "sorgen-aengste",
-   "themen": [
-    "sorgen-aengste",
-    "familie-alltag",
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4503275506/krankheit-erklaren-kinder",
-   "bild": "/bilder/produkte/etsy-005.jpg"
-  },
-  {
-   "id": "etsy-006",
-   "typ": "pdf",
-   "titel": "Haustier Tod erklären Kinder",
-   "kurz": "Es war nicht nur eine Katze.\" — Dieser Satz stimmt nicht. Und du weißt das.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "sorgen-aengste",
-   "themen": [
-    "sorgen-aengste",
-    "entdecken",
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4503268393/haustier-tod-erklaren-kinder",
-   "bild": "/bilder/produkte/etsy-006.jpg"
-  },
-  {
-   "id": "etsy-007",
-   "typ": "pdf",
-   "titel": "Trennung erklären Kinder",
-   "kurz": "Du musst keine perfekte Erklärung haben. Du musst nur ehrlich sein — und beide bleiben.\" Mama und Papa wohnen jetzt getrennt.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "sorgen-aengste",
-   "themen": [
-    "sorgen-aengste",
-    "familie-alltag",
-    "schlafen",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4503266901/trennung-erklaren-kinder",
-   "bild": "/bilder/produkte/etsy-007.jpg"
-  },
-  {
-   "id": "etsy-010",
-   "typ": "pdf",
-   "titel": "Den Tod erklären Kinder",
-   "kurz": "Du musst keine perfekte Antwort haben. Du musst nur da sein — und ehrlich.\" Jemand in der Familie ist gestorben.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "sorgen-aengste",
-   "themen": [
-    "sorgen-aengste",
-    "gefuehle",
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4502619319/den-tod-erklaren-kinder",
-   "bild": "/bilder/produkte/etsy-010.jpg"
-  },
-  {
-   "id": "etsy-011",
-   "typ": "pdf",
-   "titel": "Gruppenarbeit — ich will es alleine machen",
-   "kurz": "Heute arbeiten wir in Gruppen.\" Für manche Kinder zieht sich bei diesem Satz etwas im Bauch zusammen. Nicht weil sie andere nicht mögen.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "freundschaft",
-   "themen": [
-    "freundschaft",
-    "schule-lernen",
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4483511676/gruppenarbeit-ich-will-es-alleine-machen",
-   "bild": "/bilder/produkte/etsy-011.jpg"
-  },
-  {
-   "id": "etsy-012",
-   "typ": "pdf",
-   "titel": "Mobbing  - wenn andere gemein sind. PDF Ratgeber Nr 19",
-   "kurz": "Dein Kind kommt traurig nach Hause. Irgendetwas stimmt nicht.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "freundschaft",
-   "themen": [
-    "freundschaft",
-    "familie-alltag",
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4475460821/mobbing-wenn-andere-gemein-sind-pdf",
-   "bild": "/bilder/produkte/etsy-012.jpg"
-  },
-  {
-   "id": "etsy-014",
-   "typ": "pdf",
-   "titel": "4 Begleitgeschichten Reizüberflutung Alltag Kinder – Bundle PDF",
-   "kurz": "🌊 Lernolotl Alltag-Bundle – 4 Begleitgeschichten für reizreiche Alltagssituationen Supermarkt, Busfahrt, Wartezimmer, Schulhof — manchmal ist der Alltag einfach zu laut, zu voll, zu viel. Dieser Bundl",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "gefuehle",
-    "freundschaft",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4500206242/4-begleitgeschichten-reizuberflutung",
-   "bild": "/bilder/produkte/etsy-014.jpg"
-  },
-  {
-   "id": "etsy-015",
-   "typ": "pdf",
-   "titel": "Familienveränderung Kinder erklären – 4 Begleitgeschichten Bundle PDF",
-   "kurz": "👶 Lernolotl Familien-Bundle – 4 Begleitgeschichten für große Veränderungen Ein neues Geschwisterkind, ein Umzug in eine fremde Wohnung, die Nacht bei Oma, die erste Übernachtung beim Freund — Familien",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "schlafen",
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4500205464/familienveranderung-kinder-erklaren-4",
-   "bild": "/bilder/produkte/etsy-015.jpg"
-  },
-  {
-   "id": "etsy-016",
-   "typ": "pdf",
-   "titel": "Schulstart Autismus Kind vorbereiten – 5 Begleitgeschichten Bundle PDF",
-   "kurz": "🏫 Lernolotl Schul-Bundle – 5 Begleitgeschichten für Schulstart und Schulalltag Die Schule bringt viele neue Situationen auf einmal: der erste Tag, die laute Pause, der Schulbus, die Mensa, die erste s",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "schule-lernen",
-   "themen": [
-    "schule-lernen",
-    "sorgen-aengste",
-    "freundschaft",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4500204506/schulstart-autismus-kind-vorbereiten-5",
-   "bild": "/bilder/produkte/etsy-016.jpg"
-  },
-  {
-   "id": "etsy-017",
-   "typ": "pdf",
-   "titel": "Sozialverhalten Kinder üben – 4 Begleitgeschichten Bundle PDF",
-   "kurz": "🤝 Lernolotl Sozial-Bundle – 4 Begleitgeschichten für Kita und Schule Freunde finden, teilen, die Pause auf dem Schulhof überstehen, geduldig warten — diese vier sozialen Fähigkeiten sind für viele Kin",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "freundschaft",
-   "themen": [
-    "freundschaft",
-    "beschaeftigung",
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4500191387/sozialverhalten-kinder-uben-4",
-   "bild": "/bilder/produkte/etsy-017.jpg"
-  },
-  {
-   "id": "etsy-018",
-   "typ": "pdf",
-   "titel": "Gefühle regulieren Kinder – 4 Begleitgeschichten Bundle PDF",
-   "kurz": "🌋 Lernolotl Gefühle-Bundle – 4 Begleitgeschichten zur Emotionsregulation Starke Gefühle können überwältigend sein — besonders für Kinder, die lernen, sie zu benennen, zu verstehen und mit ihnen umzuge",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "freundschaft",
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4500200660/gefuhle-regulieren-kinder-4",
-   "bild": "/bilder/produkte/etsy-018.jpg"
-  },
-  {
-   "id": "etsy-019",
-   "typ": "pdf",
-   "titel": "Arztbesuch Autismus Kind vorbereiten – 4 Begleitgeschichten Bundle PDF",
-   "kurz": "🏥 Lernolotl Arzt-Bundle – 4 Begleitgeschichten für medizinische Situationen Arzttermine, Zahnarztbesuche, ein Krankenhausaufenthalt, stundenlanges Warten — für viele Kinder gehören diese Situationen z",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "sorgen-aengste",
-   "themen": [
-    "sorgen-aengste",
-    "schlafen",
-    "freundschaft",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4500189713/arztbesuch-autismus-kind-vorbereiten-4",
-   "bild": "/bilder/produkte/etsy-019.jpg"
-  },
-  {
-   "id": "etsy-021",
-   "typ": "pdf",
-   "titel": "Schwimmen lernen",
-   "kurz": "Der erste Tag im Wasser — und plötzlich ist alles neu.\" Das Wasser riecht anders. Die Halle hallt.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "sorgen-aengste",
-   "themen": [
-    "sorgen-aengste",
-    "familie-alltag",
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4479575310/schwimmen-lernen-vorlesegeschichte",
-   "bild": "/bilder/produkte/etsy-021.jpg"
-  },
-  {
-   "id": "etsy-033",
-   "typ": "pdf",
-   "titel": "Anziehen Klappkarten Kinder Lernolotl",
-   "kurz": "👕 Lernolotl-Anziehen Klappkarten — Schritt für Schritt selbstständig anziehen „Was kommt zuerst — Socken oder Schuhe?\" Für viele Kinder ist die richtige Reihenfolge beim Anziehen gar nicht so einfach.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "gefuehle",
-    "freundschaft",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4492051183/anziehen-klappkarten-kinder-lernolotl",
-   "bild": "/bilder/produkte/etsy-033.jpg"
-  },
-  {
-   "id": "etsy-034",
-   "typ": "pdf",
-   "titel": "Abendroutine Klappkarten Kinder Lernolotl",
-   "kurz": "🌙 Lernolotl-Abendroutine Klappkarten — Schritt für Schritt in die Nacht Abends ist es oft genauso chaotisch wie morgens: Hausaufgaben, Aufräumen, Abendessen, Zähne putzen — und alles soll gleichzeitig",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "schlafen",
-   "themen": [
-    "schlafen",
-    "familie-alltag",
-    "schule-lernen",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4492043229/abendroutine-klappkarten-kinder",
-   "bild": "/bilder/produkte/etsy-034.jpg"
-  },
-  {
-   "id": "etsy-035",
-   "typ": "pdf",
-   "titel": "Morgenroutine Klappkarten Kinder Lernolotl",
-   "kurz": "🌅 Lernolotl-Morgenroutine Klappkarten — Schritt für Schritt in den Tag Morgens ist oft das Chaos am größten: Aufstehen, Anziehen, Frühstück, Schulranzen — und alles auf einmal. Diese Klappkarten geben",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "gefuehle",
-    "freundschaft",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4491876634/morgenroutine-klappkarten-kinder",
-   "bild": "/bilder/produkte/etsy-035.jpg"
-  },
-  {
-   "id": "etsy-036",
-   "typ": "pdf",
-   "titel": "Begleitgeschichten: Autismus Medizin Alltag - Zahnarzt Arzt Krankenhaus Friseur Restaurant Einkaufen - 6 Stori",
-   "kurz": "Zahnarzt-Termin? Panik.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "sorgen-aengste",
-    "maerchen",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4455751528/social-stories-autismus-medizin-alltag",
-   "bild": "/bilder/produkte/etsy-036.jpg"
-  },
-  {
-   "id": "etsy-047",
-   "typ": "pdf",
-   "titel": "Zuhause-Reihe Komplett-Bundle",
-   "kurz": "12 Ratgeber. 12 Themen aus dem Alltag zuhause.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "schlafen",
-    "sorgen-aengste",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4487119423/zuhause-reihe-komplett-bundle-o",
-   "bild": "/bilder/produkte/etsy-047.jpg"
-  },
-  {
-   "id": "etsy-048",
-   "typ": "pdf",
-   "titel": "Krank sein — ich will nicht pausieren",
-   "kurz": "38,7 Grad. Der Körper liegt flach.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "entdecken",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4487124950/krank-sein-ich-will-nicht-pausieren-o",
-   "bild": "/bilder/produkte/etsy-048.jpg"
-  },
-  {
-   "id": "etsy-049",
-   "typ": "pdf",
-   "titel": "Kochen mit der Familie — ich will helfen!",
-   "kurz": "Papa kocht jeden Abend. Heute darf der Lernolotl helfen.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "maerchen",
-    "freundschaft",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4487117869/kochen-mit-der-familie-ich-will-helfen-o",
-   "bild": "/bilder/produkte/etsy-049.jpg"
-  },
-  {
-   "id": "etsy-050",
-   "typ": "pdf",
-   "titel": "Haustier — Verantwortung lernen",
-   "kurz": "Kalli zieht ein. Der Lernolotl sagt Ja zu allem — und vergisst dann doch.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "entdecken",
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4487116921/haustier-verantwortung-lernen-o-ratgeber",
-   "bild": "/bilder/produkte/etsy-050.jpg"
-  },
-  {
-   "id": "etsy-051",
-   "typ": "pdf",
-   "titel": "Wenn die Eltern streiten",
-   "kurz": "Die Stimmen aus der Küche klingen anders. Lauter.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "freundschaft",
-    "schlafen",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4487123804/wenn-die-eltern-streiten-ratgeber-nr62",
-   "bild": "/bilder/produkte/etsy-051.jpg"
-  },
-  {
-   "id": "etsy-052",
-   "typ": "pdf",
-   "titel": "Geschwisterstreit — warum ist das ungerecht?",
-   "kurz": "Lea bekommt Eis. Ich nicht.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "freundschaft",
-   "themen": [
-    "freundschaft",
-    "familie-alltag",
-    "schlafen",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4487122972/geschwisterstreit-warum-ist-das",
-   "bild": "/bilder/produkte/etsy-052.jpg"
-  },
-  {
-   "id": "etsy-053",
-   "typ": "pdf",
-   "titel": "Aufräumen — das ewige Streitthema",
-   "kurz": "Räum dein Zimmer auf.\" Das Zimmer sieht aus wie nach einem Erdbeben — und er weiß nicht, wo anfangen. Also fängt er gar nicht an.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "freundschaft",
-    "entdecken",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4487122448/aufraumen-das-ewige-streitthema-o",
-   "bild": "/bilder/produkte/etsy-053.jpg"
-  },
-  {
-   "id": "etsy-054",
-   "typ": "pdf",
-   "titel": "Bildschirmzeit — wann ist Schluss?",
-   "kurz": "Er ist so nah dran. Nur noch dieses Level.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "handy-medien",
-    "sorgen-aengste",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4487115925/bildschirmzeit-wann-ist-schluss-o",
-   "bild": "/bilder/produkte/etsy-054.jpg"
-  },
-  {
-   "id": "etsy-055",
-   "typ": "pdf",
-   "titel": "Wut — wenn alles zu viel wird",
-   "kurz": "Ein Knick im Buch. Ein Ausbruch.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4487121912/wut-wenn-alles-zu-viel-wird-o-ratgeber",
-   "bild": "/bilder/produkte/etsy-055.jpg"
-  },
-  {
-   "id": "etsy-056",
-   "typ": "pdf",
-   "titel": "Das Zimmer des Lernolotl",
-   "kurz": "Stein — Tannenzapfen — Muschel. Immer.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4487120814/das-zimmer-des-lernolotl-o-ratgeber-nr56",
-   "bild": "/bilder/produkte/etsy-056.jpg"
-  },
-  {
-   "id": "etsy-057",
-   "typ": "pdf",
-   "titel": "Ich kann nicht einschlafen",
-   "kurz": "Es ist dunkel. Die anderen schlafen.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "schlafen",
-    "entdecken",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4487113949/ich-kann-nicht-einschlafen-ratgeber-nr57",
-   "bild": "/bilder/produkte/etsy-057.jpg"
-  },
-  {
-   "id": "etsy-058",
-   "typ": "pdf",
-   "titel": "Wenn der Akku leer ist",
-   "kurz": "Nach der Schule zieht sich der Lernolotl unter die Decke. Lea wartet auf ihn.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4487120082/wenn-der-akku-leer-ist-o-ratgeber-nr55",
-   "bild": "/bilder/produkte/etsy-058.jpg"
-  },
-  {
-   "id": "etsy-059",
-   "typ": "pdf",
-   "titel": "Der Abend, der nicht klappt",
-   "kurz": "Papa kommt zu spät. Das Essen steht kalt.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "schlafen",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4487112145/der-abend-der-nicht-klappt-ratgeber-nr54",
-   "bild": "/bilder/produkte/etsy-059.jpg"
-  },
-  {
-   "id": "etsy-060",
-   "typ": "pdf",
-   "titel": "Autismus Regulations Toolkit - 6 Visuelle Skalen Kommunikation Gefühle - Überforderung Meltdown Prävention PDF",
-   "kurz": "Dein Kind kann nicht sagen, wenn es überfordert ist. Meltdowns kommen \"aus dem Nichts\".",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "familie-alltag",
-    "entdecken",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4455720364/autismus-regulations-toolkit-6-visuelle",
-   "bild": "/bilder/produkte/etsy-060.jpg"
-  },
-  {
-   "id": "etsy-061",
-   "typ": "pdf",
-   "titel": "Lernolotl Freunde-Reihe Komplettpaket",
-   "kurz": "13 Themen. Eine Reihe.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "freundschaft",
-   "themen": [
-    "freundschaft",
-    "sorgen-aengste",
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4475472110/lernolotl-freunde-reihe-komplettpaket-13",
-   "bild": "/bilder/produkte/etsy-061.jpg"
-  },
-  {
-   "id": "etsy-062",
-   "typ": "pdf",
-   "titel": "Begleitgeschichten Bundle Autismus - Alle 19 Stories Komplett - Medizin Schule Alltag Entwicklung",
-   "kurz": "**Das ultimative Begleitgeschichten Komplettpaket!** 19 vollständige Stories für fast ALLE wichtigen Alltagssituationen - von Arztbesuchen über Schulstart bis zu Entwicklungsmeilensteinen. **Ein Mal k",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "schule-lernen",
-    "schlafen",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4455756263/social-stories-bundle-autismus-alle-19",
-   "bild": "/bilder/produkte/etsy-062.jpg"
-  },
-  {
-   "id": "etsy-063",
-   "typ": "pdf",
-   "titel": "Autismus Geschwisterkinder Ratgeber - Neurotypische Kinder unterstützen - Eifersucht Schuldgefühle Elternratge",
-   "kurz": "Ich komme immer zu kurz!\" - \"Warum ist bei meinem Bruder alles anders?\" - \"Ich schäme mich für meine Schwester.\" **Dein neurotypisches Kind leidet still. Du merkst es an kleinen Signalen: Rückzug, Tro",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "gefuehle",
-    "maerchen",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4455729800/autismus-geschwisterkinder-ratgeber",
-   "bild": "/bilder/produkte/etsy-063.jpg"
-  },
-  {
-   "id": "etsy-064",
-   "typ": "pdf",
-   "titel": "Lernolotl Schule-Reihe KOMPLETT — 10 Ratgeber #44–53",
-   "kurz": "Dein Kind läuft jeden Tag durch eine Welt voller Erwartungen, Lärm, Regeln und unausgesprochener Codes — und manchmal weiß es einfach nicht, wie es damit umgehen soll. Diese 10 Ratgeber begleiten Fami",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "freundschaft",
-   "themen": [
-    "freundschaft",
-    "familie-alltag",
-    "schule-lernen",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4483508177/lernolotl-schule-reihe-komplett-10",
-   "bild": "/bilder/produkte/etsy-064.jpg"
-  },
-  {
-   "id": "etsy-065",
-   "typ": "pdf",
-   "titel": "Klassenfahrt — ich will nicht weg von Zuhause",
-   "kurz": "Drei Tage. Zwei Nächte.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "sorgen-aengste",
-   "themen": [
-    "sorgen-aengste",
-    "familie-alltag",
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4483507465/klassenfahrt-ich-will-nicht-weg-von",
-   "bild": "/bilder/produkte/etsy-065.jpg"
-  },
-  {
-   "id": "etsy-066",
-   "typ": "pdf",
-   "titel": "Prüfungsangst — wenn der Kopf leer wird",
-   "kurz": "Ein Kind, das alles gelernt hat — und es trotzdem nicht abrufen kann. Das ist kein Versagen.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "sorgen-aengste",
-   "themen": [
-    "sorgen-aengste",
-    "familie-alltag",
-    "entdecken",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4483510570/prufungsangst-wenn-der-kopf-leer-wird-o",
-   "bild": "/bilder/produkte/etsy-066.jpg"
-  },
-  {
-   "id": "etsy-067",
-   "typ": "pdf",
-   "titel": "Nach dem Streit — Ratgeber Nr.51 Freundschaft & Versöhnung",
-   "kurz": "Eine Tatsache, die im falschen Moment gesagt wird. Ein Freund, der geht.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "freundschaft",
-   "themen": [
-    "freundschaft",
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4483506645/nach-dem-streit-ratgeber-nr51",
-   "bild": "/bilder/produkte/etsy-067.jpg"
-  },
-  {
-   "id": "etsy-068",
-   "typ": "pdf",
-   "titel": "Wenn es zu laut wird — Ratgeber Nr.50 Reizverarbeitung Hochsensibilität",
-   "kurz": "Wenn es zu laut wird — Ratgeber Nr.50 Reizverarbeitung Hochsensibilität | Vorlesegeschichte Klassenzimmer | Autismus ADHS | PDF Download",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4483506185/wenn-es-zu-laut-wird-ratgeber-nr50",
-   "bild": "/bilder/produkte/etsy-068.jpg"
-  },
-  {
-   "id": "etsy-069",
-   "typ": "pdf",
-   "titel": "Springender Kopf — Ratgeber Nr.48 Konzentration & ADHS",
-   "kurz": "Ein Kopf, der ständig woandershin springt — nicht aus Faulheit, sondern weil er so gebaut ist. Konzentrationsprobleme bei Kindern werden oft als Willensproblem behandelt.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "schule-lernen",
-   "themen": [
-    "schule-lernen",
-    "maerchen",
-    "freundschaft",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4483510188/springender-kopf-ratgeber-nr48",
-   "bild": "/bilder/produkte/etsy-069.jpg"
-  },
-  {
-   "id": "etsy-070",
-   "typ": "pdf",
-   "titel": "Der rote Stift — Ratgeber Nr.46 Fehlerkultur & Selbstbild",
-   "kurz": "Drei rote Striche. Und plötzlich fühlt sich das liebste Fach nicht mehr sicher an.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "entdecken",
-    "beschaeftigung",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4483509208/der-rote-stift-ratgeber-nr46",
-   "bild": "/bilder/produkte/etsy-070.jpg"
-  },
-  {
-   "id": "etsy-071",
-   "typ": "pdf",
-   "titel": "Hausaufgaben — die große Katastrophe",
-   "kurz": "Das Heft liegt auf dem Tisch. Die Zeit vergeht.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "schule-lernen",
-   "themen": [
-    "schule-lernen",
-    "familie-alltag",
-    "beschaeftigung",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4483504949/hausaufgaben-die-grosse-katastrophe-o",
-   "bild": "/bilder/produkte/etsy-071.jpg"
-  },
-  {
-   "id": "etsy-072",
-   "typ": "pdf",
-   "titel": "Was macht man in der Pause? — Ratgeber Nr.45 Pause & Dazugehören",
-   "kurz": "Zwanzig Minuten Pause. Für manche Kinder die schwerste Zeit des Schultags.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "sorgen-aengste",
-   "themen": [
-    "sorgen-aengste",
-    "freundschaft",
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4483508824/was-macht-man-in-der-pause-ratgeber-nr45",
-   "bild": "/bilder/produkte/etsy-072.jpg"
-  },
-  {
-   "id": "etsy-073",
-   "typ": "pdf",
-   "titel": "Lernolotl meldet sich — Ratgeber Nr.44 Mut & Sichtbarkeit",
-   "kurz": "Die Antwort ist da — fertig, richtig, klar. Aber den Arm zu heben?",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "sorgen-aengste",
-   "themen": [
-    "sorgen-aengste",
-    "gefuehle",
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4483503587/lernolotl-meldet-sich-ratgeber-nr44-mut",
-   "bild": "/bilder/produkte/etsy-073.jpg"
-  },
-  {
-   "id": "etsy-074",
-   "typ": "pdf",
-   "titel": "Sport-Reihe BUNDLE – 10 Ratgeber PDF",
-   "kurz": "Sport ist mehr als Bewegung — es ist der Ort, an dem Kinder lernen, mit anderen umzugehen, mit sich selbst umzugehen, und immer wieder aufzustehen.\" Dieses Bundle enthält alle 10 Ratgeber der Lernolot",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "beschaeftigung",
-   "themen": [
-    "beschaeftigung",
-    "freundschaft",
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4479579102/sport-reihe-bundle-10-ratgeber-pdf-o",
-   "bild": "/bilder/produkte/etsy-074.jpg"
-  },
-  {
-   "id": "etsy-075",
-   "typ": "pdf",
-   "titel": "Fahrrad lernen Kinder",
-   "kurz": "Siebenmal hingefallen. Alles richtig gemacht — und trotzdem.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "maerchen",
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4479578454/fahrrad-lernen-kinder-vorlesegeschichte",
-   "bild": "/bilder/produkte/etsy-075.jpg"
-  },
-  {
-   "id": "etsy-076",
-   "typ": "pdf",
-   "titel": "Gewinnen mit Empathie",
-   "kurz": "Das Team hat gewonnen. Der Lernolotl freut sich — sehr.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "beschaeftigung",
-   "themen": [
-    "beschaeftigung",
-    "gefuehle",
-    "freundschaft",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4479577852/gewinnen-mit-empathie-vorlesegeschichte",
-   "bild": "/bilder/produkte/etsy-076.jpg"
-  },
-  {
-   "id": "etsy-077",
-   "typ": "pdf",
-   "titel": "Aufhören wollen Kinder",
-   "kurz": "Drei Wochen lang sagte er es nach jedem Training. Mama hörte zu — und fragte dann nach.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "beschaeftigung",
-   "themen": [
-    "beschaeftigung",
-    "sorgen-aengste",
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4479577508/aufhoren-wollen-kinder-vorlesegeschichte",
-   "bild": "/bilder/produkte/etsy-077.jpg"
-  },
-  {
-   "id": "etsy-078",
-   "typ": "pdf",
-   "titel": "Überforderung Sport",
-   "kurz": "Fünf Mannschaften, eine Halle, zwölf Trillerpfeifen auf einmal — der Lernolotl mag Sport. Aber das hier ist zu viel.\" Sensorische Überforderung beim Sport ist real — und wird häufig als mangelnde Moti",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "beschaeftigung",
-   "themen": [
-    "beschaeftigung",
-    "familie-alltag",
-    "entdecken",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4479577174/uberforderung-sport-vorlesegeschichte",
-   "bild": "/bilder/produkte/etsy-078.jpg"
-  },
-  {
-   "id": "etsy-079",
-   "typ": "pdf",
-   "titel": "Ausgrenzung im Sport",
-   "kurz": "Fünfmal in sechs Wochen. Immer der Letzte.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "freundschaft",
-   "themen": [
-    "freundschaft",
-    "schule-lernen",
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4479570753/ausgrenzung-im-sport-vorlesegeschichte",
-   "bild": "/bilder/produkte/etsy-079.jpg"
-  },
-  {
-   "id": "etsy-080",
-   "typ": "pdf",
-   "titel": "Ungeschriebene Regeln",
-   "kurz": "Er kennt alle 17 offiziellen Regeln — aber niemand hat ihm erklärt, was man tut, wenn ein Tor fällt.\" Jubeln, trösten, warten bis man drankommt — das steht nirgendwo im Regelwerk. Für viele Kinder, be",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "freundschaft",
-    "beschaeftigung",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4479576832/ungeschriebene-regeln-vorlesegeschichte",
-   "bild": "/bilder/produkte/etsy-080.jpg"
-  },
-  {
-   "id": "etsy-081",
-   "typ": "pdf",
-   "titel": "Langsam im Sport",
-   "kurz": "Beim Laufen kommt er immer als Letzter an. Bis Herr Koch zeigt: Schnelligkeit ist nur eine von vielen Stärken.\" Wenn Kinder im Sport immer hinterherlaufen, fragen sie sich irgendwann: Bin ich einfach ",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "beschaeftigung",
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4479576432/langsam-im-sport-vorlesegeschichte",
-   "bild": "/bilder/produkte/etsy-081.jpg"
-  },
-  {
-   "id": "etsy-082",
-   "typ": "pdf",
-   "titel": "Teamarbeit Kinder",
-   "kurz": "eim Staffelrennen kommt es nicht auf einen an. Der Lernolotl läuft seinen Teil — und das ist genug.\" Im Team spielen heißt: loslassen, vertrauen, und seinen eigenen Beitrag gut machen — auch wenn man ",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "beschaeftigung",
-   "themen": [
-    "beschaeftigung",
-    "familie-alltag",
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4479568735/teamarbeit-kinder-vorlesegeschichte",
-   "bild": "/bilder/produkte/etsy-082.jpg"
-  },
-  {
-   "id": "etsy-083",
-   "typ": "pdf",
-   "titel": "Verlieren lernen",
-   "kurz": "Er hat alles richtig gemacht — und ist trotzdem Letzter.\" Alles nach Regeln gespielt. Kein Fehler gemacht.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "beschaeftigung",
-   "themen": [
-    "beschaeftigung",
-    "gefuehle",
-    "freundschaft",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4479575666/verlieren-lernen-vorlesegeschichte",
-   "bild": "/bilder/produkte/etsy-083.jpg"
-  },
-  {
-   "id": "etsy-084",
-   "typ": "pdf",
-   "titel": "Gefühlskarten Kinder zum Ausdrucken – 11 Emotionskarten PDF – Lernolotl – Kindergarten, Kita, Grundschule, Elt",
-   "kurz": "LERNOLOTL GEFÜHLSKARTEN – 11 Emotionen für Kinder Gefühle benennen, verstehen und begleiten – mit dem Lernolotl. Diese pädagogisch fundierten Gefühlskarten helfen Kindern ab 3 Jahren dabei, ihre Emoti",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "familie-alltag",
-    "sorgen-aengste",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4478807390/gefuhlskarten-kinder-zum-ausdrucken-11",
-   "bild": "/bilder/produkte/etsy-084.jpg"
-  },
-  {
-   "id": "etsy-085",
-   "typ": "pdf",
-   "titel": "Ich bin Ich – Komplettpaket 10 Ratgeber PDF",
-   "kurz": "10 Ratgeber. 10 Themen.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "familie-alltag",
-    "sorgen-aengste",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4477424761/ich-bin-ich-komplettpaket-10-ratgeber",
-   "bild": "/bilder/produkte/etsy-085.jpg"
-  },
-  {
-   "id": "etsy-086",
-   "typ": "pdf",
-   "titel": "Berufswünsche Kinder",
-   "kurz": "Ich weiß noch nicht alles, was ich sein werde. Aber ich weiß, was ich liebe — und das ist ein guter Anfang.\" „Was willst du mal werden?\" — eine kleine Frage mit großem Druck.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "entdecken",
-   "themen": [
-    "entdecken",
-    "familie-alltag",
-    "schlafen",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4477431000/berufswunsche-kinder-vorlesegeschichte",
-   "bild": "/bilder/produkte/etsy-086.jpg"
-  },
-  {
-   "id": "etsy-087",
-   "typ": "pdf",
-   "titel": "Traurigkeit Kinder",
-   "kurz": "Traurig sein darf ich. Das macht mich nicht schwach — das macht mich ehrlich.\" Manchmal kommt Traurigkeit einfach — ohne Ankündigung, ohne Grund.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "familie-alltag",
-    "entdecken",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4477430464/traurigkeit-kinder-vorlesegeschichte",
-   "bild": "/bilder/produkte/etsy-087.jpg"
-  },
-  {
-   "id": "etsy-088",
-   "typ": "pdf",
-   "titel": "Stärken Kinder",
-   "kurz": "Stärken sieht man am besten von außen — deshalb braucht jeder manchmal jemanden, der sagt: Das kannst du wirklich gut.\" Was leichtfällt, wird gemacht — aber selten benannt. Kinder entwickeln so ein in",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4477422355/starken-kinder-vorlesegeschichte",
-   "bild": "/bilder/produkte/etsy-088.jpg"
-  },
-  {
-   "id": "etsy-089",
-   "typ": "pdf",
-   "titel": "Perfektionismus Kinder",
-   "kurz": "Gut genug ist nicht aufgeben — gut genug bedeutet: Ich habe wirklich mein Bestes gegeben.\" Dein Kind fängt nie an — weil es Angst hat, nicht perfekt zu sein? Oder wirft alles weg, weil es nicht so aus",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "gefuehle",
-    "sorgen-aengste",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4477429308/perfektionismus-kinder-vorlesegeschichte",
-   "bild": "/bilder/produkte/etsy-089.jpg"
-  },
-  {
-   "id": "etsy-090",
-   "typ": "pdf",
-   "titel": "Dankbarkeit Kinder",
-   "kurz": "Dankbarkeit ist kein Gefühl — sie ist eine Übung.\" Unser Gehirn sucht automatisch nach Problemen. Das ist normal — und hat sogar einen Namen: Negativity Bias.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "familie-alltag",
-    "beschaeftigung",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4477426162/dankbarkeit-kinder-vorlesegeschichte",
-   "bild": "/bilder/produkte/etsy-090.jpg"
-  },
-  {
-   "id": "etsy-091",
-   "typ": "pdf",
-   "titel": "Nein sagen Kinder",
-   "kurz": "Nein ist kein böses Wort — es ist das Wort, das sagt: Das gehört mir.\" Viele Kinder sagen Ja, wenn sie Nein meinen. Besonders neurodivergente Kinder, die gelernt haben, Konflikte zu vermeiden (Fawn-Re",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "sorgen-aengste",
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4477421307/nein-sagen-kinder-vorlesegeschichte",
-   "bild": "/bilder/produkte/etsy-091.jpg"
-  },
-  {
-   "id": "etsy-092",
-   "typ": "pdf",
-   "titel": "Langeweile Kinder",
-   "kurz": "Langeweile ist nicht leer — sie ist der Platz, wo Ideen wachsen.\" „Mir ist langweilig!\" — Viele Eltern kennen diesen Satz. Und suchen sofort eine Beschäftigung.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "beschaeftigung",
-    "maerchen",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4477420779/langeweile-kinder-vorlesegeschichte",
-   "bild": "/bilder/produkte/etsy-092.jpg"
-  },
-  {
-   "id": "etsy-093",
-   "typ": "pdf",
-   "titel": "Identität Kinder",
-   "kurz": "Wer bin ich? — Eine Frage, die das ganze Leben begleitet.\" Der Lernolotl stellt sich die größte Frage überhaupt: Wer bin ich eigentlich?",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "sorgen-aengste",
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4477419533/identitat-kinder-vorlesegeschichte",
-   "bild": "/bilder/produkte/etsy-093.jpg"
-  },
-  {
-   "id": "etsy-094",
-   "typ": "pdf",
-   "titel": "Angst bei Kindern",
-   "kurz": "Angst ist kein Fehler — sie ist ein Wächter.\" Der Lernolotl lernt eine neue Lehrerin kennen. Und plötzlich ist da dieses komische Gefühl im Bauch.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "sorgen-aengste",
-   "themen": [
-    "sorgen-aengste",
-    "schule-lernen",
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4477418017/angst-bei-kindern-vorlesegeschichte",
-   "bild": "/bilder/produkte/etsy-094.jpg"
-  },
-  {
-   "id": "etsy-096",
-   "typ": "pdf",
-   "titel": "ADHS Hausaufgaben Notfallplan - Exekutive Dysfunktion Strategien Eltern - Chunking Body Doubling Motivationshi",
-   "kurz": "Hausaufgaben dauern Stunden statt Minuten. Dein Kind blockiert komplett beim Anblick des leeren Blatts.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "schule-lernen",
-    "entdecken",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4455725829/adhs-hausaufgaben-notfallplan-exekutive",
-   "bild": "/bilder/produkte/etsy-096.jpg"
-  },
-  {
-   "id": "etsy-097",
-   "typ": "pdf",
-   "titel": "Streit Versöhnung Kinder PDF Ratgeber Nr 23",
-   "kurz": "Nach dem Streit: keiner weiß, wer anfangen soll. Dein Kind wartet — und die Freundschaft liegt auf Eis.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "freundschaft",
-   "themen": [
-    "freundschaft",
-    "familie-alltag",
-    "maerchen",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4475463145/streit-versohnung-kinder-pdf-ratgeber-nr",
-   "bild": "/bilder/produkte/etsy-097.jpg"
-  },
-  {
-   "id": "etsy-098",
-   "typ": "pdf",
-   "titel": "Gute schlechte Geheimnisse Kinder PDF Ratgeber Nr 22",
-   "kurz": "Versprich mir, dass du nichts sagst.\" — Was tut dein Kind, wenn ein Geheimnis schwer wird? Dieser Ratgeber ist eines der wichtigsten Werkzeuge für Kinderschutz im Alltag: Er erklärt den Unterschied zw",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "entdecken",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4475462657/gute-schlechte-geheimnisse-kinder-pdf",
-   "bild": "/bilder/produkte/etsy-098.jpg"
-  },
-  {
-   "id": "etsy-099",
-   "typ": "pdf",
-   "titel": "Neue Freundschaft Kinder PDF Ratgeber Nr 21",
-   "kurz": "Ein neues Kind in der Klasse. Es ist anders.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "freundschaft",
-   "themen": [
-    "freundschaft",
-    "familie-alltag",
-    "sorgen-aengste",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4475462253/neue-freundschaft-kinder-pdf-ratgeber-nr",
-   "bild": "/bilder/produkte/etsy-099.jpg"
-  },
-  {
-   "id": "etsy-100",
-   "typ": "pdf",
-   "titel": "Alleine sein wollen Kinder PDF Ratgeber Nr 20",
-   "kurz": "Dein Kind zieht sich zurück — und du weißt nicht, ob das normal ist oder ob etwas nicht stimmt. Dieser Ratgeber erklärt soziale Erschöpfung auf eine Weise, die Kinder und Eltern wirklich versteht: Man",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "freundschaft",
-   "themen": [
-    "freundschaft",
-    "familie-alltag",
-    "sorgen-aengste",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4475461337/alleine-sein-wollen-kinder-pdf-ratgeber",
-   "bild": "/bilder/produkte/etsy-100.jpg"
-  },
-  {
-   "id": "etsy-101",
-   "typ": "pdf",
-   "titel": "Einladung ablehnen Kinder PDF Ratgeber Nr 18",
-   "kurz": "Dein Kind wurde eingeladen — und will jetzt doch nicht hin. Und du weißt nicht, ob du es drängen oder lassen sollst.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "sorgen-aengste",
-   "themen": [
-    "sorgen-aengste",
-    "freundschaft",
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4475466404/einladung-ablehnen-kinder-pdf-ratgeber",
-   "bild": "/bilder/produkte/etsy-101.jpg"
-  },
-  {
-   "id": "etsy-102",
-   "typ": "pdf",
-   "titel": "Empathie Kinder PDF Ratgeber Nr 17",
-   "kurz": "Dein Kind ist nicht gefühlskalt — es kann die Gefühle anderer nur schwer lesen. Dieser Ratgeber erklärt Empathie auf eine Weise, die für neurodivergente Kinder zugänglich ist: nicht als selbstverständ",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "freundschaft",
-   "themen": [
-    "freundschaft",
-    "gefuehle",
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4475465020/empathie-kinder-pdf-ratgeber-nr-17o",
-   "bild": "/bilder/produkte/etsy-102.jpg"
-  },
-  {
-   "id": "etsy-103",
-   "typ": "pdf",
-   "titel": "Spielregeln Kinder PDF Ratgeber Nr 16",
-   "kurz": "Aber SO spielt man das nicht!\" — Dein Kind kennt die Regeln und lässt nicht locker. Dieser Ratgeber begleitet Kinder durch eines der häufigsten Konflikte beim gemeinsamen Spielen: wenn eigene Regeln a",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "freundschaft",
-    "entdecken",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4475457321/spielregeln-kinder-pdf-ratgeber-nr-17",
-   "bild": "/bilder/produkte/etsy-103.jpg"
-  },
-  {
-   "id": "etsy-104",
-   "typ": "pdf",
-   "titel": "Freundschaft endet Kinder PDF Ratgeber Nr 15",
-   "kurz": "Freundschaften enden manchmal — und für Kinder fühlt sich das an wie ein echter Verlust. Dieser Ratgeber begleitet Kinder durch das Ende einer Freundschaft: das Schweigen, die Trauer, und die Frage „W",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "freundschaft",
-   "themen": [
-    "freundschaft",
-    "gefuehle",
-    "sorgen-aengste",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4475462396/freundschaft-endet-kinder-pdf-ratgeber",
-   "bild": "/bilder/produkte/etsy-104.jpg"
-  },
-  {
-   "id": "etsy-105",
-   "typ": "pdf",
-   "titel": "Ablehnung durch Freunde Kinder PDF Ratgeber Nr 14",
-   "kurz": "Dein Kind kommt aus der Schule und sagt: „Jonas will heute nicht mit mir spielen.\" Und versteht nicht, warum. Dieser Ratgeber begleitet Kinder durch eine der verwirrendsten sozialen Erfahrungen: wenn ",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "freundschaft",
-   "themen": [
-    "freundschaft",
-    "sorgen-aengste",
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4475461670/ablehnung-durch-freunde-kinder-pdf",
-   "bild": "/bilder/produkte/etsy-105.jpg"
-  },
-  {
-   "id": "etsy-106",
-   "typ": "pdf",
-   "titel": "Wut bei Kindern PDF Ratgeber Nr 12",
-   "kurz": "Wut ist erlaubt — aber wie erkläre ich das meinem Kind, wenn alles eskaliert? Dieser Ratgeber begleitet Kinder und Eltern durch das Thema Wut: Warum sie kommt, was sie bedeutet, und was man tun kann, ",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "familie-alltag",
-    "maerchen",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4475459912/wut-bei-kindern-pdf-ratgeber-nr-12o",
-   "bild": "/bilder/produkte/etsy-106.jpg"
-  },
-  {
-   "id": "etsy-107",
-   "typ": "pdf",
-   "titel": "Besuch von Oma PDF Ratgeber Nr 13",
-   "kurz": "Gib Oma einen Kuss!\" — und dein Kind weicht zurück. Wie erkläre ich Kindern, dass sie Nein sagen dürfen?",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "entdecken",
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4475454687/besuch-von-oma-pdf-ratgeber-nr-13o",
-   "bild": "/bilder/produkte/etsy-107.jpg"
-  },
-  {
-   "id": "etsy-108",
-   "typ": "pdf",
-   "titel": "Kinder PDF Ratgeber Nr.11: Zum ersten Mal bei Freunden",
-   "kurz": "Dein Kind schläft das erste Mal bei einem Freund — und du weißt nicht, wie du es vorbereiten sollst? Dieser Familienratgeber begleitet Kinder ab 5 Jahren durch eine der aufregendsten und ungewohnteste",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "schlafen",
-   "themen": [
-    "schlafen",
-    "freundschaft",
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4475458896/kinder-pdf-ratgeber-nr11-zum-ersten-mal",
-   "bild": "/bilder/produkte/etsy-108.jpg"
-  },
-  {
-   "id": "etsy-109",
-   "typ": "pdf",
-   "titel": "Lernolotl Kita-Ratgeber KOMPLETT – Alle 10 Ausgaben",
-   "kurz": "**10 Themen. 10 Ratgeber.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "sorgen-aengste",
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4474759126/lernolotl-kita-ratgeber-komplett-alle-10",
-   "bild": "/bilder/produkte/etsy-109.jpg"
-  },
-  {
-   "id": "etsy-110",
-   "typ": "pdf",
-   "titel": "Lernolotl Ratgeber #10 – Tschüss Kita",
-   "kurz": "Gemischte Gefühle beim Kita-Abschluss begleiten – für neurodivergente Kinder & alle, die Abschiede schwer nehmen. Ab 5 Jahren.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "schule-lernen",
-    "sorgen-aengste",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4474751387/lernolotl-ratgeber-10-tschuss-kita-o",
-   "bild": "/bilder/produkte/etsy-110.jpg"
-  },
-  {
-   "id": "etsy-111",
-   "typ": "pdf",
-   "titel": "Lernolotl Ratgeber #9 – Ich will nicht schlafen!",
-   "kurz": "Wenn der Kopf nicht aufhört zu denken – Einschlafschwierigkeiten bei Kindern mit ADHS & Hochsensibilität. Ab 3 Jahren.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "schlafen",
-   "themen": [
-    "schlafen",
-    "maerchen",
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4474750349/lernolotl-ratgeber-9-ich-will-nicht",
-   "bild": "/bilder/produkte/etsy-111.jpg"
-  },
-  {
-   "id": "etsy-112",
-   "typ": "pdf",
-   "titel": "Lernolotl Ratgeber #8 – Ich weine und weiß nicht warum",
-   "kurz": "Wenn Tränen ohne Grund kommen – emotionale Dysregulation bei Kindern verstehen & begleiten. Ab 3 Jahren.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4474749273/lernolotl-ratgeber-8-ich-weine-und-weiss",
-   "bild": "/bilder/produkte/etsy-112.jpg"
-  },
-  {
-   "id": "etsy-113",
-   "typ": "pdf",
-   "titel": "Lernolotl Ratgeber #7 – Ich esse das nicht!",
-   "kurz": "Wenn Essen sich falsch anfühlt – ARFID, sensorische Überempfindlichkeit & die Drei-Löffel-Methode. Ab 3 Jahren.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "familie-alltag",
-    "entdecken",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4474647347/lernolotl-ratgeber-7-ich-esse-das-nicht",
-   "bild": "/bilder/produkte/etsy-113.jpg"
-  },
-  {
-   "id": "etsy-114",
-   "typ": "pdf",
-   "titel": "Lernolotl Ratgeber #5 – Das gehört doch mir!",
-   "kurz": "Warum Kinder unter 4 Jahren nicht wirklich teilen können – und wie Mitmachen besser funktioniert als Abgeben. Ab 3 Jahren.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "freundschaft",
-   "themen": [
-    "freundschaft",
-    "entdecken",
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4474651476/lernolotl-ratgeber-5-das-gehort-doch-mir",
-   "bild": "/bilder/produkte/etsy-114.jpg"
-  },
-  {
-   "id": "etsy-115",
-   "typ": "pdf",
-   "titel": "Lernolotl Ratgeber #6 – Wie sagt man Hallo?",
-   "kurz": "Wenn Kinder wissen, wie man Hallo sagt – und es trotzdem nicht können. Mit nonverbalen Strategien & Vorlese-Geschichte.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "freundschaft",
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4474645779/lernolotl-ratgeber-6-wie-sagt-man-hallo",
-   "bild": "/bilder/produkte/etsy-115.jpg"
-  },
-  {
-   "id": "etsy-116",
-   "typ": "pdf",
-   "titel": "Lernolotl Ratgeber #4 – Wenn der Plan sich ändert",
-   "kurz": "Für Kinder, die bei Planänderungen ausrasten – Vorlese-Geschichte + Plan-B-Strategie + Körpertechnik. Ab 3 Jahren.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "familie-alltag",
-    "entdecken",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4474649738/lernolotl-ratgeber-4-wenn-der-plan-sich",
-   "bild": "/bilder/produkte/etsy-116.jpg"
-  },
-  {
-   "id": "etsy-117",
-   "typ": "pdf",
-   "titel": "Lernolotl Ratgeber #3 – Wenn Mama geht",
-   "kurz": "Für Kinder mit Trennungsangst – Vorlese-Geschichte + Elternratgeber + die Warteglas-Methode. Ab 3 Jahren.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "sorgen-aengste",
-   "themen": [
-    "sorgen-aengste",
-    "familie-alltag",
-    "maerchen",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4474640643/lernolotl-ratgeber-3-wenn-mama-geht-o",
-   "bild": "/bilder/produkte/etsy-117.jpg"
-  },
-  {
-   "id": "etsy-118",
-   "typ": "pdf",
-   "titel": "Lernolotl Ratgeber #2 – Darf ich mitspielen?",
-   "kurz": "Wenn Kinder nicht wissen, wie sie anfangen sollen – Vorlese-Geschichte + Strategien gegen soziale Hemmschwelle, ab 3 Jahren. **Euer Kind steht am Rand des Spielplatzes und schaut zu.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "freundschaft",
-   "themen": [
-    "freundschaft",
-    "beschaeftigung",
-    "sorgen-aengste",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4474646274/lernolotl-ratgeber-2-darf-ich-mitspielen",
-   "bild": "/bilder/produkte/etsy-118.jpg"
-  },
-  {
-   "id": "etsy-119",
-   "typ": "pdf",
-   "titel": "Lernolotl Ratgeber #1 – Wenn es zu laut wird",
-   "kurz": "Für hochsensible Kinder & Kinder mit sensorischer Überlastung – Vorlese-Geschichte + Fachinput + Mitmachseiten ab 3 Jahren. **Kennt ihr das?",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4474636785/lernolotl-ratgeber-1-wenn-es-zu-laut",
-   "bild": "/bilder/produkte/etsy-119.jpg"
-  },
-  {
-   "id": "etsy-130",
-   "typ": "pdf",
-   "titel": "Gefühlskarten Kinder – 11 Gefühle Begleitung & Erziehung – Druckbare PDF Karten Eltern Grundschule Kita – Lern",
-   "kurz": "Dein Kind fühlt gerade etwas – und du weißt nicht genau, wie du es begleiten sollst? Diese 11 druckbaren Gefühlskarten helfen Eltern und Lehrkräften dabei, Kinder durch starke Gefühle zu führen.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "sorgen-aengste",
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4472000382/gefuhlskarten-kinder-11-gefuhle",
-   "bild": "/bilder/produkte/etsy-130.jpg"
-  },
-  {
-   "id": "etsy-143",
-   "typ": "pdf",
-   "titel": "Vorlesezeit-Karten – 40 Gesprächskarten zum Vorlesen für Kinder ab 3",
-   "kurz": "Nach dem Vorlesen wird's still — und dann? Diese 40 Gesprächskarten verwandeln jede Vorlesegeschichte in ein echtes Gespräch zwischen dir und deinem Kind.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "handy-medien"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4466484225/vorlesezeit-karten-40-gesprachskarten",
-   "bild": "/bilder/produkte/etsy-143.jpg"
-  },
-  {
-   "id": "etsy-153",
-   "typ": "pdf",
-   "titel": "Gefühlsgeschichten Grundschule Klasse 3–4 · Alle 11 Geschichten · Komplettpaket 8–10 Jahre · Arbeitsblätter PD",
-   "kurz": "Kinder, die Frustration als Kompass nutzen, Wut als Botschaft lesen und Einsamkeit von Alleinsein unterscheiden können – das ist emotionale Intelligenz, die ein Leben lang trägt. Dieses Komplettpaket ",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "sorgen-aengste",
-    "freundschaft"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4460318214/gefuhlsgeschichten-grundschule-klasse-34",
-   "bild": "/bilder/produkte/etsy-153.jpg"
-  },
-  {
-   "id": "etsy-154",
-   "typ": "pdf",
-   "titel": "Gefühlsgeschichten Grundschule Klasse 1–2 · Alle 11 Geschichten · Komplettpaket 6–8 Jahre · Arbeitsblätter PDF",
-   "kurz": "Ein Kind, das Wut versteht, Einsamkeit benennen kann und weiß, dass Frustration kein Zeichen von Schwäche ist – das ist emotionale Kompetenz für die Schule. Dieses Komplettpaket enthält das **Grundsch",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "sorgen-aengste",
-    "freundschaft",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4460310667/gefuhlsgeschichten-grundschule-klasse-12",
-   "bild": "/bilder/produkte/etsy-154.jpg"
-  },
-  {
-   "id": "etsy-155",
-   "typ": "pdf",
-   "titel": "Gefühlsgeschichten Kita · Alle 11 Geschichten · Komplettpaket 3–6 Jahre · Arbeitsblätter PDF · Der Lernolotl",
-   "kurz": "Angst, Wut, Eifersucht, Traurigkeit, Mut – Kinder erleben alle Gefühle. Und sie brauchen Worte dafür.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "sorgen-aengste",
-    "freundschaft"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4460309739/gefuhlsgeschichten-kita-alle-11",
-   "bild": "/bilder/produkte/etsy-155.jpg"
-  },
-  {
-   "id": "etsy-159",
-   "typ": "pdf",
-   "titel": "Complete Autism Support Bundle - Visual Structure Cards Communication Scales Schedule Routine",
-   "kurz": "**Your autistic child needs TWO things to thrive: Predictable structure (so they know what's coming) + Clear communication (so they can tell you what they need).** **Get both essential systems togethe",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4456015011/complete-autism-support-bundle-visual",
-   "bild": "/bilder/produkte/etsy-159.jpg"
-  },
-  {
-   "id": "etsy-160",
-   "typ": "pdf",
-   "titel": "Autism Communication Scales Bundle - 6 Visual Scales Regulation Sensory Meltdown Prevention - Printable PDF",
-   "kurz": "**\"How are you feeling?\" \"I don't know.\" \"Are you okay?\" \"I don't know.\" \"Do you need help?\" \"I DON'T KNOW!\"** Autistic children often can't identify or communicate their internal states – until they'",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "beschaeftigung",
-   "themen": [
-    "beschaeftigung",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4456014013/autism-communication-scales-bundle-6",
-   "bild": "/bilder/produkte/etsy-160.jpg"
-  },
-  {
-   "id": "etsy-161",
-   "typ": "pdf",
-   "titel": "Visual Daily Structure Cards Autism - 135+ Activity Cards Schedule Routine Transitions - Printable PDF Downloa",
-   "kurz": "**\"What's happening next?\" \"When is screen time?\" \"How much longer until dinner?\"** For autistic children, every transition is a crisis. Every \"surprise\" is a meltdown.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4456013023/visual-daily-structure-cards-autism-135",
-   "bild": "/bilder/produkte/etsy-161.jpg"
-  },
-  {
-   "id": "etsy-162",
-   "typ": "pdf",
-   "titel": "Homework Emergency Bundle Autism ADHD - Complete Crisis Strategies Parent Teacher Guide",
-   "kurz": "**Your child has BOTH autism AND ADHD. Or you're a teacher supporting a diverse classroom.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4456010985/homework-emergency-bundle-autism-adhd",
-   "bild": "/bilder/produkte/etsy-162.jpg"
-  },
-  {
-   "id": "etsy-163",
-   "typ": "pdf",
-   "titel": "ADHD Homework Emergency Plan - Executive Function Crisis Strategies Focus Motivation - Parent Teacher Guide PD",
-   "kurz": "**\"I'll do it later.\" Two hours pass. Still not started.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4456010085/adhd-homework-emergency-plan-executive",
-   "bild": "/bilder/produkte/etsy-163.jpg"
-  },
-  {
-   "id": "etsy-164",
-   "typ": "pdf",
-   "titel": "Autism Homework Emergency Plan - Meltdown Crisis Management Sensory Strategies - Teacher Parent Guide PDF",
-   "kurz": "**It's 7 PM. Your autistic child has been sitting at the kitchen table for an hour.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4456009329/autism-homework-emergency-plan-meltdown",
-   "bild": "/bilder/produkte/etsy-164.jpg"
-  },
-  {
-   "id": "etsy-165",
-   "typ": "pdf",
-   "titel": "6 x My Story Autism Medical Daily Life - Dentist Doctor Hospital Haircut Restaurant Shopping - Visual PDF",
-   "kurz": "**\"The dentist is going to hurt me.\" \"I don't want to get a shot.\" \"The supermarket is too loud and bright.\" \"Why does the hairdresser have to touch my hair?\"** Medical appointments and daily errands ",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4456016014/6-social-stories-autism-medical-daily",
-   "bild": "/bilder/produkte/etsy-165.jpg"
-  },
-  {
-   "id": "etsy-166",
-   "typ": "pdf",
-   "titel": "6 x My Storys Autism School Leisure - First Day School Change Train Birthday Pool - Visual PDF Download",
-   "kurz": "**\"What will happen on my first day at the new school?\" \"Everyone will look at me at the birthday party.\" \"The pool is so loud and echoey – I don't want to go.\"** School transitions and social activit",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4456015304/6-social-stories-autism-school-leisure",
-   "bild": "/bilder/produkte/etsy-166.jpg"
-  },
-  {
-   "id": "etsy-167",
-   "typ": "pdf",
-   "titel": "7 x My Storys Autism Daily Life Development - Bike Sleepover Sibling Moving Losing - Visual PDF Download",
-   "kurz": "**\"I want to ride a bike like other kids.\" \"My friend invited me to sleep over – but what if I can't sleep?\" \"We're moving – will I still be me in the new house?\"** Big developmental milestones are ha",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4456014550/7-social-stories-autism-daily-life",
-   "bild": "/bilder/produkte/etsy-167.jpg"
-  },
-  {
-   "id": "etsy-168",
-   "typ": "pdf",
-   "titel": "Complete My Storys Bundle Autism - 19 Stories Medical School Daily Life - Visual Support PDF Download",
-   "kurz": "**\"What's going to happen at the dentist?\" \"Why do we have to visit Grandma?\" \"What will happen on my first day at the new school?\"** For autistic children, the unknown is terrifying. Social Stories t",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4456005483/complete-social-stories-bundle-autism-19",
-   "bild": "/bilder/produkte/etsy-168.jpg"
-  },
-  {
-   "id": "etsy-183",
-   "typ": "pdf",
-   "titel": "Begleitgeschichten Autismus Entwicklung - Fahrrad Übernachten Alleine Geschwister Haustier Umzug Verlieren - 7",
-   "kurz": "Fahrradfahren lernen? Angst.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "schlafen",
-    "sorgen-aengste",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4455760018/social-stories-autismus-entwicklung",
-   "bild": "/bilder/produkte/etsy-183.jpg"
-  },
-  {
-   "id": "etsy-184",
-   "typ": "pdf",
-   "titel": "Begleitgeschichten: Autismus Schule Freizeit - Schulstart Schulwechsel Zug Feier Verwandte Schwimmbad - 6 Stor",
-   "kurz": "Schulstart? Überforderung.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "schule-lernen",
-   "themen": [
-    "schule-lernen",
-    "sorgen-aengste",
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4455753504/social-stories-autismus-schule-freizeit",
-   "bild": "/bilder/produkte/etsy-184.jpg"
-  },
-  {
-   "id": "etsy-185",
-   "typ": "pdf",
-   "titel": "Autismus Hausaufgaben Notfallplan - Sensorische Überlastung Struktur Meltdown Prävention - Theory of Mind Elte",
-   "kurz": "Tränen BEVOR Hausaufgaben überhaupt anfangen. Meltdowns bei Übergängen vom Spielen zum Lernen.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "schule-lernen",
-    "freundschaft",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4455735786/autismus-hausaufgaben-notfallplan",
-   "bild": "/bilder/produkte/etsy-185.jpg"
-  },
-  {
-   "id": "etsy-187",
-   "typ": "pdf",
-   "titel": "BUNDLE : Tagesplan + Regulations-Toolkit - Struktur Orientierung Kommunikation Skalen PDF Download",
-   "kurz": "**Der Tagesplan zeigt WAS passiert. Das Toolkit zeigt WIE es sich anfühlt.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "entdecken",
-   "themen": [
-    "entdecken",
-    "familie-alltag",
-    "sorgen-aengste",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4455723462/bundle-tagesplan-regulations-toolkit",
-   "bild": "/bilder/produkte/etsy-187.jpg"
-  },
-  {
-   "id": "etsy-188",
-   "typ": "pdf",
-   "titel": "Autismus Visueller Tagesplan - 135 Bildkarten Tagesstruktur ADHS - Routinen Kinder Orientierung PDF Download",
-   "kurz": "Was machen wir heute?\" - \"Wann kommt Papa?\" - \"Müssen wir danach noch einkaufen?\" **Dein autistisches Kind fragt 50 Mal am Tag nach dem Tagesablauf. Übergänge führen zu Konflikten.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "familie-alltag",
-   "themen": [
-    "familie-alltag",
-    "entdecken",
-    "schlafen",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4455716740/autismus-visueller-tagesplan-135",
-   "bild": "/bilder/produkte/etsy-188.jpg"
-  },
-  {
-   "id": "etsy-189",
-   "typ": "pdf",
-   "titel": "Autismus Schulstart Guide Eltern - Einschulung Vorbereitung Schulbegleitung Förderplan - Interaktiv Checkliste",
-   "kurz": "Der Schulstart steht bevor. Du hast 1000 Fragen: Welche Schule?",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "schule-lernen",
-   "themen": [
-    "schule-lernen",
-    "familie-alltag",
-    "schlafen",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4455678765/autismus-schulstart-guide-eltern",
-   "bild": "/bilder/produkte/etsy-189.jpg"
-  },
-  {
-   "id": "etsy-190",
-   "typ": "pdf",
-   "titel": "Nachteilsausgleich Paket ADHS Autismus - Fertige Anträge Checklisten Argumentationshilfen - Schule Studium Aus",
-   "kurz": "Schule blockt ab. \"Wir kennen uns mit Nachteilsausgleich nicht aus.\" \"Das steht nicht in unserem Schulgesetz.\" \"Ihr Kind muss sich einfach mehr anstrengen.\" **Du recherchierst monatelang.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "schlafen",
-   "themen": [
-    "schlafen",
-    "pflege-organisation",
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4455682144/nachteilsausgleich-paket-adhs-autismus",
-   "bild": "/bilder/produkte/etsy-190.jpg"
-  },
-  {
-   "id": "etsy-209",
-   "typ": "pdf",
-   "titel": "Verliebt sein Kinder",
-   "kurz": "Du musst keine perfekte Antwort haben. Du musst nur da sein — und zuhören.\" Dein Kind schläft nicht mehr.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "gefuehle",
-   "themen": [
-    "gefuehle",
-    "schlafen",
-    "sorgen-aengste",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4518539604/verliebt-sein-kinder-vorlesegeschichte",
-   "bild": "/bilder/produkte/etsy-209.jpg"
-  },
-  {
-   "id": "etsy-210",
-   "typ": "pdf",
-   "titel": "Familienspiele Geburtstag PDF – Lernolotl Spielezeit",
-   "kurz": "🎉 Lernolotl macht das Familienfest unvergesslich — 20 kooperative Spiele für alle Generationen, von 1 bis 99 Was fehlt auf jedem Fest, wenn die erste Aufregung vorbei ist? Eine Idee.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "schlafen",
-   "themen": [
-    "schlafen",
-    "familie-alltag",
-    "beschaeftigung",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4516310851/familienspiele-geburtstag-pdf-lernolotl",
-   "bild": "/bilder/produkte/etsy-210.jpg"
-  },
-  {
-   "id": "etsy-211",
-   "typ": "pdf",
-   "titel": "Reisespiele Kleinkind PDF – Lernolotl Spielezeit",
-   "kurz": "🚗 Lernolotl macht das Warten zum Abenteuer — 20 kooperative Spiele für Auto, Zug, Flugzeug und Wartezimmer „Sind wir bald da?\" Kein Elternteil kennt diese Frage nicht. Dieses Heft ändert das.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "beschaeftigung",
-   "themen": [
-    "beschaeftigung",
-    "familie-alltag",
-    "schule-lernen",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4515534580/reisespiele-kleinkind-pdf-lernolotl",
-   "bild": "/bilder/produkte/etsy-211.jpg"
-  },
-  {
-   "id": "etsy-212",
-   "typ": "pdf",
-   "titel": "Draußen Spiele Kleinkind PDF – Lernolotl Spielezeit",
-   "kurz": "🌿 Lernolotl macht die Natur zum Spielfeld — 20 kooperative Draußen-Spiele für Garten, Park, Spielplatz und Wiese Die Natur ist der beste Spielplatz. Aber manchmal braucht man eine Idee, um loszulegen.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "entdecken",
-   "themen": [
-    "entdecken",
-    "beschaeftigung",
-    "familie-alltag",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4515247984/draussen-spiele-kleinkind-pdf-lernolotl",
-   "bild": "/bilder/produkte/etsy-212.jpg"
-  },
-  {
-   "id": "etsy-213",
-   "typ": "pdf",
-   "titel": "Drinnen Spiele Kleinkind PDF – Lernolotl Spielezeit",
-   "kurz": "Lernolotl macht den Regentag zum Abenteuer — 20 kooperative Drinnen-Spiele für Wohnzimmer, Flur und Küche Draußen regnet es. Drinnen ist Langeweile.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "beschaeftigung",
-   "themen": [
-    "beschaeftigung",
-    "familie-alltag",
-    "schule-lernen",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4514689889/drinnen-spiele-kleinkind-pdf-lernolotl",
-   "bild": "/bilder/produkte/etsy-213.jpg"
-  },
-  {
-   "id": "etsy-214",
-   "typ": "pdf",
-   "titel": "Badewanne Spiele Kleinkind PDF – Lernolotl Spielezeit",
-   "kurz": "Lernolotl macht die Badewanne zum Spielfeld — 20 kooperative Wasserspiele für drinnen und draußen Wie oft endet die Badezeit in Langeweile — oder im Streit, wer gewinnt? Dieses Heft ändert das.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "beschaeftigung",
-   "themen": [
-    "beschaeftigung",
-    "schule-lernen",
-    "maerchen",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4514072298/badewanne-spiele-kleinkind-pdf-lernolotl",
-   "bild": "/bilder/produkte/etsy-214.jpg"
-  },
-  {
-   "id": "etsy-215",
-   "typ": "pdf",
-   "titel": "Schulstart Bundle PDF – Schulstarter-Heft + Begleitgeschichte",
-   "kurz": "🌿 Alles, was dein Kind für den Schulstart braucht — in einem Download. Motorisch vorbereitet.",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "schule-lernen",
-   "themen": [
-    "schule-lernen",
-    "sorgen-aengste",
-    "gefuehle",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4512028123/schulstart-bundle-pdf-schulstarter-heft",
-   "bild": "/bilder/produkte/etsy-215.jpg"
-  },
-  {
-   "id": "etsy-216",
-   "typ": "pdf",
-   "titel": "Schulvorbereitung Heft PDF – Lernolotl Schulstarter",
-   "kurz": "Lernolotl macht sich bereit — Das Schulstarter-Heft für alle Kinder Dein Kind soll im Herbst in die Schule — und du fragst dich: Ist es wirklich bereit? Nicht nur beim ABC und Zählen, sondern auch bei",
-   "alter": "",
-   "reihe": "",
-   "band": "",
-   "hauptthema": "schule-lernen",
-   "themen": [
-    "schule-lernen",
-    "gefuehle",
-    "handy-medien",
-    "autismus-adhs"
-   ],
-   "amazon": null,
-   "asin": null,
-   "etsy": "https://www.etsy.com/de/listing/4512001780/schulvorbereitung-heft-pdf-lernolotl",
-   "bild": "/bilder/produkte/etsy-216.jpg"
   },
   {
    "id": "kdp-048",
@@ -3405,7 +952,6 @@
    ],
    "amazon": "https://www.amazon.de/dp/B0HKDXXFGT",
    "asin": "B0HKDXXFGT",
-   "etsy": null,
    "seite": "/buecher/der-ruhe-same/",
    "bild": "/bilder/produkte/kdp-048.jpg"
   }

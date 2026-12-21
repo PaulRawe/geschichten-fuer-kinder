@@ -212,7 +212,7 @@ FUSS = """</main>
 """
 
 WERBEHINWEIS = ('<p class="werbehinweis"><strong>Anzeige:</strong> Diese Seite stellt eigene '
-                'B&uuml;cher und Materialien vor. Die Links f&uuml;hren zu Amazon und Etsy; beim '
+                'B&uuml;cher und Materialien vor. Die Links f&uuml;hren zu Amazon; beim '
                 'Kauf dort erhalten wir eine Verg&uuml;tung. F&uuml;r dich &auml;ndert sich der '
                 'Preis dadurch nicht. Die Geschichten auf dieser Website bleiben kostenlos.</p>')
 
