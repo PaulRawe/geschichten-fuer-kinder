@@ -56,7 +56,7 @@ transition:transform .2s;}}
 <section class="ll-book-box">
   <div class="ll-book-cover"><img src="{book['cover']}" alt="Buchcover: {book['title']}" loading="lazy"></div>
   <div class="ll-book-info">
-    <div class="ll-book-label">📖 Jetzt als Buch</div>
+    <div class="ll-book-label">📖 Anzeige · Jetzt als Buch</div>
     <h3 class="ll-book-title">{book['title']}</h3>
     <p class="ll-book-desc">{book['blurb']}</p>
     <a href="{book['amazon']}" class="ll-book-btn" target="_blank" rel="noopener sponsored">Bei Amazon ansehen →</a>
@@ -138,7 +138,7 @@ box-shadow:0 10px 26px rgba(90,125,149,0.2);}}
 .ll-shelf-cta{{font-size:.75em;font-weight:800;color:#c45d00;}}
 </style>
 <section class="ll-shelf-section fade-in">
-  <span class="section-label">📚 Zum Vorlesen &amp; Behalten</span>
+  <span class="section-label">📚 Anzeige · Zum Vorlesen &amp; Behalten</span>
   <h2 class="section-title">Alle Bücher auf einen Blick</h2>
   <p class="section-intro">Die Geschichten gibt's auch gedruckt – zum Mitnehmen, Verschenken und Vorlesen ganz ohne Bildschirm.</p>
   <div class="ll-shelf-grid">

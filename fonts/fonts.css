@@ -1,0 +1,9 @@
+/* Schriften lokal (statt Google Fonts) – seit 21.12.2026. Quelle: Fontsource (SIL Open Font License). */
+@font-face{font-family:'Nunito';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/nunito-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:600;font-display:swap;src:url('/fonts/nunito-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:700;font-display:swap;src:url('/fonts/nunito-latin-700-normal.woff2') format('woff2')}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:800;font-display:swap;src:url('/fonts/nunito-latin-800-normal.woff2') format('woff2')}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:900;font-display:swap;src:url('/fonts/nunito-latin-900-normal.woff2') format('woff2')}
+@font-face{font-family:'Fredoka One';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/fredoka-one-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Andika';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/andika-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Andika';font-style:normal;font-weight:700;font-display:swap;src:url('/fonts/andika-latin-700-normal.woff2') format('woff2')}
