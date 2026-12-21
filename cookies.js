@@ -427,3 +427,65 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     }
 });
+
+/* =====================================
+   Hinweis beim Verlassen der Seite (seit 21.12.2026)
+   Kinderseiten-Standard (Seitenstark 6.2): Bevor ein Link zu einer fremden Seite geöffnet wird,
+   erscheint ein freundlicher Hinweis mit „Beim Lernolotl bleiben“.
+   Nicht im Erwachsenenbereich /buecher/. Keine Daten, nichts gespeichert.
+   ===================================== */
+(function () {
+    if (window.lernolotlAusgang) return;
+    window.lernolotlAusgang = true;
+    if (location.pathname.indexOf('/buecher/') === 0) return;
+    var EIGEN = ['lernolotl.de', 'www.lernolotl.de'];
+
+    function zeige(link, u) {
+        var alt = document.getElementById('lz-ausgang');
+        if (alt) alt.remove();
+        var host = u.host.replace(/^www\./, '');
+        var box = document.createElement('div');
+        box.id = 'lz-ausgang';
+        box.setAttribute('role', 'dialog');
+        box.setAttribute('aria-modal', 'true');
+        box.setAttribute('aria-labelledby', 'lz-ausgang-titel');
+        box.style.cssText = 'position:fixed;inset:0;z-index:99999;background:rgba(20,40,45,.55);display:flex;align-items:center;justify-content:center;padding:18px;font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif';
+        box.innerHTML =
+            '<div style="background:#fff;border-radius:22px;max-width:440px;width:100%;padding:26px 24px;box-shadow:0 14px 40px rgba(0,0,0,.3);text-align:center;color:#333;line-height:1.55">' +
+            '<div style="font-size:2.4rem" aria-hidden="true">🐾</div>' +
+            '<h2 id="lz-ausgang-titel" style="color:#2A6F77;font-size:1.35rem;margin:6px 0 10px">Du verlässt jetzt den Lernolotl</h2>' +
+            '<p style="margin:0 0 8px">Die nächste Seite ist von jemand anderem: <strong></strong>.<br>Dort gelten andere Regeln.</p>' +
+            '<p style="margin:0 0 18px;font-size:.95rem">Bist du ein Kind? Dann frag lieber einen Erwachsenen, bevor du weiterklickst.</p>' +
+            '<div style="display:flex;flex-direction:column;gap:10px">' +
+            '<button type="button" data-a="bleiben" style="background:#2A9DAB;color:#fff;border:0;border-radius:14px;padding:13px 18px;font-size:1rem;font-weight:700;cursor:pointer">Beim Lernolotl bleiben</button>' +
+            '<button type="button" data-a="weiter" style="background:#fff;color:#1a7a86;border:2px solid #2A9DAB;border-radius:14px;padding:11px 18px;font-size:.95rem;font-weight:600;cursor:pointer">Weiter zur anderen Seite</button>' +
+            '</div></div>';
+        box.querySelector('strong').textContent = host;
+        function zu() { box.remove(); document.removeEventListener('keydown', taste); try { link.focus(); } catch (x) {} }
+        function taste(e) { if (e.key === 'Escape') zu(); }
+        box.addEventListener('click', function (e) {
+            var a = e.target.getAttribute && e.target.getAttribute('data-a');
+            if (e.target === box || a === 'bleiben') { zu(); return; }
+            if (a === 'weiter') {
+                zu();
+                if (link.target === '_blank') { window.open(u.href, '_blank', 'noopener'); }
+                else { location.href = u.href; }
+            }
+        });
+        document.addEventListener('keydown', taste);
+        document.body.appendChild(box);
+        box.querySelector('[data-a="bleiben"]').focus();
+    }
+
+    document.addEventListener('click', function (e) {
+        if (e.defaultPrevented || e.button !== 0) return;
+        var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a || a.hasAttribute('download')) return;
+        var u;
+        try { u = new URL(a.href, location.href); } catch (x) { return; }
+        if (u.protocol !== 'http:' && u.protocol !== 'https:') return;
+        if (u.host === location.host || EIGEN.indexOf(u.host) !== -1) return;
+        e.preventDefault();
+        zeige(a, u);
+    });
+})();

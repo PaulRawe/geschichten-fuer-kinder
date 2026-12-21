@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Für Kinder erklärt: Wer macht die Lernolotl-Seite, was ist Werbung, was passiert mit deinen Daten und wen kannst du fragen? Mit Tipps für gute Kinderseiten.">
+    <link rel="canonical" href="https://www.lernolotl.de/fuer-kinder.html">
+    <title>Für Kinder: Wer macht den Lernolotl? | Der Lernolotl</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .sticky-nav {
+            position: sticky;
+            top: 20px;
+            background: white;
+            border-radius: 20px;
+            padding: 15px 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            z-index: 100;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            font-size: 0.95em;
+        }
+
+        .back-link:hover {
+            color: #764ba2;
+            transform: translateX(-5px);
+        }
+
+        .content-section {
+            background: white;
+            border-radius: 25px;
+            padding: 50px 40px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 30px;
+            text-align: center;
+            font-weight: 700;
+        }
+
+        .intro-image {
+            text-align: center;
+            margin: 30px 0;
+            font-size: 4em;
+        }
+
+        .text-content {
+            color: #555;
+            font-size: 1.1em;
+            line-height: 1.9;
+            max-width: 750px;
+            margin: 0 auto;
+        }
+
+        .text-content p {
+            margin-bottom: 20px;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #ffeaa7 0%, #fdcb6e 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            border-left: 5px solid #f39c12;
+        }
+
+        .highlight-box h3 {
+            color: #d35400;
+            font-size: 1.4em;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .highlight-box p {
+            color: #2c3e50;
+            font-size: 1.05em;
+            line-height: 1.7;
+            margin-bottom: 10px;
+        }
+
+        .values-section {
+            background: linear-gradient(135deg, #a8e6cf 0%, #7ed6df 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+        }
+
+        .values-section h3 {
+            color: #006266;
+            font-size: 1.4em;
+            margin-bottom: 20px;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        .values-list {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .value-item {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .value-icon {
+            font-size: 1.8em;
+            flex-shrink: 0;
+        }
+
+        .value-text {
+            flex: 1;
+        }
+
+        .value-text strong {
+            color: #006266;
+            display: block;
+            margin-bottom: 5px;
+            font-size: 1.1em;
+        }
+
+        .signature {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 2px solid #e0e0e0;
+            color: #666;
+            font-style: italic;
+        }
+
+        footer {
+            background: white;
+            border-radius: 25px;
+            padding: 40px;
+            margin-top: 50px;
+            text-align: center;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+        }
+
+        .footer-brand {
+            color: #667eea;
+            font-weight: 700;
+            font-size: 1.3em;
+            margin-bottom: 10px;
+        }
+
+        .footer-tagline {
+            color: #999;
+            margin-bottom: 25px;
+            font-size: 0.95em;
+        }
+
+        .footer-links {
+            margin: 25px 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .footer-links a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1em;
+            transition: all 0.3s;
+            padding: 5px 0;
+            position: relative;
+        }
+
+        .footer-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #764ba2;
+            transition: width 0.3s;
+        }
+
+        .footer-links a:hover::after {
+            width: 100%;
+        }
+
+        .footer-links a:hover {
+            color: #764ba2;
+        }
+
+        .footer-info {
+            color: #999;
+            font-size: 0.85em;
+            margin-top: 25px;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 15px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            .content-section {
+                padding: 35px 25px;
+            }
+
+            .text-content {
+                font-size: 1.05em;
+            }
+
+            footer {
+                padding: 30px 20px;
+            }
+
+            .footer-links {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.7em;
+            }
+
+            .text-content {
+                font-size: 1em;
+                line-height: 1.8;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="consent.css">
+
+    <style>
+        .karte{background:#fff;border-radius:22px;padding:28px 30px;margin-bottom:24px;box-shadow:0 10px 30px rgba(0,0,0,.12);line-height:1.7;font-size:1.08rem}
+        .karte h1{font-size:2rem;color:#2A6F77;margin-bottom:10px}
+        .karte h2{font-size:1.4rem;color:#2A6F77;margin-bottom:12px;display:flex;gap:10px;align-items:center}
+        .karte p{margin-bottom:12px}
+        .karte ul{margin:0 0 12px 22px}
+        .karte li{margin-bottom:6px}
+        .karte a{color:#1a7a86;font-weight:600}
+        .hallo{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+        .hallo img{width:130px;height:130px}
+        .hallo div{flex:1;min-width:220px}
+        .inhalt{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+        .inhalt a{background:#e8f6f4;border-radius:999px;padding:7px 14px;text-decoration:none;font-size:.95rem}
+        .tipp{background:#fff7e6;border-left:6px solid #f0b429;border-radius:12px;padding:14px 18px;margin:12px 0}
+        .linktipps{list-style:none;margin-left:0 !important;padding:0}
+        .linktipps li{background:#f4fbfa;border-radius:14px;padding:12px 16px;margin-bottom:10px}
+        .knopf-mail{display:inline-block;background:#2A9DAB;color:#fff !important;text-decoration:none;border-radius:14px;padding:12px 20px;margin:6px 0 10px}
+        .klein{font-size:.92rem;color:#555}
+        @media (max-width:600px){.karte{padding:22px 18px;font-size:1rem}.karte h1{font-size:1.6rem}}
+    </style>
+</head>
+<body>
+    <div id="cookieBanner" class="cookie-banner">
+        <div class="cookie-content">
+            <div class="cookie-text">
+                <strong>🍪 Wir verwenden Cookies</strong><br>
+                Diese Website nutzt eine anonyme, cookiefreie Reichweitenmessung. Werbe- oder Tracking-Cookies werden nicht gesetzt. Weitere Informationen finden Sie in unserer <a href="datenschutz.html">Datenschutzerklärung</a>.
+            </div>
+            <div class="cookie-buttons">
+                <button class="cookie-btn cookie-accept" onclick="acceptCookies()">Alle akzeptieren</button>
+                <button class="cookie-btn cookie-decline" onclick="declineCookies()">Nur notwendige</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <nav class="sticky-nav">
+            <a href="index.html" class="back-link"><span>←</span><span>Zurück zur Startseite</span></a>
+        </nav>
+
+        <section class="karte" id="hallo">
+            <div class="hallo">
+                <img src="lernolotl-icon.webp" alt="Der Lernolotl: ein kleiner, grüner Axolotl mit runder Brille" width="130" height="130">
+                <div>
+                    <h1>Hallo! Hier ist der Lernolotl 👋</h1>
+                    <p>Schön, dass du da bist! Diese Seite ist <strong>für dich</strong>. Hier erfährst du, wer den Lernolotl macht, was mit deinen Daten passiert und wen du fragen kannst.</p>
+                    <p>Wer ich bin, was ich mag und was mir schwerfällt, steht in meinem <a href="lernolotl/lernolotl-steckbrief.html">Steckbrief</a>.</p>
+                </div>
+            </div>
+            <div class="inhalt" aria-label="Inhalt dieser Seite">
+                <a href="#machen">Was kann ich hier machen?</a>
+                <a href="#wer">Wer macht diese Seite?</a>
+                <a href="#werbung">Was ist Werbung?</a>
+                <a href="#daten">Meine Daten</a>
+                <a href="#fragen">Fragen und Hilfe</a>
+                <a href="#linktipps">Andere gute Kinderseiten</a>
+            </div>
+        </section>
+
+        <section class="karte" id="machen">
+            <h2><span aria-hidden="true">📖</span> Was kannst du hier machen?</h2>
+            <ul>
+                <li><strong>Geschichten lesen</strong> oder dir vorlesen lassen: über Gefühle, Freunde, Kita, Schule, Tiere und Abenteuer. <a href="/bibliothek/">Zur Bibliothek</a></li>
+                <li><strong>Den Lernolotl kennenlernen:</strong> In <a href="lernolotl/lernolotls-welt.html">Lernolotls Welt</a> erlebst du ihn in der Kita, in der Schule, beim Sport und mit seinen Freunden.</li>
+                <li><strong>Spielen und lernen</strong> im <a href="/spiele/">Lernolotl-Teich</a>.</li>
+            </ul>
+            <p>Alles hier ist <strong>kostenlos</strong>. Du musst dich nicht anmelden und keinen Namen eingeben.</p>
+            <p>Unter vielen Geschichten stehen Fragen zum Gespräch. Die kannst du nach dem Lesen mit einem Erwachsenen besprechen.</p>
+        </section>
+
+        <section class="karte" id="wer">
+            <h2><span aria-hidden="true">🏠</span> Wer macht diese Seite?</h2>
+            <p>Die Lernolotl-Seite macht <strong>Paul</strong>. Er ist Papa von zwei Kindern und schreibt die Geschichten.</p>
+            <p><strong>Elisabeth</strong> ist Grundschullehrerin. Sie hilft dabei, dass die Geschichten gut zu Kindern passen.</p>
+            <p>Die beiden wohnen in Marl. Das ist eine Stadt in Nordrhein-Westfalen.</p>
+            <p>Warum gibt es den Lernolotl? Eines ihrer Kinder braucht Geschichten, die ruhig und klar sind. So eine Seite haben sie nicht gefunden. Also haben sie sie selbst gemacht – für alle Kinder.</p>
+            <p class="klein">Für Erwachsene: Alle genauen Angaben stehen im <a href="impressum.html">Impressum</a>. Mehr über die Familie steht unter <a href="ueber-uns.html">Über uns</a>.</p>
+        </section>
+
+        <section class="karte" id="werbung">
+            <h2><span aria-hidden="true">🛒</span> Was ist Werbung? Gibt es hier Werbung?</h2>
+            <p><strong>Werbung</strong> will, dass du etwas haben möchtest und dass jemand Geld dafür bezahlt. Werbung zeigt Dinge oft schöner, als sie wirklich sind.</p>
+            <p>Hier gibt es <strong>keine Werbung von fremden Firmen</strong>. Manchmal zeigen wir aber unsere <strong>eigenen Bücher und Karten</strong>. Daneben steht dann das Wort „Anzeige“ oder es geht zu einer Seite für Erwachsene. Diese Hinweise sind <strong>für Erwachsene</strong>.</p>
+            <div class="tipp">💡 Du musst hier <strong>nie etwas kaufen</strong>. Alle Geschichten kannst du kostenlos lesen. Wenn du auf einen Kauf-Knopf stößt: Frag einen Erwachsenen.</div>
+        </section>
+
+        <section class="karte" id="daten">
+            <h2><span aria-hidden="true">🔒</span> Was passiert mit deinen Daten?</h2>
+            <p><strong>Daten</strong> sind Dinge über dich: zum Beispiel dein Name, dein Alter oder wo du wohnst.</p>
+            <ul>
+                <li>Du musst hier <strong>keinen Namen</strong>, kein Alter und keine Adresse eingeben.</li>
+                <li>Wir zählen nur, <strong>wie oft</strong> eine Seite angeschaut wird. Wer du bist, wissen wir dabei nicht.</li>
+                <li>Wenn sich ein Spiel deine Punkte merkt, bleibt das <strong>nur auf deinem Gerät</strong>.</li>
+                <li>Wir benutzen keine Werbe-Cookies. Cookies sind kleine Merkzettel, die manche Internetseiten auf deinem Gerät speichern.</li>
+            </ul>
+            <p class="klein">Für Erwachsene: Alles Genaue steht in der <a href="datenschutz.html">Datenschutzerklärung</a> und der <a href="cookie-richtlinie.html">Cookie-Richtlinie</a>.</p>
+        </section>
+
+        <section class="karte" id="fragen">
+            <h2><span aria-hidden="true">✉️</span> Du hast eine Frage? Etwas stimmt nicht?</h2>
+            <p>Hast du eine Frage zum Lernolotl? Hast du einen Fehler gefunden oder hast du eine Idee für eine Geschichte? Dann schreib uns!</p>
+            <a class="knopf-mail" href="mailto:kontakt@lernolotl.de?subject=Frage%20an%20den%20Lernolotl">✉️ Nachricht an den Lernolotl schreiben</a>
+            <ul>
+                <li>Frag am besten einen <strong>Erwachsenen</strong>, ob er dir beim Schreiben hilft.</li>
+                <li>Dein <strong>Vorname</strong> reicht. Schreib keinen Nachnamen, keine Adresse und keine Telefonnummer.</li>
+                <li>Wir lesen jede Nachricht und antworten so schnell wir können.</li>
+            </ul>
+            <div class="tipp">💛 <strong>Hast du im Internet etwas gesehen, das dir Angst macht oder dich traurig macht?</strong> Mach die Seite zu und erzähl es einem Erwachsenen, dem du vertraust. Du kannst auch bei der <strong>Nummer gegen Kummer</strong> anrufen: <strong>116 111</strong>. Der Anruf ist kostenlos und du musst deinen Namen nicht sagen.</div>
+        </section>
+
+        <section class="karte" id="linktipps">
+            <h2><span aria-hidden="true">🧭</span> Andere gute Seiten für Kinder</h2>
+            <p>Diese Seiten sind für Kinder gemacht. Wenn du draufklickst, verlässt du den Lernolotl. Der Lernolotl fragt dich vorher noch einmal.</p>
+            <ul class="linktipps">
+                <li><a href="https://www.fragfinn.de/" rel="noopener">fragFINN</a> – eine Suchmaschine nur mit geprüften Kinderseiten.</li>
+                <li><a href="https://www.internet-abc.de/" rel="noopener">Internet-ABC</a> – hier lernst du, wie das Internet funktioniert und wie du sicher surfst.</li>
+                <li><a href="https://seitenstark.de/" rel="noopener">Seitenstark</a> – viele gute Kinderseiten an einem Ort.</li>
+                <li><a href="https://www.klick-tipps.net/" rel="noopener">Klick-Tipps</a> – Tipps für gute Seiten und Apps für Kinder.</li>
+                <li><a href="https://www.kindersache.de/" rel="noopener">Kindersache</a> – Mitmachen, Kinderrechte und Nachrichten für Kinder.</li>
+            </ul>
+            <p class="klein">Erwachsene finden Informationen zu Zielen, Alter und Werbung unter <a href="fuer-erwachsene.html">Für Eltern und Fachkräfte</a>.</p>
+        </section>
+
+        <footer>
+            <p class="footer-brand">Der Lernolotl</p>
+            <p class="footer-tagline">Pädagogisch aufgewertete Vorlesegeschichten</p>
+            
+            <div class="footer-links">
+                <a href="/buecher/">Bücher</a>
+                <a href="impressum.html">Impressum</a>
+                <a href="datenschutz.html">Datenschutz</a>
+                <a href="cookie-richtlinie.html">Cookie-Richtlinie</a>
+                <a href="kontakt.html">Kontakt</a>
+                <a href="ueber-uns.html">Über uns</a>
+                <a href="fuer-kinder.html">Für Kinder</a>
+                <a href="fuer-erwachsene.html">Für Eltern &amp; Fachkräfte</a>
+            </div>
+
+            <div class="footer-info">
+                <p style="margin-top: 15px; font-size: 0.85em;">
+                    © 2026 Der Lernolotl – Alle Rechte vorbehalten
+                </p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="cookies.js"></script>
+<!-- bibliothek-link -->
+<style>
+.bib-sticky{position:fixed;right:18px;bottom:18px;z-index:9000;display:inline-flex;
+  align-items:center;gap:9px;background:#5a7d95;color:#fff;text-decoration:none;
+  font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;font-weight:700;font-size:.95rem;
+  padding:13px 20px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.25);
+  transition:transform .15s ease,background .15s ease;}
+.bib-sticky:hover,.bib-sticky:focus{background:#4a6d85;transform:translateY(-2px);color:#fff;}
+.bib-sticky:focus-visible{outline:3px solid #fff;outline-offset:2px;}
+.bib-sticky .bib-ico{font-size:1.1rem;line-height:1;}
+@media (max-width:640px){
+  .bib-sticky{right:12px;bottom:12px;padding:11px 16px;font-size:.88rem;}
+}
+@media print{.bib-sticky{display:none;}}
+@media (prefers-reduced-motion:reduce){.bib-sticky{transition:none;}}
+</style>
+<a class="bib-sticky" href="/bibliothek/" aria-label="Zur Lernolotl-Bibliothek">
+  <span class="bib-ico" aria-hidden="true">&#128218;</span>
+  <span>Zur Bibliothek</span>
+</a>
+<script>
+/* Haelt den Button frei von anderen fest positionierten Leisten
+   (Bundle-Leiste, Cookie-Banner), damit nichts ueberlappt. */
+(function(){
+  function hoehe(sel){
+    var e=document.querySelector(sel);
+    if(!e) return 0;
+    var s=getComputedStyle(e);
+    if(s.display==='none'||s.visibility==='hidden'||s.opacity==='0') return 0;
+    var r=e.getBoundingClientRect();
+    if(r.height===0) return 0;
+    if(r.bottom < window.innerHeight - 4) return 0;
+    return r.height;
+  }
+  function anpassen(){
+    var b=document.querySelector('.bib-sticky');
+    if(!b) return;
+    var h=Math.max(hoehe('.sticky-bundle-bar'), hoehe('.cookie-banner.show'));
+    if(h) b.style.bottom=(h+14)+'px';
+    if(!h) b.style.removeProperty('bottom');
+  }
+  window.addEventListener('load',anpassen);
+  window.addEventListener('resize',anpassen);
+  window.addEventListener('scroll',anpassen,{passive:true});
+  document.addEventListener('click',function(){ setTimeout(anpassen,80); });
+  setTimeout(anpassen,1500);
+})();
+</script>
+<!-- /bibliothek-link -->
+</body>
+</html>
