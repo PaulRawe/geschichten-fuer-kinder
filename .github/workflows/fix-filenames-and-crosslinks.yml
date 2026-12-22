@@ -194,7 +194,7 @@ jobs:
           def relhref(from_file, to_file):
               return os.path.relpath(to_file, start=os.path.dirname(from_file) or ".").replace(os.sep, "/")
 
-          def build_box(items, box_title, icon="📖"):
+          def build_box(items, box_title, icon="<img class='lz-ico' src='/bilder/lernolotl-ui/liest.webp' alt='' aria-hidden='true' width='64' height='64' loading='lazy' style='height:1.4em;width:auto;vertical-align:-0.32em;margin-right:.15em'>"):
               style = """
           <style>
           .ll-related-box {max-width:900px;margin:40px auto;padding:30px 28px;background:#fff7ed;border-radius:20px;border:2px solid #fed7aa;box-shadow:0 8px 24px rgba(0,0,0,0.06);font-family:'Nunito','Segoe UI',Verdana,sans-serif;}
@@ -216,7 +216,7 @@ jobs:
               </a>''')
               return f'''{MARK_START}{style}
           <section class="ll-related-box">
-            <h3>{icon} {box_title}</h3>
+            <h3>{icon}{box_title}</h3>
             <div class="ll-related-grid">
           {chr(10).join(cards)}
             </div>
@@ -251,7 +251,7 @@ jobs:
                   t = categories[CAT_ORDER[(ci + step) % N_CATS]]
                   hub_items.append({"href": relhref(d["hub"], t["hub"]), "label": "Weitere Welt",
                                      "title": t["hub_title"], "desc": f'{len(t["stories"])} Geschichten'})
-              inject(d["hub"], build_box(hub_items, "Entdecke weitere Welten", icon="🗺️"))
+              inject(d["hub"], build_box(hub_items, "Entdecke weitere Welten", icon="<img class='lz-ico' src='/bilder/lernolotl-ui/ausflug.webp' alt='' aria-hidden='true' width='64' height='64' loading='lazy' style='height:1.4em;width:auto;vertical-align:-0.32em;margin-right:.15em'>"))
               injected += 1
 
           print(f"[3/3] {injected} Seiten mit Querverlinkungs-Box versehen.")

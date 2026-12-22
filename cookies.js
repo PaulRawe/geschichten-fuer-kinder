@@ -225,7 +225,7 @@ document.addEventListener('DOMContentLoaded', function () {
         box.style.cssText = 'position:fixed;inset:0;z-index:99999;background:rgba(20,40,45,.55);display:flex;align-items:center;justify-content:center;padding:18px;font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif';
         box.innerHTML =
             '<div style="background:#fff;border-radius:22px;max-width:440px;width:100%;padding:26px 24px;box-shadow:0 14px 40px rgba(0,0,0,.3);text-align:center;color:#333;line-height:1.55">' +
-            '<div style="font-size:2.4rem" aria-hidden="true">🐾</div>' +
+            '<img src="/bilder/lernolotl-ui/winkt.webp" alt="" aria-hidden="true" width="72" height="72" style="display:block;margin:0 auto">' +
             '<h2 id="lz-ausgang-titel" style="color:#2A6F77;font-size:1.35rem;margin:6px 0 10px">Du verlässt jetzt den Lernolotl</h2>' +
             '<p style="margin:0 0 8px">Die nächste Seite ist von jemand anderem: <strong></strong>.<br>Dort gelten andere Regeln.</p>' +
             '<p style="margin:0 0 18px;font-size:.95rem">Bist du ein Kind? Dann frag lieber einen Erwachsenen, bevor du weiterklickst.</p>' +
