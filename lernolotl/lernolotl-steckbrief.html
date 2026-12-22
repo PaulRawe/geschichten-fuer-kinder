@@ -388,6 +388,19 @@
         .familie-desc { font-size: 0.88em; color: var(--text-soft); line-height: 1.55; }
 
         /* CREW GRUPPEN */
+        /* Steckbrief-Crew: Zweizeiler beim Drüberfahren (PC) bzw. Antippen (Handy) – 22.12.2026 */
+        .crew-card { cursor: pointer; position: relative; }
+        .crew-card::after { content: "i"; position: absolute; top: 8px; right: 10px; width: 18px; height: 18px; border-radius: 50%; background: var(--primary-mid, #7b9eb5); color: #fff; font: 700 12px/18px Georgia, serif; text-align: center; opacity: .55; }
+        .crew-info { max-height: 0; overflow: hidden; opacity: 0; font-size: .88em; line-height: 1.45; color: #3f5d72; margin-top: 0; transition: max-height .3s ease, opacity .25s ease, margin-top .3s ease; }
+        .crew-card.offen .crew-info { max-height: 140px; opacity: 1; margin-top: 6px; }
+        .crew-card.offen::after { opacity: 0; }
+        @media (hover: hover) {
+            .crew-card:hover .crew-info, .crew-card:focus-visible .crew-info { max-height: 140px; opacity: 1; margin-top: 6px; }
+            .crew-card:hover::after { opacity: 0; }
+        }
+        .crew-card:focus-visible { outline: 3px solid #f0b429; outline-offset: 2px; }
+        .crew-grid { align-items: start; }
+        .crew-hinweis { text-align: center; font-size: .85em; color: #6b8799; margin: -12px 0 22px; }
         .crew-divider { margin: 40px 0 28px; text-align: center; position: relative; }
         .crew-divider::before {
             content: ''; position: absolute; top: 50%; left: 0; right: 0; height: 1.5px;
@@ -682,21 +695,22 @@
             <!-- DIE CREW AUS ALLEN WELTEN -->
             <div class="crew-divider"><span>🌍 Die ganze Crew</span></div>
             <p class="section-intro" style="margin-bottom:24px;">Diese Gesichter begleiten den Lernolotl durch seinen Alltag — in der Kita, der Schule, beim Sport und unter Freunden.</p>
+            <p class="crew-hinweis">Tipp auf ein Gesicht – oder fahr mit der Maus darüber –, dann erfährst du mehr.</p>
 
             <div class="crew-group">
                 <div class="crew-group-title">🌈 Kita <span class="crew-group-count">— 3–6 Jahre</span></div>
                 <div class="crew-grid">
-                    <div class="crew-card">
+                    <div class="crew-card" tabindex="0" role="button" aria-expanded="false">
                         <img loading="lazy" decoding="async" src="char-kita-frau-brandt.webp" alt="Frau Brandt" class="crew-avatar" onerror="this.src='/lernolotl-icon.png'">
-                        <div><div class="crew-name">Frau Brandt</div><div class="crew-role">Erzieherin</div></div>
+                        <div><div class="crew-name">Frau Brandt</div><div class="crew-role">Erzieherin</div><div class="crew-info">Die Erzieherin in der Kita. Sie spricht ruhig und freundlich – und sagt es dem Lernolotl, wenn er mutig war.</div></div>
                     </div>
-                    <div class="crew-card">
+                    <div class="crew-card" tabindex="0" role="button" aria-expanded="false">
                         <img loading="lazy" decoding="async" src="char-kita-mia.webp" alt="Mia" class="crew-avatar" onerror="this.src='/lernolotl-icon.png'">
-                        <div><div class="crew-name">Mia</div><div class="crew-role">Kitafreundin</div></div>
+                        <div><div class="crew-name">Mia</div><div class="crew-role">Kitafreundin</div><div class="crew-info">Lernolotls beste Kitafreundin. Sie ist flink, fröhlich und singt immer am lautesten mit.</div></div>
                     </div>
-                    <div class="crew-card">
+                    <div class="crew-card" tabindex="0" role="button" aria-expanded="false">
                         <img loading="lazy" decoding="async" src="char-kita-ben.webp" alt="Ben" class="crew-avatar" onerror="this.src='/lernolotl-icon.png'">
-                        <div><div class="crew-name">Ben</div><div class="crew-role">Kita-Kumpel</div></div>
+                        <div><div class="crew-name">Ben</div><div class="crew-role">Kita-Kumpel</div><div class="crew-info">Ben redet nicht viel. Aber ein kurzes Nicken von ihm heißt: Schön, dass du da bist.</div></div>
                     </div>
                 </div>
             </div>
@@ -704,17 +718,17 @@
             <div class="crew-group">
                 <div class="crew-group-title">🎒 Schule <span class="crew-group-count">— 6–10 Jahre</span></div>
                 <div class="crew-grid">
-                    <div class="crew-card">
+                    <div class="crew-card" tabindex="0" role="button" aria-expanded="false">
                         <img loading="lazy" decoding="async" src="char-schule-herr-mayer.webp" alt="Herr Mayer" class="crew-avatar" onerror="this.src='/lernolotl-icon.png'">
-                        <div><div class="crew-name">Herr Mayer</div><div class="crew-role">Lehrer</div></div>
+                        <div><div class="crew-name">Herr Mayer</div><div class="crew-role">Lehrer</div><div class="crew-info">Der Klassenlehrer. Er sagt: „Falsch ist nicht schlimm – es zeigt dir, wo du üben musst.“</div></div>
                     </div>
-                    <div class="crew-card">
+                    <div class="crew-card" tabindex="0" role="button" aria-expanded="false">
                         <img loading="lazy" decoding="async" src="char-schule-finn.webp" alt="Finn" class="crew-avatar" onerror="this.src='/lernolotl-icon.png'">
-                        <div><div class="crew-name">Finn</div><div class="crew-role">Bester Freund</div></div>
+                        <div><div class="crew-name">Finn</div><div class="crew-role">Bester Freund</div><div class="crew-info">Lernolotls bester Freund in der Schule. Er wartet morgens an der Ecke und spielt in der Pause am liebsten Fußball.</div></div>
                     </div>
-                    <div class="crew-card">
+                    <div class="crew-card" tabindex="0" role="button" aria-expanded="false">
                         <img loading="lazy" decoding="async" src="char-schule-lena.webp" alt="Lena" class="crew-avatar" onerror="this.src='/lernolotl-icon.png'">
-                        <div><div class="crew-name">Lena</div><div class="crew-role">Klassenkameradin</div></div>
+                        <div><div class="crew-name">Lena</div><div class="crew-role">Klassenkameradin</div><div class="crew-info">Sitzt in der Klasse neben dem Lernolotl. Sie denkt gern nach und findet oft genau die richtigen Worte.</div></div>
                     </div>
                 </div>
             </div>
@@ -722,17 +736,17 @@
             <div class="crew-group">
                 <div class="crew-group-title">⚽ Sport <span class="crew-group-count">— für alle Kinder</span></div>
                 <div class="crew-grid">
-                    <div class="crew-card">
+                    <div class="crew-card" tabindex="0" role="button" aria-expanded="false">
                         <img loading="lazy" decoding="async" src="char-sport-herr-koch.webp" alt="Herr Koch" class="crew-avatar" onerror="this.src='/lernolotl-icon.png'">
-                        <div><div class="crew-name">Herr Koch</div><div class="crew-role">Trainer</div></div>
+                        <div><div class="crew-name">Herr Koch</div><div class="crew-role">Trainer</div><div class="crew-info">Der Trainer. Bei ihm ist das Training gut geordnet – und er zeigt, dass Schnellsein nur eine von vielen Stärken ist.</div></div>
                     </div>
-                    <div class="crew-card">
+                    <div class="crew-card" tabindex="0" role="button" aria-expanded="false">
                         <img loading="lazy" decoding="async" src="char-sport-timo.webp" alt="Timo" class="crew-avatar" onerror="this.src='/lernolotl-icon.png'">
-                        <div><div class="crew-name">Timo</div><div class="crew-role">Teamkollege</div></div>
+                        <div><div class="crew-name">Timo</div><div class="crew-role">Teamkollege</div><div class="crew-info">Der Schnellste im Team, immer als Erster im Ziel. Aber auch Timo braucht manchmal Hilfe.</div></div>
                     </div>
-                    <div class="crew-card">
+                    <div class="crew-card" tabindex="0" role="button" aria-expanded="false">
                         <img loading="lazy" decoding="async" src="char-sport-nora.webp" alt="Nora" class="crew-avatar" onerror="this.src='/lernolotl-icon.png'">
-                        <div><div class="crew-name">Nora</div><div class="crew-role">Teamkollegin</div></div>
+                        <div><div class="crew-name">Nora</div><div class="crew-role">Teamkollegin</div><div class="crew-info">Ruhig, ernst und immer konzentriert. Sie sagt nicht viel – meistens nur „gut“.</div></div>
                     </div>
                 </div>
             </div>
@@ -740,17 +754,17 @@
             <div class="crew-group">
                 <div class="crew-group-title">💛 Freunde <span class="crew-group-count">— für alle Kinder</span></div>
                 <div class="crew-grid">
-                    <div class="crew-card">
+                    <div class="crew-card" tabindex="0" role="button" aria-expanded="false">
                         <img loading="lazy" decoding="async" src="char-freunde-jonas.webp" alt="Jonas" class="crew-avatar" onerror="this.src='/lernolotl-icon.png'">
-                        <div><div class="crew-name">Jonas</div><div class="crew-role">Nachbarsjunge</div></div>
+                        <div><div class="crew-name">Jonas</div><div class="crew-role">Nachbarsjunge</div><div class="crew-info">Der Nachbarsjunge, zwei Häuser weiter. Er fragt kaum etwas und baut am liebsten einfach drauflos mit Lego.</div></div>
                     </div>
-                    <div class="crew-card">
+                    <div class="crew-card" tabindex="0" role="button" aria-expanded="false">
                         <img loading="lazy" decoding="async" src="char-freunde-sofia.webp" alt="Sofia" class="crew-avatar" onerror="this.src='/lernolotl-icon.png'">
-                        <div><div class="crew-name">Sofia</div><div class="crew-role">Freundin</div></div>
+                        <div><div class="crew-name">Sofia</div><div class="crew-role">Freundin</div><div class="crew-info">Eine Freundin, die gern erzählt – vom Meer und von ihrer Oma. Ihre Geschenke bastelt sie selbst.</div></div>
                     </div>
-                    <div class="crew-card">
+                    <div class="crew-card" tabindex="0" role="button" aria-expanded="false">
                         <img loading="lazy" decoding="async" src="char-freunde-oma-hilde.webp" alt="Oma Hilde" class="crew-avatar" onerror="this.src='/lernolotl-icon.png'">
-                        <div><div class="crew-name">Oma Hilde</div><div class="crew-role">Nachbarin</div></div>
+                        <div><div class="crew-name">Oma Hilde</div><div class="crew-role">Nachbarin</div><div class="crew-info">Die Nachbarin mit dem leichten Mantel. Sie stellt kaum Fragen – und hört dafür richtig gut zu.</div></div>
                     </div>
                 </div>
             </div>
@@ -853,5 +867,15 @@
 })();
 </script>
 <!-- /bibliothek-link -->
+<script>
+/* Steckbrief-Crew: Antippen öffnet/schließt den Zweizeiler (Handy und Tastatur) */
+(function(){
+  document.querySelectorAll('.crew-card[role="button"]').forEach(function(k){
+    function umschalten(){ var auf=!k.classList.contains('offen'); k.classList.toggle('offen',auf); k.setAttribute('aria-expanded',auf?'true':'false'); }
+    k.addEventListener('click',function(){ if(window.matchMedia('(hover: hover)').matches) return; umschalten(); });
+    k.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); umschalten(); } });
+  });
+})();
+</script>
 </body>
 </html>
