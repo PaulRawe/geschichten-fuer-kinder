@@ -21,7 +21,7 @@ jobs:
              korrigiert ALLE internen Links darauf (roh + prozent-kodiert).
           2) Erzeugt sitemap.xml neu (saubere, korrekt kodierte URLs).
           3) Fügt auf allen Geschichten- und Welt-Seiten eine
-             "Das koennte dich auch interessieren"-Box mit 4 Querverlinkungen ein.
+             "Das könnte dich auch interessieren"-Box mit 4 Querverlinkungen ein.
           Mehrfach ausführbar (idempotent) - kann gefahrlos erneut laufen.
           """
           import re, os, glob, html, subprocess
@@ -244,7 +244,7 @@ jobs:
                            for nb in symmetric_neighbors(d["stories"], i, 3)]
                   items.append({"href": relhref(story, next_cat["hub"]), "label": "Entdecke auch",
                                 "title": next_cat["hub_title"], "desc": "Weitere Geschichten aus einer anderen Lernolotl-Welt"})
-                  inject(story, build_box(items, "Das koennte dich auch interessieren"))
+                  inject(story, build_box(items, "Das könnte dich auch interessieren"))
                   injected += 1
               hub_items = []
               for step in range(1, 5):
