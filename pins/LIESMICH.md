@@ -29,8 +29,23 @@
 ## Geschichten-Pins (IDs GE..), seit 22.12.2026
 
 - `geschichten_pins.json` – 50 Pins für die Vorlesegeschichten, Gute-Nacht-Geschichten, Märchen, Tiergeschichten,
-  Lernolotls Welt, Fortsetzungsgeschichten und Lernolotls Teich – seit 22.12.2026 100 Pins (GE01–GE100), ein Pin pro Tag vom 23.12.2026 bis 01.04.2027.
+  Lernolotls Welt, Fortsetzungsgeschichten und Lernolotls Teich – 174 Pins (GE01–GE174), ein Pin pro Tag vom 23.12.2026 bis 14.06.2027 (ab GE101 automatisch: restliche Geschichten aus Lernolotls Welt und alle Folgen der Fortsetzungsgeschichten).
 - `scripts/geschichten_pins_daten.py` erzeugt die Liste (Auswahl, Texte, Fragen). `scripts/geschichten_pins.py` baut daraus die Bilder in `bilder/` (Bild aus der Geschichte + Frage „Danach gemeinsam reden“)
   und trägt die Pins in `plan.json` ein (gleiche ID = wird ersetzt).
 - Alle GE-Pins laufen über die vorhandene Pinnwand „Bilderbücher über Gefühle und Familienalltag“ – bei Pinterest ist nichts neu einzurichten.
 - Verlängern: neue Einträge (GE51 …) mit späterem Datum in `geschichten_pins.json` ergänzen und das Skript erneut starten.
+
+## Creator-Pins (IDs CR..), seit 22.12.2026
+
+- `creator_pins.json` – 316 Pins für creator.lernolotl.de, vor allem für Eltern: Themenseiten Mathe/Deutsch/Englisch
+  (Blatt + Lösung), Vorschule (je 2 Pins pro Seite), „Was lernt mein Kind?“ und Elternratgeber, Sachunterricht,
+  Elterninfos, Klassenmaskottchen, Seiten für Lehrkräfte/Fachkräfte. Ein Pin pro Tag vom 24.12.2026 bis 08.11.2027,
+  dazu Feste und Jahreszeiten jeweils einige Wochen vor der Saison. Vorschule und Elternseiten kommen zuerst.
+- `scripts/creator_pins.py` baut alles neu. Braucht den Ordner `material` des Creator-Projekts
+  (`LERNOLOTL_MATERIAL=…/Aufgabengeneratoren/material`), nicht im Repository.
+- Alle CR-Pins laufen über vorhandene Pinnwände – bei Pinterest ist nichts neu einzurichten.
+- Übungshefte, Sport, Zeugnis, Klassenplaner und DaZ sind bewusst nicht dabei (eigene Pins vorhanden bzw. Bücher erst nach Erscheinen).
+
+## Erinnerung
+
+- Eine geplante Aufgabe prüft jeden Montag `plan.json` und meldet sich nur, wenn eine Gruppe in den nächsten 10 Tagen endet.

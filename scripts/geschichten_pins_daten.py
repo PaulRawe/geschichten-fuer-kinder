@@ -179,3 +179,72 @@ for n, (f, kat, unter, abz, tag, fr) in enumerate(L, 1):
 json.dump({"_info": "Geschichten-Pins (GE..) für lernolotl.de, gebaut mit scripts/geschichten_pins.py. Ein Pin pro Tag ab 23.12.2026.", "pins": pins},
           open(os.path.join(R, "pins/geschichten_pins.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 for p in pins: print(p["id"], p["datum"], p["kopf"][:40], "|", p["bilder"], "|", p["frage"][:60])
+
+# ---------------------------------------------------------------- Teil 3 (GE101 ff.): automatisch
+# Restliche Geschichten aus Lernolotls Welt und alle Folgen der Fortsetzungsgeschichten,
+# abwechselnd, ein Pin pro Tag direkt im Anschluss.
+import glob as _glob
+KAT_WELT = {"kita": "Kita", "schule": "Schule", "freunde": "Freunde", "zuhause": "Zuhause", "ichbinich": "Ich bin ich", "sport": "Sport"}
+SERIEN = [("lenas-wunderwelt-episode*.html", "Lena und die Wunderwelt"), ("willis*.html", "Willi, der Wurm"),
+          ("ts1e*.html", "Tom und seine Abenteuer"), ("as1e*.html", "Alex' große kleine Welt")]
+benutzt = {p["link"] for p in pins}
+def _kopf(titel):
+    t = re.split(r" \| ", titel)[0]
+    t = re.sub(r"^Episode \d+: ", "", t)
+    t = re.sub(r" – (Kita|Schule|Freunde|Zuhause|Sport)-Geschichte \d+.*$", "", t)
+    return re.split(r" — | – | - ", t)[0].strip()
+def _unter(beschr):
+    m = re.search(r"(?:Geschichte|Vorlesegeschichte)(?: für Kinder)? (über|darüber,?) ([^.–—]+)", beschr)
+    if m:
+        kern = m.group(2).strip()
+        t = kern[0].upper() + kern[1:] if m.group(1).startswith("darüber") else "Über " + kern
+    else:
+        t = re.split(r"[.–—]", beschr)[0]
+    while len(t) > 48 and "," in t:
+        t = t.rsplit(",", 1)[0]
+    if len(t) > 48:
+        t = t[:48].rsplit(" ", 1)[0]
+    return t.rstrip(" ,")
+welt = [f for f in sorted(_glob.glob(os.path.join(R, "lernolotl/*-geschichte-*.html"))) if B + os.path.relpath(f, R) not in benutzt]
+folgen = []
+for muster, serie in SERIEN:
+    dateien = sorted(_glob.glob(os.path.join(R, muster)), key=lambda f: [int(z) for z in re.findall(r"\d+", os.path.basename(f))])
+    folgen += [(f, serie) for f in dateien if B + os.path.relpath(f, R) not in benutzt]
+reihe = []
+for i in range(max(len(welt), len(folgen))):
+    if i < len(welt): reihe.append((welt[i], None))
+    if i < len(folgen): reihe.append(folgen[i])
+n0 = len(pins)
+letzter = dt.date.fromisoformat(pins[-1]["datum"])
+for k, (f, serie) in enumerate(reihe, 1):
+    rel = os.path.relpath(f, R)
+    s = open(f, encoding="utf-8").read()
+    titel = html.unescape(re.search(r"<title>(.*?)</title>", s, re.S).group(1)).strip()
+    beschr = meta(s, "description")
+    qs = fragen(s)
+    du = [q for q in qs if re.search(r"\b(du|dich|dir|dein)\b", q) and len(q) < 120]
+    fr = (du or [q for q in qs if len(q) < 120] or ["Wie hat dir die Geschichte gefallen?"])[0]
+    bl = bilder(s, rel)
+    if serie:
+        nr = re.findall(r"\d+", os.path.basename(f))
+        folge = "Staffel %s · Folge %s" % (nr[0], nr[1]) if len(nr) >= 2 else "Folge %s" % nr[0]
+        kat, unter, abz, tag = "serie", serie + " · " + folge, folge.split(" · ")[-1], "#Fortsetzung"
+        bl = bl[:1] or ["lernolotl-happy.png"]
+    else:
+        kat = "welt"
+        bereich = KAT_WELT.get(os.path.basename(f).split("-")[0], "Lernolotls Welt")
+        unter, abz, tag = _unter(beschr), bereich, "#" + bereich.replace(" ", "")
+        figs = [b for b in bl if "lernolotl-" in b] or ["lernolotl-happy.png"]
+        chars = [b for b in bl if "char-" in b]
+        bl = [figs[0]] + chars[:1]
+    lab, body, tags = KAT[kat]
+    kopf = _kopf(titel)
+    pins.append({
+        "id": f"GE{n0 + k:03d}" if n0 + k >= 100 else f"GE{n0 + k:02d}", "kategorie": kat, "marke": lab, "kopf": kopf,
+        "unter": unter, "abzeichen": abz, "bilder": bl, "frage": fr,
+        "titel": (f"{kopf} – {lab}")[:100], "beschreibung": f"{unter}. {body} Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „{fr}“",
+        "hashtags": f"{tags} {tag}", "link": B + rel, "datum": (letzter + dt.timedelta(days=k)).isoformat(),
+    })
+json.dump({"_info": "Geschichten-Pins (GE..) für lernolotl.de, gebaut mit scripts/geschichten_pins.py. Ein Pin pro Tag ab 23.12.2026.", "pins": pins},
+          open(os.path.join(R, "pins/geschichten_pins.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+for p in pins[n0:]: print(p["id"], p["datum"], p["kopf"][:38], "|", p["unter"][:44], "|", p["abzeichen"], "|", p["bilder"], "|", p["frage"][:50])

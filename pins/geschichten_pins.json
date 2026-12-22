@@ -1,5 +1,5 @@
 {
- "_info": "Geschichten-Pins (GE..) für lernolotl.de, gebaut mit scripts/geschichten_pins.py. Ein Pin pro Tag vom 23.12.2026 bis 01.04.2027.",
+ "_info": "Geschichten-Pins (GE..) für lernolotl.de, gebaut mit scripts/geschichten_pins.py. Ein Pin pro Tag ab 23.12.2026.",
  "pins": [
   {
    "id": "GE01",
@@ -1717,6 +1717,1297 @@
    "hashtags": "#Gefühle #Vorlesegeschichte #Kindergeschichten #Lernolotl #Neid",
    "link": "https://www.lernolotl.de/eifersucht2.html",
    "datum": "2027-04-01"
+  },
+  {
+   "id": "GE101",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Zum ersten Mal bei Jonas",
+   "unter": "Über Besuche bei Freunden",
+   "abzeichen": "Freunde",
+   "bilder": [
+    "lernolotl-waving.png"
+   ],
+   "frage": "Warst du schon mal zum ersten Mal bei jemandem zu Hause? Wie hat sich das angefühlt?",
+   "titel": "Zum ersten Mal bei Jonas – Lernolotls Welt",
+   "beschreibung": "Über Besuche bei Freunden. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Warst du schon mal zum ersten Mal bei jemandem zu Hause? Wie hat sich das angefühlt?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Freunde",
+   "link": "https://www.lernolotl.de/lernolotl/freunde-geschichte-1-besuch.html",
+   "datum": "2027-04-02"
+  },
+  {
+   "id": "GE102",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Der geheimnisvolle Funken",
+   "unter": "Lena und die Wunderwelt · Folge 1",
+   "abzeichen": "Folge 1",
+   "bilder": [
+    "bilder/abenteuer/lena/lenaS1E1.webp"
+   ],
+   "frage": "Was glaubst du, springt aus dem Tor?",
+   "titel": "Der geheimnisvolle Funken – Fortsetzungsgeschichte",
+   "beschreibung": "Lena und die Wunderwelt · Folge 1. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was glaubst du, springt aus dem Tor?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/lenas-wunderwelt-episode1.html",
+   "datum": "2027-04-03"
+  },
+  {
+   "id": "GE103",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Wenn Oma Hilde kommt",
+   "unter": "Über stille Verbindung",
+   "abzeichen": "Freunde",
+   "bilder": [
+    "lernolotl-happy.png"
+   ],
+   "frage": "Oma Hildes Frage ist immer dieselbe: „Gibt es etwas, das dich beschäftigt?\" Was ist daran besonders gut?",
+   "titel": "Wenn Oma Hilde kommt – Lernolotls Welt",
+   "beschreibung": "Über stille Verbindung. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Oma Hildes Frage ist immer dieselbe: „Gibt es etwas, das dich beschäftigt?\" Was ist daran besonders gut?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Freunde",
+   "link": "https://www.lernolotl.de/lernolotl/freunde-geschichte-3-oma.html",
+   "datum": "2027-04-04"
+  },
+  {
+   "id": "GE104",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Die Jagd nach Wirbel-Wuzi",
+   "unter": "Lena und die Wunderwelt · Folge 2",
+   "abzeichen": "Folge 2",
+   "bilder": [
+    "bilder/abenteuer/lena/lenaS1E2.webp"
+   ],
+   "frage": "Was glaubst du, kommt aus dem Nebel?",
+   "titel": "Die Jagd nach Wirbel-Wuzi – Fortsetzungsgeschichte",
+   "beschreibung": "Lena und die Wunderwelt · Folge 2. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was glaubst du, kommt aus dem Nebel?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/lenas-wunderwelt-episode2.html",
+   "datum": "2027-04-05"
+  },
+  {
+   "id": "GE105",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Mein bester Freund mag mich heute nicht",
+   "unter": "Über Freundschaftskonflikte",
+   "abzeichen": "Freunde",
+   "bilder": [
+    "lernolotl-sad.webp",
+    "char-schule-finn.webp"
+   ],
+   "frage": "Was ist der Unterschied zwischen „Was habe ich falsch gemacht?\" und „Geht's dir gut?\"?",
+   "titel": "Mein bester Freund mag mich heute nicht – Lernolotls Welt",
+   "beschreibung": "Über Freundschaftskonflikte. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was ist der Unterschied zwischen „Was habe ich falsch gemacht?\" und „Geht's dir gut?\"?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Freunde",
+   "link": "https://www.lernolotl.de/lernolotl/freunde-geschichte-4-1-bester-freund.html",
+   "datum": "2027-04-06"
+  },
+  {
+   "id": "GE106",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Der Wolken-Garten der Träumchen-Tiere",
+   "unter": "Lena und die Wunderwelt · Folge 3",
+   "abzeichen": "Folge 3",
+   "bilder": [
+    "bilder/abenteuer/lena/lenaS1E3.webp"
+   ],
+   "frage": "Was glaubst du, was die silberne Klaue ist?",
+   "titel": "Der Wolken-Garten der Träumchen-Tiere – Fortsetzungsgeschichte",
+   "beschreibung": "Lena und die Wunderwelt · Folge 3. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was glaubst du, was die silberne Klaue ist?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/lenas-wunderwelt-episode3.html",
+   "datum": "2027-04-07"
+  },
+  {
+   "id": "GE107",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Wenn Freundschaften enden",
+   "unter": "Über das Ende einer Kinderfreundschaft",
+   "abzeichen": "Freunde",
+   "bilder": [
+    "lernolotl-sad.webp",
+    "char-freunde-jonas.webp"
+   ],
+   "frage": "Hast du schon einmal Abschied von jemandem genommen? Wie hat sich das angefühlt?",
+   "titel": "Wenn Freundschaften enden – Lernolotls Welt",
+   "beschreibung": "Über das Ende einer Kinderfreundschaft. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Hast du schon einmal Abschied von jemandem genommen? Wie hat sich das angefühlt?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Freunde",
+   "link": "https://www.lernolotl.de/lernolotl/freunde-geschichte-4-10-ende.html",
+   "datum": "2027-04-08"
+  },
+  {
+   "id": "GE108",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Die Krachpiraten vom Poltersee",
+   "unter": "Lena und die Wunderwelt · Folge 4",
+   "abzeichen": "Folge 4",
+   "bilder": [
+    "bilder/abenteuer/lena/lenaS1E4.webp"
+   ],
+   "frage": "Was glaubst du, was der Blitz aus dem Kompass bedeutet?",
+   "titel": "Die Krachpiraten vom Poltersee – Fortsetzungsgeschichte",
+   "beschreibung": "Lena und die Wunderwelt · Folge 4. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was glaubst du, was der Blitz aus dem Kompass bedeutet?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/lenas-wunderwelt-episode4.html",
+   "datum": "2027-04-09"
+  },
+  {
+   "id": "GE109",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Gemeinsam spielen, aber ich will meine Regeln",
+   "unter": "Über Spielkonflikte",
+   "abzeichen": "Freunde",
+   "bilder": [
+    "lernolotl-thinking.png",
+    "char-freunde-jonas.webp"
+   ],
+   "frage": "Gibt es Dinge, die du immer auf eine bestimmte Art tun musst? Wie fühlst du dich, wenn das jemand anders macht?",
+   "titel": "Gemeinsam spielen, aber ich will meine Regeln – Lernolotls Welt",
+   "beschreibung": "Über Spielkonflikte. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Gibt es Dinge, die du immer auf eine bestimmte Art tun musst? Wie fühlst du dich, wenn das jemand anders macht?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Freunde",
+   "link": "https://www.lernolotl.de/lernolotl/freunde-geschichte-4-2-spielregeln.html",
+   "datum": "2027-04-10"
+  },
+  {
+   "id": "GE110",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Der Hüter der Stillebucht",
+   "unter": "Lena und die Wunderwelt · Folge 5",
+   "abzeichen": "Folge 5",
+   "bilder": [
+    "bilder/abenteuer/lena/lenaS1E5.webp"
+   ],
+   "frage": "Der Hüter sagt, Lena ist die Einzige, die den Riss reparieren kann. Was glaubst du, macht sie so besonders?",
+   "titel": "Der Hüter der Stillebucht – Fortsetzungsgeschichte",
+   "beschreibung": "Lena und die Wunderwelt · Folge 5. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Der Hüter sagt, Lena ist die Einzige, die den Riss reparieren kann. Was glaubst du, macht sie so besonders?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/lenas-wunderwelt-episode5.html",
+   "datum": "2027-04-11"
+  },
+  {
+   "id": "GE111",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Ich verstehe nicht, was mein Freund fühlt",
+   "unter": "Über Empathie",
+   "abzeichen": "Freunde",
+   "bilder": [
+    "lernolotl-thinking.png",
+    "char-schule-finn.webp"
+   ],
+   "frage": "Hast du jemals „alles okay\" gesagt, obwohl es nicht so war? Warum?",
+   "titel": "Ich verstehe nicht, was mein Freund fühlt – Lernolotls Welt",
+   "beschreibung": "Über Empathie. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Hast du jemals „alles okay\" gesagt, obwohl es nicht so war? Warum?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Freunde",
+   "link": "https://www.lernolotl.de/lernolotl/freunde-geschichte-4-4-empathie.html",
+   "datum": "2027-04-12"
+  },
+  {
+   "id": "GE112",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Der Riss hinter dem Kleiderschrank",
+   "unter": "Lena und die Wunderwelt · Folge 6",
+   "abzeichen": "Folge 6",
+   "bilder": [
+    "bilder/abenteuer/lena/lenaS1E6.webp"
+   ],
+   "frage": "Was glaubst du, warum sammelt der Riese all die verlorenen Dinge?",
+   "titel": "Der Riss hinter dem Kleiderschrank – Fortsetzungsgeschichte",
+   "beschreibung": "Lena und die Wunderwelt · Folge 6. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was glaubst du, warum sammelt der Riese all die verlorenen Dinge?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/lenas-wunderwelt-episode6.html",
+   "datum": "2027-04-13"
+  },
+  {
+   "id": "GE113",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Eingeladen werden",
+   "unter": "Über soziale Angst",
+   "abzeichen": "Freunde",
+   "bilder": [
+    "lernolotl-brave.png",
+    "char-freunde-sofia.webp"
+   ],
+   "frage": "Gibt es Dinge, die du eigentlich magst, aber wo du vorher manchmal keine Lust hast? Wie fühlt sich das an?",
+   "titel": "Eingeladen werden – Lernolotls Welt",
+   "beschreibung": "Über soziale Angst. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Gibt es Dinge, die du eigentlich magst, aber wo du vorher manchmal keine Lust hast? Wie fühlt sich das an?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Freunde",
+   "link": "https://www.lernolotl.de/lernolotl/freunde-geschichte-4-5-einladung.html",
+   "datum": "2027-04-14"
+  },
+  {
+   "id": "GE114",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Der Herzfunke der Wunderwelt",
+   "unter": "Lena und die Wunderwelt · Folge 7",
+   "abzeichen": "Folge 7",
+   "bilder": [
+    "bilder/abenteuer/lena/lenaS1E7.webp"
+   ],
+   "frage": "Wie hat dir die Geschichte gefallen?",
+   "titel": "Der Herzfunke der Wunderwelt – Fortsetzungsgeschichte",
+   "beschreibung": "Lena und die Wunderwelt · Folge 7. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Wie hat dir die Geschichte gefallen?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/lenas-wunderwelt-episode7.html",
+   "datum": "2027-04-15"
+  },
+  {
+   "id": "GE115",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Manchmal will ich einfach nur alleine sein",
+   "unter": "Über introvertierte Kinder",
+   "abzeichen": "Freunde",
+   "bilder": [
+    "lernolotl-reading.png",
+    "char-freunde-jonas.webp"
+   ],
+   "frage": "Was meinte der Lernolotl damit, dass er „voll\" war? Kennst du dieses Gefühl?",
+   "titel": "Manchmal will ich einfach nur alleine sein – Lernolotls Welt",
+   "beschreibung": "Über introvertierte Kinder. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was meinte der Lernolotl damit, dass er „voll\" war? Kennst du dieses Gefühl?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Freunde",
+   "link": "https://www.lernolotl.de/lernolotl/freunde-geschichte-4-6-alleine.html",
+   "datum": "2027-04-16"
+  },
+  {
+   "id": "GE116",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Die geheimnisvolle Pyramide",
+   "unter": "Willi, der Wurm · Staffel 1 · Folge 1",
+   "abzeichen": "Folge 1",
+   "bilder": [
+    "bilder/abenteuer/willi/s1e1.webp"
+   ],
+   "frage": "Was glaubst du, befindet sich in der Pyramide?",
+   "titel": "Die geheimnisvolle Pyramide – Fortsetzungsgeschichte",
+   "beschreibung": "Willi, der Wurm · Staffel 1 · Folge 1. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was glaubst du, befindet sich in der Pyramide?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/willis1e1.html",
+   "datum": "2027-04-17"
+  },
+  {
+   "id": "GE117",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Geheimnis behalten",
+   "unter": "Über gute und schlechte Geheimnisse",
+   "abzeichen": "Freunde",
+   "bilder": [
+    "lernolotl-thinking.png",
+    "char-schule-finn.webp"
+   ],
+   "frage": "Der Lernolotl hat gesagt: „Ich sage es nicht ohne dich.\" Warum war das wichtig?",
+   "titel": "Geheimnis behalten – Lernolotls Welt",
+   "beschreibung": "Über gute und schlechte Geheimnisse. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Der Lernolotl hat gesagt: „Ich sage es nicht ohne dich.\" Warum war das wichtig?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Freunde",
+   "link": "https://www.lernolotl.de/lernolotl/freunde-geschichte-4-8-geheimnis.html",
+   "datum": "2027-04-18"
+  },
+  {
+   "id": "GE118",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Die Stimme aus der Tiefe",
+   "unter": "Willi, der Wurm · Staffel 1 · Folge 2",
+   "abzeichen": "Folge 2",
+   "bilder": [
+    "bilder/abenteuer/willi/s1e2.webp"
+   ],
+   "frage": "Warum glaubst du, hat die Pyramide gerade Willi ausgewählt?",
+   "titel": "Die Stimme aus der Tiefe – Fortsetzungsgeschichte",
+   "beschreibung": "Willi, der Wurm · Staffel 1 · Folge 2. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Warum glaubst du, hat die Pyramide gerade Willi ausgewählt?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/willis1e2.html",
+   "datum": "2027-04-19"
+  },
+  {
+   "id": "GE119",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Streiten und versöhnen",
+   "unter": "Über einen echten Streit zwischen Freunden",
+   "abzeichen": "Freunde",
+   "bilder": [
+    "lernolotl-sad.webp",
+    "char-schule-finn.webp"
+   ],
+   "frage": "Hattest du schon mal Streit mit einem Freund? Wie habt ihr euch versöhnt?",
+   "titel": "Streiten und versöhnen – Lernolotls Welt",
+   "beschreibung": "Über einen echten Streit zwischen Freunden. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Hattest du schon mal Streit mit einem Freund? Wie habt ihr euch versöhnt?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Freunde",
+   "link": "https://www.lernolotl.de/lernolotl/freunde-geschichte-4-9-streit.html",
+   "datum": "2027-04-20"
+  },
+  {
+   "id": "GE120",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Der schlafende Wächter",
+   "unter": "Willi, der Wurm · Staffel 1 · Folge 3",
+   "abzeichen": "Folge 3",
+   "bilder": [
+    "bilder/abenteuer/willi/s1e3.webp"
+   ],
+   "frage": "Würdest du dich trauen, in die Dunkelheit zu tauchen?",
+   "titel": "Der schlafende Wächter – Fortsetzungsgeschichte",
+   "beschreibung": "Willi, der Wurm · Staffel 1 · Folge 3. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Würdest du dich trauen, in die Dunkelheit zu tauchen?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/willis1e3.html",
+   "datum": "2027-04-21"
+  },
+  {
+   "id": "GE121",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Ich bin anders",
+   "unter": "Über Neurodiversität",
+   "abzeichen": "Ich bin ich",
+   "bilder": [
+    "lernolotl-whisper.png",
+    "char-freunde-oma-hilde.webp"
+   ],
+   "frage": "Was zählt Mama als Stärken des Lernolotl auf? Welche davon erkennst du bei dir selbst?",
+   "titel": "Ich bin anders – Lernolotls Welt",
+   "beschreibung": "Über Neurodiversität. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was zählt Mama als Stärken des Lernolotl auf? Welche davon erkennst du bei dir selbst?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Ichbinich",
+   "link": "https://www.lernolotl.de/lernolotl/ichbinich-geschichte-anders.html",
+   "datum": "2027-04-22"
+  },
+  {
+   "id": "GE122",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Das singende Riff",
+   "unter": "Willi, der Wurm · Staffel 1 · Folge 4",
+   "abzeichen": "Folge 4",
+   "bilder": [
+    "bilder/abenteuer/willi/s1e4.webp"
+   ],
+   "frage": "Wie würde ein singendes Riff wohl klingen?",
+   "titel": "Das singende Riff – Fortsetzungsgeschichte",
+   "beschreibung": "Willi, der Wurm · Staffel 1 · Folge 4. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Wie würde ein singendes Riff wohl klingen?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/willis1e4.html",
+   "datum": "2027-04-23"
+  },
+  {
+   "id": "GE123",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Angst",
+   "unter": "Über Kinderangst",
+   "abzeichen": "Ich bin ich",
+   "bilder": [
+    "lernolotl-brave.png",
+    "char-familie-mama.webp"
+   ],
+   "frage": "Welche Körperreaktion bei Angst hat Mama erklärt? Kennst du das aus eigener Erfahrung?",
+   "titel": "Angst – Lernolotls Welt",
+   "beschreibung": "Über Kinderangst. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Welche Körperreaktion bei Angst hat Mama erklärt? Kennst du das aus eigener Erfahrung?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Ichbinich",
+   "link": "https://www.lernolotl.de/lernolotl/ichbinich-geschichte-angst.html",
+   "datum": "2027-04-24"
+  },
+  {
+   "id": "GE124",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Der Schlüssel aus Licht",
+   "unter": "Willi, der Wurm · Staffel 1 · Folge 5",
+   "abzeichen": "Folge 5",
+   "bilder": [
+    "bilder/abenteuer/willi/s1e5.webp"
+   ],
+   "frage": "Warum war der Schlüssel aus Licht und nicht aus Metall?",
+   "titel": "Der Schlüssel aus Licht – Fortsetzungsgeschichte",
+   "beschreibung": "Willi, der Wurm · Staffel 1 · Folge 5. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Warum war der Schlüssel aus Licht und nicht aus Metall?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/willis1e5.html",
+   "datum": "2027-04-25"
+  },
+  {
+   "id": "GE125",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Dankbarkeit",
+   "unter": "Über Dankbarkeit und Achtsamkeit für Kinder",
+   "abzeichen": "Ich bin ich",
+   "bilder": [
+    "lernolotl-waving.png",
+    "char-freunde-oma-hilde.webp"
+   ],
+   "frage": "Was hat Oma Hilde über das Gehirn und schlechte Dinge erklärt — und warum ist das so?",
+   "titel": "Dankbarkeit – Lernolotls Welt",
+   "beschreibung": "Über Dankbarkeit und Achtsamkeit für Kinder. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was hat Oma Hilde über das Gehirn und schlechte Dinge erklärt — und warum ist das so?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Ichbinich",
+   "link": "https://www.lernolotl.de/lernolotl/ichbinich-geschichte-dankbarkeit.html",
+   "datum": "2027-04-26"
+  },
+  {
+   "id": "GE126",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Die erste Tiefseetür",
+   "unter": "Willi, der Wurm · Staffel 1 · Folge 6",
+   "abzeichen": "Folge 6",
+   "bilder": [
+    "bilder/abenteuer/willi/s1e6.webp"
+   ],
+   "frage": "Wie hat Willi sich wohl gefühlt, als das Portal ihn ansah wie ein Auge?",
+   "titel": "Die erste Tiefseetür – Fortsetzungsgeschichte",
+   "beschreibung": "Willi, der Wurm · Staffel 1 · Folge 6. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Wie hat Willi sich wohl gefühlt, als das Portal ihn ansah wie ein Auge?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/willis1e6.html",
+   "datum": "2027-04-27"
+  },
+  {
+   "id": "GE127",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Ich weiß nicht, wer ich bin",
+   "unter": "Über Identität und Selbstfindung für Kinder",
+   "abzeichen": "Ich bin ich",
+   "bilder": [
+    "lernolotl-thinking.png",
+    "char-freunde-oma-hilde.webp"
+   ],
+   "frage": "Wenn du deinen eigenen Steckbrief ausfüllen würdest — was würde da stehen?",
+   "titel": "Ich weiß nicht, wer ich bin – Lernolotls Welt",
+   "beschreibung": "Über Identität und Selbstfindung für Kinder. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Wenn du deinen eigenen Steckbrief ausfüllen würdest — was würde da stehen?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Ichbinich",
+   "link": "https://www.lernolotl.de/lernolotl/ichbinich-geschichte-identitaet.html",
+   "datum": "2027-04-28"
+  },
+  {
+   "id": "GE128",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Der Wächter der Schattenströmung",
+   "unter": "Willi, der Wurm · Staffel 1 · Folge 7",
+   "abzeichen": "Folge 7",
+   "bilder": [
+    "bilder/abenteuer/willi/s1e7.webp"
+   ],
+   "frage": "Was glaubst du, wartet im zweiten Herz der Tiefsee?",
+   "titel": "Der Wächter der Schattenströmung – Fortsetzungsgeschichte",
+   "beschreibung": "Willi, der Wurm · Staffel 1 · Folge 7. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was glaubst du, wartet im zweiten Herz der Tiefsee?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/willis1e7.html",
+   "datum": "2027-04-29"
+  },
+  {
+   "id": "GE129",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Langeweile",
+   "unter": "Über kreative Langeweile für Kinder",
+   "abzeichen": "Ich bin ich",
+   "bilder": [
+    "lernolotl-happy.png",
+    "char-familie-papa.webp"
+   ],
+   "frage": "Wann hattest du das letzte Mal eine Idee — was hast du in dem Moment gerade getan?",
+   "titel": "Langeweile – Lernolotls Welt",
+   "beschreibung": "Über kreative Langeweile für Kinder. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Wann hattest du das letzte Mal eine Idee — was hast du in dem Moment gerade getan?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Ichbinich",
+   "link": "https://www.lernolotl.de/lernolotl/ichbinich-geschichte-langeweile.html",
+   "datum": "2027-04-30"
+  },
+  {
+   "id": "GE130",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Der Strom der Erinnerungen",
+   "unter": "Willi, der Wurm · Staffel 1 · Folge 8",
+   "abzeichen": "Folge 8",
+   "bilder": [
+    "bilder/abenteuer/willi/s1e8.webp"
+   ],
+   "frage": "Was glaubst du, ist das \"Herz der Tiefsee\"?",
+   "titel": "Der Strom der Erinnerungen – Fortsetzungsgeschichte",
+   "beschreibung": "Willi, der Wurm · Staffel 1 · Folge 8. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was glaubst du, ist das \"Herz der Tiefsee\"?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/willis1e8.html",
+   "datum": "2027-05-01"
+  },
+  {
+   "id": "GE131",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Was bin ich gut in? Der Lernolotl entdeckt seine Superkräfte",
+   "unter": "Über Stärken",
+   "abzeichen": "Ich bin ich",
+   "bilder": [
+    "lernolotl-happy.png",
+    "char-familie-mama.webp"
+   ],
+   "frage": "Warum konnte der Lernolotl das Blatt am Anfang nicht ausfüllen — obwohl er viele Stärken hat?",
+   "titel": "Was bin ich gut in? Der Lernolotl entdeckt seine Superkräfte – Lernolotls Welt",
+   "beschreibung": "Über Stärken. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Warum konnte der Lernolotl das Blatt am Anfang nicht ausfüllen — obwohl er viele Stärken hat?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Ichbinich",
+   "link": "https://www.lernolotl.de/lernolotl/ichbinich-geschichte-superkraefte.html",
+   "datum": "2027-05-02"
+  },
+  {
+   "id": "GE132",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Das Herz der Tiefsee",
+   "unter": "Willi, der Wurm · Staffel 1 · Folge 9",
+   "abzeichen": "Folge 9",
+   "bilder": [
+    "bilder/abenteuer/willi/s1e9.webp"
+   ],
+   "frage": "Was denkst du, bedeutet „Die Kleinen öffnen die Tore\"?",
+   "titel": "Das Herz der Tiefsee – Fortsetzungsgeschichte",
+   "beschreibung": "Willi, der Wurm · Staffel 1 · Folge 9. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was denkst du, bedeutet „Die Kleinen öffnen die Tore\"?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/willis1e9.html",
+   "datum": "2027-05-03"
+  },
+  {
+   "id": "GE133",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Wenn ich traurig bin",
+   "unter": "Über Traurigkeit",
+   "abzeichen": "Ich bin ich",
+   "bilder": [
+    "lernolotl-sad.webp",
+    "char-freunde-oma-hilde.webp"
+   ],
+   "frage": "Wie hat dir die Geschichte gefallen?",
+   "titel": "Wenn ich traurig bin – Lernolotls Welt",
+   "beschreibung": "Über Traurigkeit. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Wie hat dir die Geschichte gefallen?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Ichbinich",
+   "link": "https://www.lernolotl.de/lernolotl/ichbinich-geschichte-traurigkeit.html",
+   "datum": "2027-05-04"
+  },
+  {
+   "id": "GE134",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Die Insel unter der Wasserkuppel",
+   "unter": "Willi, der Wurm · Staffel 2 · Folge 1",
+   "abzeichen": "Folge 1",
+   "bilder": [
+    "bilder/abenteuer/willi/s2e1.webp"
+   ],
+   "frage": "Wie fühlst du dich, wenn du nach einem Abenteuer endlich Urlaub machen kannst?",
+   "titel": "Die Insel unter der Wasserkuppel – Fortsetzungsgeschichte",
+   "beschreibung": "Willi, der Wurm · Staffel 2 · Folge 1. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Wie fühlst du dich, wenn du nach einem Abenteuer endlich Urlaub machen kannst?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/willis2e1.html",
+   "datum": "2027-05-05"
+  },
+  {
+   "id": "GE135",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Was kommt nach der Schule?",
+   "unter": "Über Zukunftsträume",
+   "abzeichen": "Ich bin ich",
+   "bilder": [
+    "lernolotl-thinking.png",
+    "char-familie-papa.webp"
+   ],
+   "frage": "Was macht dir so viel Spaß, dass du dabei die Zeit vergisst?",
+   "titel": "Was kommt nach der Schule? – Lernolotls Welt",
+   "beschreibung": "Über Zukunftsträume. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was macht dir so viel Spaß, dass du dabei die Zeit vergisst?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Ichbinich",
+   "link": "https://www.lernolotl.de/lernolotl/ichbinich-geschichte-zukunft.html",
+   "datum": "2027-05-06"
+  },
+  {
+   "id": "GE136",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Der Strandtag mit Fizzi",
+   "unter": "Willi, der Wurm · Staffel 2 · Folge 2",
+   "abzeichen": "Folge 2",
+   "bilder": [
+    "bilder/abenteuer/willi/s2e2.webp"
+   ],
+   "frage": "Was macht für dich einen perfekten Strandtag aus?",
+   "titel": "Der Strandtag mit Fizzi – Fortsetzungsgeschichte",
+   "beschreibung": "Willi, der Wurm · Staffel 2 · Folge 2. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was macht für dich einen perfekten Strandtag aus?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/willis2e2.html",
+   "datum": "2027-05-07"
+  },
+  {
+   "id": "GE137",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Darf ich mitspielen?",
+   "unter": "Über den Spielplatz",
+   "abzeichen": "Kita",
+   "bilder": [
+    "lernolotl-happy.png"
+   ],
+   "frage": "Der Lernolotl wurde Navigator — weil er etwas konnte, was die anderen nicht wussten. Was kannst du besonders gut?",
+   "titel": "Darf ich mitspielen? – Lernolotls Welt",
+   "beschreibung": "Über den Spielplatz. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Der Lernolotl wurde Navigator — weil er etwas konnte, was die anderen nicht wussten. Was kannst du besonders gut?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Kita",
+   "link": "https://www.lernolotl.de/lernolotl/kita-geschichte-2-spielplatz.html",
+   "datum": "2027-05-08"
+  },
+  {
+   "id": "GE138",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Die Kokosnuss-Überraschung",
+   "unter": "Willi, der Wurm · Staffel 2 · Folge 3",
+   "abzeichen": "Folge 3",
+   "bilder": [
+    "bilder/abenteuer/willi/s2e3.webp"
+   ],
+   "frage": "Hast du auch schon mal etwas Unerwartetes entdeckt, das dich glücklich gemacht hat?",
+   "titel": "Die Kokosnuss-Überraschung – Fortsetzungsgeschichte",
+   "beschreibung": "Willi, der Wurm · Staffel 2 · Folge 3. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Hast du auch schon mal etwas Unerwartetes entdeckt, das dich glücklich gemacht hat?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/willis2e3.html",
+   "datum": "2027-05-09"
+  },
+  {
+   "id": "GE139",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Ich will nicht schlafen!",
+   "unter": "Über Mittagsschlaf",
+   "abzeichen": "Kita",
+   "bilder": [
+    "lernolotl-thinking.png",
+    "char-kita-frau-brandt.webp"
+   ],
+   "frage": "Was ist der Unterschied zwischen Schlafen und Ruhen — was sagt Frau Brandt?",
+   "titel": "Ich will nicht schlafen! – Lernolotls Welt",
+   "beschreibung": "Über Mittagsschlaf. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was ist der Unterschied zwischen Schlafen und Ruhen — was sagt Frau Brandt?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Kita",
+   "link": "https://www.lernolotl.de/lernolotl/kita-geschichte-9-schlafen.html",
+   "datum": "2027-05-10"
+  },
+  {
+   "id": "GE140",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Der Tag im Muschel-Spa",
+   "unter": "Willi, der Wurm · Staffel 2 · Folge 4",
+   "abzeichen": "Folge 4",
+   "bilder": [
+    "bilder/abenteuer/willi/s2e4.webp"
+   ],
+   "frage": "Was machst du, wenn du dich entspannen möchtest?",
+   "titel": "Der Tag im Muschel-Spa – Fortsetzungsgeschichte",
+   "beschreibung": "Willi, der Wurm · Staffel 2 · Folge 4. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was machst du, wenn du dich entspannen möchtest?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/willis2e4.html",
+   "datum": "2027-05-11"
+  },
+  {
+   "id": "GE141",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Gruppenarbeit",
+   "unter": "Über Teamarbeit",
+   "abzeichen": "Schule",
+   "bilder": [
+    "lernolotl-thinking.png",
+    "char-schule-finn.webp"
+   ],
+   "frage": "Wie hat dir die Geschichte gefallen?",
+   "titel": "Gruppenarbeit – Lernolotls Welt",
+   "beschreibung": "Über Teamarbeit. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Wie hat dir die Geschichte gefallen?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Schule",
+   "link": "https://www.lernolotl.de/lernolotl/schule-geschichte-gruppenarbeit.html",
+   "datum": "2027-05-12"
+  },
+  {
+   "id": "GE142",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Die Überraschung unter der Palme",
+   "unter": "Willi, der Wurm · Staffel 2 · Folge 5",
+   "abzeichen": "Folge 5",
+   "bilder": [
+    "bilder/abenteuer/willi/s2e5.webp"
+   ],
+   "frage": "Hast du auch einen Ort, an den du immer gerne zurückkehrst?",
+   "titel": "Die Überraschung unter der Palme – Fortsetzungsgeschichte",
+   "beschreibung": "Willi, der Wurm · Staffel 2 · Folge 5. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Hast du auch einen Ort, an den du immer gerne zurückkehrst?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/willis2e5.html",
+   "datum": "2027-05-13"
+  },
+  {
+   "id": "GE143",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Klassenfahrt",
+   "unter": "Über Heimweh, Vorfreude und das Mutig-Sein",
+   "abzeichen": "Schule",
+   "bilder": [
+    "lernolotl-brave.png",
+    "char-schule-lena.webp"
+   ],
+   "frage": "Wie hat dir die Geschichte gefallen?",
+   "titel": "Klassenfahrt – Lernolotls Welt",
+   "beschreibung": "Über Heimweh, Vorfreude und das Mutig-Sein. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Wie hat dir die Geschichte gefallen?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Schule",
+   "link": "https://www.lernolotl.de/lernolotl/schule-geschichte-klassenfahrt.html",
+   "datum": "2027-05-14"
+  },
+  {
+   "id": "GE144",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Toms großer Kindergarten-Tag",
+   "unter": "Tom und seine Abenteuer · Staffel 1 · Folge 1",
+   "abzeichen": "Folge 1",
+   "bilder": [
+    "bilder/abenteuer/tom/t1.webp"
+   ],
+   "frage": "Erinnerst du dich an deinen ersten Tag im Kindergarten?",
+   "titel": "Toms großer Kindergarten-Tag – Fortsetzungsgeschichte",
+   "beschreibung": "Tom und seine Abenteuer · Staffel 1 · Folge 1. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Erinnerst du dich an deinen ersten Tag im Kindergarten?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/ts1e1.html",
+   "datum": "2027-05-15"
+  },
+  {
+   "id": "GE145",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Nach dem Streit",
+   "unter": "Über Freundschaft",
+   "abzeichen": "Schule",
+   "bilder": [
+    "lernolotl-sad.webp",
+    "char-schule-finn.webp"
+   ],
+   "frage": "Hast du dich schon mal entschuldigt, obwohl du nicht genau wusstest, was du falsch gemacht hast?",
+   "titel": "Nach dem Streit – Lernolotls Welt",
+   "beschreibung": "Über Freundschaft. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Hast du dich schon mal entschuldigt, obwohl du nicht genau wusstest, was du falsch gemacht hast?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Schule",
+   "link": "https://www.lernolotl.de/lernolotl/schule-geschichte-streit.html",
+   "datum": "2027-05-16"
+  },
+  {
+   "id": "GE146",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Das Geheimnis der plätschernden Quelle",
+   "unter": "Tom und seine Abenteuer · Staffel 1 · Folge 2",
+   "abzeichen": "Folge 2",
+   "bilder": [
+    "bilder/abenteuer/tom/t2.webp"
+   ],
+   "frage": "Was würdest du dir wünschen, wenn du eine Murmel in die Quelle werfen könntest?",
+   "titel": "Das Geheimnis der plätschernden Quelle – Fortsetzungsgeschichte",
+   "beschreibung": "Tom und seine Abenteuer · Staffel 1 · Folge 2. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was würdest du dir wünschen, wenn du eine Murmel in die Quelle werfen könntest?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/ts1e2.html",
+   "datum": "2027-05-17"
+  },
+  {
+   "id": "GE147",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Fahrrad fahren lernen",
+   "unter": "Über Ausdauer, Scheitern und wieder aufstehen",
+   "abzeichen": "Sport",
+   "bilder": [
+    "lernolotl-brave.png",
+    "char-familie-papa.webp"
+   ],
+   "frage": "Was bedeutet es, etwas „mit dem Körper\" zu lernen — gibt es etwas, das du so gelernt hast?",
+   "titel": "Fahrrad fahren lernen – Lernolotls Welt",
+   "beschreibung": "Über Ausdauer, Scheitern und wieder aufstehen. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was bedeutet es, etwas „mit dem Körper\" zu lernen — gibt es etwas, das du so gelernt hast?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Sport",
+   "link": "https://www.lernolotl.de/lernolotl/sport-geschichte-3-10-fahrrad.html",
+   "datum": "2027-05-18"
+  },
+  {
+   "id": "GE148",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Das Geheimnis der Wasserpumpe",
+   "unter": "Tom und seine Abenteuer · Staffel 1 · Folge 3",
+   "abzeichen": "Folge 3",
+   "bilder": [
+    "bilder/abenteuer/tom/t3.webp"
+   ],
+   "frage": "Was würdest du tun, wenn du einen unterirdischen Bach entdeckst?",
+   "titel": "Das Geheimnis der Wasserpumpe – Fortsetzungsgeschichte",
+   "beschreibung": "Tom und seine Abenteuer · Staffel 1 · Folge 3. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was würdest du tun, wenn du einen unterirdischen Bach entdeckst?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/ts1e3.html",
+   "datum": "2027-05-19"
+  },
+  {
+   "id": "GE149",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Ich bin nicht so schnell wie die anderen",
+   "unter": "Über motorische Unterschiede im Sport",
+   "abzeichen": "Sport",
+   "bilder": [
+    "lernolotl-brave.png",
+    "char-sport-nora.webp"
+   ],
+   "frage": "Was ist eine Stärke, die du hast, die nicht sofort auffällt?",
+   "titel": "Ich bin nicht so schnell wie die anderen – Lernolotls Welt",
+   "beschreibung": "Über motorische Unterschiede im Sport. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was ist eine Stärke, die du hast, die nicht sofort auffällt?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Sport",
+   "link": "https://www.lernolotl.de/lernolotl/sport-geschichte-3-2-nicht-schnell.html",
+   "datum": "2027-05-20"
+  },
+  {
+   "id": "GE150",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Das Geheimnis des Apfelbaums",
+   "unter": "Tom und seine Abenteuer · Staffel 1 · Folge 4",
+   "abzeichen": "Folge 4",
+   "bilder": [
+    "bilder/abenteuer/tom/t4.webp"
+   ],
+   "frage": "Was würdest du tun, wenn du eine magische Tür in einem Baum entdeckst?",
+   "titel": "Das Geheimnis des Apfelbaums – Fortsetzungsgeschichte",
+   "beschreibung": "Tom und seine Abenteuer · Staffel 1 · Folge 4. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was würdest du tun, wenn du eine magische Tür in einem Baum entdeckst?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/ts1e4.html",
+   "datum": "2027-05-21"
+  },
+  {
+   "id": "GE151",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Die ungeschriebenen Regeln im Fußball",
+   "unter": "Über soziale Regeln im Sport",
+   "abzeichen": "Sport",
+   "bilder": [
+    "lernolotl-thinking.png",
+    "char-sport-timo.webp"
+   ],
+   "frage": "Was sind „ungeschriebene Regeln\"? Kennst du welche aus deiner Klasse oder deinem Sport?",
+   "titel": "Die ungeschriebenen Regeln im Fußball – Lernolotls Welt",
+   "beschreibung": "Über soziale Regeln im Sport. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was sind „ungeschriebene Regeln\"? Kennst du welche aus deiner Klasse oder deinem Sport?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Sport",
+   "link": "https://www.lernolotl.de/lernolotl/sport-geschichte-3-3-ungeschriebene-regeln.html",
+   "datum": "2027-05-22"
+  },
+  {
+   "id": "GE152",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Das Geheimnis unter dem Apfelbaum",
+   "unter": "Tom und seine Abenteuer · Staffel 1 · Folge 5",
+   "abzeichen": "Folge 5",
+   "bilder": [
+    "bilder/abenteuer/tom/t5.webp"
+   ],
+   "frage": "Was denkst du, versteckt sich unter dem Apfelbaum?",
+   "titel": "Das Geheimnis unter dem Apfelbaum – Fortsetzungsgeschichte",
+   "beschreibung": "Tom und seine Abenteuer · Staffel 1 · Folge 5. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was denkst du, versteckt sich unter dem Apfelbaum?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/ts1e5.html",
+   "datum": "2027-05-23"
+  },
+  {
+   "id": "GE153",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Zu viel Trubel",
+   "unter": "Über Überforderung im Mannschaftssport",
+   "abzeichen": "Sport",
+   "bilder": [
+    "lernolotl-brave.png",
+    "char-sport-nora.webp"
+   ],
+   "frage": "Gibt es Situationen, in denen du dir eine Pause gewünscht hättest — und warum hast du sie nicht genommen?",
+   "titel": "Zu viel Trubel – Lernolotls Welt",
+   "beschreibung": "Über Überforderung im Mannschaftssport. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Gibt es Situationen, in denen du dir eine Pause gewünscht hättest — und warum hast du sie nicht genommen?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Sport",
+   "link": "https://www.lernolotl.de/lernolotl/sport-geschichte-3-4-zu-viel-trubel.html",
+   "datum": "2027-05-24"
+  },
+  {
+   "id": "GE154",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Das Geheimnis der flüsternden Eiche",
+   "unter": "Tom und seine Abenteuer · Staffel 1 · Folge 6",
+   "abzeichen": "Folge 6",
+   "bilder": [
+    "bilder/abenteuer/tom/t6.webp"
+   ],
+   "frage": "Was glaubst du, verbirgt sich hinter dem goldenen Tor?",
+   "titel": "Das Geheimnis der flüsternden Eiche – Fortsetzungsgeschichte",
+   "beschreibung": "Tom und seine Abenteuer · Staffel 1 · Folge 6. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was glaubst du, verbirgt sich hinter dem goldenen Tor?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/ts1e6.html",
+   "datum": "2027-05-25"
+  },
+  {
+   "id": "GE155",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Ich will aufhören!",
+   "unter": "Über Durchhalten",
+   "abzeichen": "Sport",
+   "bilder": [
+    "lernolotl-sad.webp",
+    "char-familie-mama.webp"
+   ],
+   "frage": "Was bedeutet es, dass Mama sagt „du hättest auch aufhören dürfen\"? Warum ist das wichtig?",
+   "titel": "Ich will aufhören! – Lernolotls Welt",
+   "beschreibung": "Über Durchhalten. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was bedeutet es, dass Mama sagt „du hättest auch aufhören dürfen\"? Warum ist das wichtig?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Sport",
+   "link": "https://www.lernolotl.de/lernolotl/sport-geschichte-3-5-aufhoeren.html",
+   "datum": "2027-05-26"
+  },
+  {
+   "id": "GE156",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Das Tor der wunderbaren Wege",
+   "unter": "Tom und seine Abenteuer · Staffel 1 · Folge 7",
+   "abzeichen": "Folge 7",
+   "bilder": [
+    "bilder/abenteuer/tom/t7.webp"
+   ],
+   "frage": "Was denkst du, wird in der nächsten Staffel passieren?",
+   "titel": "Das Tor der wunderbaren Wege – Fortsetzungsgeschichte",
+   "beschreibung": "Tom und seine Abenteuer · Staffel 1 · Folge 7. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was denkst du, wird in der nächsten Staffel passieren?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/ts1e7.html",
+   "datum": "2027-05-27"
+  },
+  {
+   "id": "GE157",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Gewonnen!",
+   "unter": "Über Empathie im Sport",
+   "abzeichen": "Sport",
+   "bilder": [
+    "lernolotl-happy.png",
+    "char-sport-timo.webp"
+   ],
+   "frage": "Kennst du eine Situation, in der du gewonnen hast und nicht wusstest, wie du dich verhalten sollst?",
+   "titel": "Gewonnen! – Lernolotls Welt",
+   "beschreibung": "Über Empathie im Sport. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Kennst du eine Situation, in der du gewonnen hast und nicht wusstest, wie du dich verhalten sollst?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Sport",
+   "link": "https://www.lernolotl.de/lernolotl/sport-geschichte-3-6-gewonnen.html",
+   "datum": "2027-05-28"
+  },
+  {
+   "id": "GE158",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Alex und das Flüstergras",
+   "unter": "Alex' große kleine Welt · Staffel 1 · Folge 1",
+   "abzeichen": "Folge 1",
+   "bilder": [
+    "bilder/abenteuer/alex/a1.webp"
+   ],
+   "frage": "Was glaubst du, bewegt sich im Wald?",
+   "titel": "Alex und das Flüstergras – Fortsetzungsgeschichte",
+   "beschreibung": "Alex' große kleine Welt · Staffel 1 · Folge 1. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was glaubst du, bewegt sich im Wald?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/as1e1.html",
+   "datum": "2027-05-29"
+  },
+  {
+   "id": "GE159",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Ich bin beim Aussuchen immer der Letzte",
+   "unter": "Über Ausgrenzung im Schulsport",
+   "abzeichen": "Sport",
+   "bilder": [
+    "lernolotl-sad.webp",
+    "char-sport-herr-koch.webp"
+   ],
+   "frage": "Warum sagt Herr Koch „Danke, dass du dabei geblieben bist\"? Was meint er damit?",
+   "titel": "Ich bin beim Aussuchen immer der Letzte – Lernolotls Welt",
+   "beschreibung": "Über Ausgrenzung im Schulsport. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Warum sagt Herr Koch „Danke, dass du dabei geblieben bist\"? Was meint er damit?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Sport",
+   "link": "https://www.lernolotl.de/lernolotl/sport-geschichte-3-9-letzter.html",
+   "datum": "2027-05-30"
+  },
+  {
+   "id": "GE160",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Das Geheimnis unter dem Teppich",
+   "unter": "Alex' große kleine Welt · Staffel 1 · Folge 2",
+   "abzeichen": "Folge 2",
+   "bilder": [
+    "bilder/abenteuer/alex/a2.webp"
+   ],
+   "frage": "Was glaubst du, wer steigt aus der Dunkelheit?",
+   "titel": "Das Geheimnis unter dem Teppich – Fortsetzungsgeschichte",
+   "beschreibung": "Alex' große kleine Welt · Staffel 1 · Folge 2. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was glaubst du, wer steigt aus der Dunkelheit?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/as1e2.html",
+   "datum": "2027-05-31"
+  },
+  {
+   "id": "GE161",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Gemeinsam im Staffelrennen",
+   "unter": "Über Teamarbeit, Vertrauen und den Moment",
+   "abzeichen": "Sport",
+   "bilder": [
+    "lernolotl-happy.png"
+   ],
+   "frage": "Sie werden Zweite. Herr Koch sagt, das ist mehr wert als ein erster Platz mit Fehlern. Stimmst du ihm zu?",
+   "titel": "Gemeinsam im Staffelrennen – Lernolotls Welt",
+   "beschreibung": "Über Teamarbeit, Vertrauen und den Moment. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Sie werden Zweite. Herr Koch sagt, das ist mehr wert als ein erster Platz mit Fehlern. Stimmst du ihm zu?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Sport",
+   "link": "https://www.lernolotl.de/lernolotl/sport-geschichte-3-team.html",
+   "datum": "2027-06-01"
+  },
+  {
+   "id": "GE162",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Die Nacht, in der die Schatten spielten",
+   "unter": "Alex' große kleine Welt · Staffel 1 · Folge 3",
+   "abzeichen": "Folge 3",
+   "bilder": [
+    "bilder/abenteuer/alex/a3.webp"
+   ],
+   "frage": "Was glaubst du, wer im Garten auf den Elch antwortet?",
+   "titel": "Die Nacht, in der die Schatten spielten – Fortsetzungsgeschichte",
+   "beschreibung": "Alex' große kleine Welt · Staffel 1 · Folge 3. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was glaubst du, wer im Garten auf den Elch antwortet?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/as1e3.html",
+   "datum": "2027-06-02"
+  },
+  {
+   "id": "GE163",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Wenn der Akku leer ist",
+   "unter": "Über Erschöpfung nach der Schule",
+   "abzeichen": "Zuhause",
+   "bilder": [
+    "lernolotl-happy.png"
+   ],
+   "frage": "Mama sagt, der Lernolotl hat einen „Akku\". Was meint sie damit? Hast du auch so etwas?",
+   "titel": "Wenn der Akku leer ist – Lernolotls Welt",
+   "beschreibung": "Über Erschöpfung nach der Schule. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Mama sagt, der Lernolotl hat einen „Akku\". Was meint sie damit? Hast du auch so etwas?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Zuhause",
+   "link": "https://www.lernolotl.de/lernolotl/zuhause-geschichte-2-akku.html",
+   "datum": "2027-06-03"
+  },
+  {
+   "id": "GE164",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Der verlorene Klang im Wald",
+   "unter": "Alex' große kleine Welt · Staffel 1 · Folge 4",
+   "abzeichen": "Folge 4",
+   "bilder": [
+    "bilder/abenteuer/alex/a4.webp"
+   ],
+   "frage": "Was glaubst du, wer im Wald um Hilfe ruft?",
+   "titel": "Der verlorene Klang im Wald – Fortsetzungsgeschichte",
+   "beschreibung": "Alex' große kleine Welt · Staffel 1 · Folge 4. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was glaubst du, wer im Wald um Hilfe ruft?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/as1e4.html",
+   "datum": "2027-06-04"
+  },
+  {
+   "id": "GE165",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Das Zimmer des Lernolotl",
+   "unter": "Über Grenzen, Ordnung und das Gespräch das hilft",
+   "abzeichen": "Zuhause",
+   "bilder": [
+    "lernolotl-brave.png"
+   ],
+   "frage": "Hast du auch Dinge oder Orte, die für dich eine besondere Ordnung haben müssen?",
+   "titel": "Das Zimmer des Lernolotl – Lernolotls Welt",
+   "beschreibung": "Über Grenzen, Ordnung und das Gespräch das hilft. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Hast du auch Dinge oder Orte, die für dich eine besondere Ordnung haben müssen?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Zuhause",
+   "link": "https://www.lernolotl.de/lernolotl/zuhause-geschichte-3-zimmer.html",
+   "datum": "2027-06-05"
+  },
+  {
+   "id": "GE166",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Das Geheimnis unter dem Apfelbaum",
+   "unter": "Alex' große kleine Welt · Staffel 1 · Folge 5",
+   "abzeichen": "Folge 5",
+   "bilder": [
+    "bilder/abenteuer/alex/a5.webp"
+   ],
+   "frage": "Was könnte unter dem Apfelbaum versteckt sein?",
+   "titel": "Das Geheimnis unter dem Apfelbaum – Fortsetzungsgeschichte",
+   "beschreibung": "Alex' große kleine Welt · Staffel 1 · Folge 5. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was könnte unter dem Apfelbaum versteckt sein?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/as1e5.html",
+   "datum": "2027-06-06"
+  },
+  {
+   "id": "GE167",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Aufräumen",
+   "unter": "Über Ordnung halten",
+   "abzeichen": "Zuhause",
+   "bilder": [
+    "lernolotl-sad.webp",
+    "char-familie-papa.webp"
+   ],
+   "frage": "Was wäre dein erster Schritt, wenn dein Zimmer aufgeräumt werden müsste?",
+   "titel": "Aufräumen – Lernolotls Welt",
+   "beschreibung": "Über Ordnung halten. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was wäre dein erster Schritt, wenn dein Zimmer aufgeräumt werden müsste?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Zuhause",
+   "link": "https://www.lernolotl.de/lernolotl/zuhause-geschichte-aufraeumen.html",
+   "datum": "2027-06-07"
+  },
+  {
+   "id": "GE168",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Tom und das Geheimnis der flüsternden Eiche",
+   "unter": "Alex' große kleine Welt · Staffel 1 · Folge 6",
+   "abzeichen": "Folge 6",
+   "bilder": [
+    "bilder/abenteuer/alex/a6.webp"
+   ],
+   "frage": "Was könnte hinter dem goldenen Tor auf die Kinder warten?",
+   "titel": "Tom und das Geheimnis der flüsternden Eiche – Fortsetzungsgeschichte",
+   "beschreibung": "Alex' große kleine Welt · Staffel 1 · Folge 6. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was könnte hinter dem goldenen Tor auf die Kinder warten?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/as1e6.html",
+   "datum": "2027-06-08"
+  },
+  {
+   "id": "GE169",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Ich kann nicht einschlafen",
+   "unter": "Über Einschlafprobleme",
+   "abzeichen": "Zuhause",
+   "bilder": [
+    "lernolotl-thinking.png",
+    "char-familie-mama.webp"
+   ],
+   "frage": "Kennst du das, wenn der Kopf abends viel denkt? Was denkst du dann?",
+   "titel": "Ich kann nicht einschlafen – Lernolotls Welt",
+   "beschreibung": "Über Einschlafprobleme. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Kennst du das, wenn der Kopf abends viel denkt? Was denkst du dann?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Zuhause",
+   "link": "https://www.lernolotl.de/lernolotl/zuhause-geschichte-einschlafen.html",
+   "datum": "2027-06-09"
+  },
+  {
+   "id": "GE170",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Tom und das Tor der wunderbaren Wege",
+   "unter": "Alex' große kleine Welt · Staffel 1 · Folge 7",
+   "abzeichen": "Folge 7",
+   "bilder": [
+    "bilder/abenteuer/alex/a7.webp"
+   ],
+   "frage": "Was denkst du, will die Schattenkreatur wirklich?",
+   "titel": "Tom und das Tor der wunderbaren Wege – Fortsetzungsgeschichte",
+   "beschreibung": "Alex' große kleine Welt · Staffel 1 · Folge 7. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was denkst du, will die Schattenkreatur wirklich?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Fortsetzung",
+   "link": "https://www.lernolotl.de/as1e7.html",
+   "datum": "2027-06-10"
+  },
+  {
+   "id": "GE171",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Haustier",
+   "unter": "Über Verantwortung übernehmen",
+   "abzeichen": "Zuhause",
+   "bilder": [
+    "lernolotl-happy.png",
+    "char-familie-mama.webp"
+   ],
+   "frage": "Gibt es etwas in deinem Alltag, das du immer vergisst — obwohl du es eigentlich nicht vergessen willst?",
+   "titel": "Haustier – Lernolotls Welt",
+   "beschreibung": "Über Verantwortung übernehmen. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Gibt es etwas in deinem Alltag, das du immer vergisst — obwohl du es eigentlich nicht vergessen willst?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Zuhause",
+   "link": "https://www.lernolotl.de/lernolotl/zuhause-geschichte-haustier.html",
+   "datum": "2027-06-11"
+  },
+  {
+   "id": "GE172",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Kochen mit der Familie",
+   "unter": "Über Familienroutinen",
+   "abzeichen": "Zuhause",
+   "bilder": [
+    "lernolotl-happy.png",
+    "char-familie-papa.webp"
+   ],
+   "frage": "Gibt es etwas, das du besonders langsam und sorgfältig machst — weil du es magst?",
+   "titel": "Kochen mit der Familie – Lernolotls Welt",
+   "beschreibung": "Über Familienroutinen. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Gibt es etwas, das du besonders langsam und sorgfältig machst — weil du es magst?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Zuhause",
+   "link": "https://www.lernolotl.de/lernolotl/zuhause-geschichte-kochen.html",
+   "datum": "2027-06-12"
+  },
+  {
+   "id": "GE173",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Krank sein",
+   "unter": "Was passiert wenn der Körper Pause braucht",
+   "abzeichen": "Zuhause",
+   "bilder": [
+    "lernolotl-thinking.png",
+    "char-familie-mama.webp"
+   ],
+   "frage": "Was machst du, wenn du krank bist und trotzdem nicht schlafen kannst?",
+   "titel": "Krank sein – Lernolotls Welt",
+   "beschreibung": "Was passiert wenn der Körper Pause braucht. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was machst du, wenn du krank bist und trotzdem nicht schlafen kannst?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Zuhause",
+   "link": "https://www.lernolotl.de/lernolotl/zuhause-geschichte-krank.html",
+   "datum": "2027-06-13"
+  },
+  {
+   "id": "GE174",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Wut",
+   "unter": "Über Wutanfälle",
+   "abzeichen": "Zuhause",
+   "bilder": [
+    "lernolotl-brave.png",
+    "char-familie-mama.webp"
+   ],
+   "frage": "Kennst du das Gefühl, wenn alles zu viel wird? Was hilft dir dann?",
+   "titel": "Wut – Lernolotls Welt",
+   "beschreibung": "Über Wutanfälle. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Kennst du das Gefühl, wenn alles zu viel wird? Was hilft dir dann?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Zuhause",
+   "link": "https://www.lernolotl.de/lernolotl/zuhause-geschichte-wut.html",
+   "datum": "2027-06-14"
   }
  ]
 }
