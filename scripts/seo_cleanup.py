@@ -156,7 +156,7 @@ BRAND_RULES = [
     (re.compile(r'(<p class="footer-brand">)\s*Zauberhafte Kindergeschichten\s*(</p>)'),
      r"\1Der Lernolotl\2", "Footer-Marke"),
     (re.compile(r'(<p class="footer-tagline">)\s*Ihre Quelle für liebevoll ausgewählte Kindergeschichten\s*(</p>)'),
-     r"\1Pädagogisch aufgewertete Vorlesegeschichten\2", "Footer-Slogan"),
+     r"\1Geschichten zum Vorlesen und Mitfühlen\2", "Footer-Slogan"),
     (re.compile(r"©\s*20\d\d\s+Zauberhafte Kindergeschichten\s*-\s*Alle Rechte vorbehalten"),
      f"© {YEAR} Der Lernolotl – Alle Rechte vorbehalten", "Copyright"),
     (re.compile(r"(<title>[^<]*?)\s+-\s+Zauberhafte Kindergeschichten(</title>)"),

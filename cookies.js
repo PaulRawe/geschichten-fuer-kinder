@@ -154,7 +154,7 @@ document.addEventListener('DOMContentLoaded', function () {
     const footerHTML = `
         <footer>
             <p class="footer-brand">Der Lernolotl</p>
-            <p class="footer-tagline">Pädagogisch aufgewertete Vorlesegeschichten</p>
+            <p class="footer-tagline">Geschichten zum Vorlesen und Mitfühlen</p>
 
             <div class="footer-links">
                 <a href="/buecher/">Bücher</a>
