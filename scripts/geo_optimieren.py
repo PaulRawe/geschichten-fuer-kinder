@@ -39,7 +39,7 @@ ORG = {"@type": "Organization", "@id": ORG_ID, "name": "Der Lernolotl", "alterna
                       "Bilderbücher und Übungshefte sowie der Lernolotl Creator für Arbeitsblätter der Klassen 1–4 mit Lösung.",
        "sameAs": [CREATOR + "/"], "areaServed": "DE", "knowsAbout": [
            "Vorlesegeschichten", "Gefühle bei Kindern", "Einschlafen", "Grundschule", "Lernen zu Hause", "Hausaufgaben",
-           "Arbeitsblätter Klasse 1–4", "Lesen lernen", "Autismus und ADHS im Familienalltag", "Deutsch als Zweitsprache"]}
+           "Arbeitsblätter Klasse 1–4", "Lesen lernen", "Kinder mit Autismus und ADHS", "Deutsch als Zweitsprache"]}
 WEBSITE = {"@type": "WebSite", "@id": SITE_ID, "name": "Der Lernolotl", "url": BASE + "/", "inLanguage": "de-DE",
            "publisher": {"@id": ORG_ID}}
 
