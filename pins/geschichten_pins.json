@@ -1,0 +1,864 @@
+{
+ "_info": "Geschichten-Pins (GE..) für lernolotl.de, gebaut mit scripts/geschichten_pins.py. Ein Pin pro Tag ab 23.12.2026.",
+ "pins": [
+  {
+   "id": "GE01",
+   "kategorie": "gefuehle",
+   "marke": "Gefühlsgeschichte",
+   "kopf": "Milo und der Schatten hinter der Tür",
+   "unter": "Wenn abends ein Schatten Angst macht",
+   "abzeichen": "Gefühl: Angst",
+   "bilder": [
+    "bilder/gefühle/angst1.webp"
+   ],
+   "frage": "Hattest du auch schon einmal Angst im Dunkeln? Was hat dir geholfen?",
+   "titel": "Milo und der Schatten hinter der Tür – Gefühlsgeschichte",
+   "beschreibung": "Wenn abends ein Schatten Angst macht. Eine kurze Geschichte über Gefühle zum Vorlesen für Kinder von 3 bis 10 Jahren. Sie zeigt: Dieses Gefühl darf da sein – und es gibt Wege, damit umzugehen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Hattest du auch schon einmal Angst im Dunkeln? Was hat dir geholfen?“",
+   "hashtags": "#Gefühle #Vorlesegeschichte #Kindergeschichten #Lernolotl #AngstImDunkeln",
+   "link": "https://www.lernolotl.de/angst1.html",
+   "datum": "2026-12-23"
+  },
+  {
+   "id": "GE02",
+   "kategorie": "gutenacht",
+   "marke": "Gute-Nacht-Geschichte",
+   "kopf": "Bruno und der verschwundene Mond",
+   "unter": "Sanft einschlafen mit Bruno Bär",
+   "abzeichen": "Gute Nacht",
+   "bilder": [
+    "bilder/gutenacht/gn2.webp"
+   ],
+   "frage": "Warum glaubst du, hat sich der Mond versteckt?",
+   "titel": "Bruno und der verschwundene Mond – Gute-Nacht-Geschichte",
+   "beschreibung": "Sanft einschlafen mit Bruno Bär. Eine ruhige Gute-Nacht-Geschichte zum Vorlesen am Abend: wenig Spannung, viel Ruhe, ein sanftes Ende zum Einschlafen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Warum glaubst du, hat sich der Mond versteckt?“",
+   "hashtags": "#GuteNachtGeschichte #Einschlafen #Vorlesen #Lernolotl #Mond",
+   "link": "https://www.lernolotl.de/bruno.html",
+   "datum": "2026-12-24"
+  },
+  {
+   "id": "GE03",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Tschüss Kita",
+   "unter": "Abschied von der Kita – die Schule kommt",
+   "abzeichen": "Schulstart",
+   "bilder": [
+    "lernolotl-happy.png",
+    "char-kita-frau-brandt.webp"
+   ],
+   "frage": "Worauf freust du dich in der Schule – und was wirst du aus der Kita vermissen?",
+   "titel": "Tschüss Kita – Lernolotls Welt",
+   "beschreibung": "Abschied von der Kita – die Schule kommt. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Worauf freust du dich in der Schule – und was wirst du aus der Kita vermissen?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Schulanfang",
+   "link": "https://www.lernolotl.de/lernolotl/kita-geschichte-10-abschied-kita.html",
+   "datum": "2026-12-25"
+  },
+  {
+   "id": "GE04",
+   "kategorie": "maerchen",
+   "marke": "Märchen",
+   "kopf": "Emma und der Wolkenzauberer",
+   "unter": "Ein Märchen über Mut und Fantasie",
+   "abzeichen": "Märchen",
+   "bilder": [
+    "bilder/maerchen/emma-wolkenzauberer.webp"
+   ],
+   "frage": "Was würdest du tun, wenn du auf einer Wolke fliegen könntest?",
+   "titel": "Emma und der Wolkenzauberer – Märchen",
+   "beschreibung": "Ein Märchen über Mut und Fantasie. Ein neues Märchen zum Vorlesen für Kinder von 3 bis 10 Jahren – mit Zauber, Mut und einem guten Ende. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was würdest du tun, wenn du auf einer Wolke fliegen könntest?“",
+   "hashtags": "#Märchen #Vorlesen #Kindergeschichten #Lernolotl #Wolken",
+   "link": "https://www.lernolotl.de/emma-wolkenzauberer.html",
+   "datum": "2026-12-26"
+  },
+  {
+   "id": "GE05",
+   "kategorie": "gefuehle",
+   "marke": "Gefühlsgeschichte",
+   "kopf": "Leo Löwe und das Feuer im Bauch",
+   "unter": "Wenn die Wut im Bauch brennt",
+   "abzeichen": "Gefühl: Wut",
+   "bilder": [
+    "bilder/gefühle/wut1.webp"
+   ],
+   "frage": "Kennst du auch das Feuer im Bauch? Wann spürst du es?",
+   "titel": "Leo Löwe und das Feuer im Bauch – Gefühlsgeschichte",
+   "beschreibung": "Wenn die Wut im Bauch brennt. Eine kurze Geschichte über Gefühle zum Vorlesen für Kinder von 3 bis 10 Jahren. Sie zeigt: Dieses Gefühl darf da sein – und es gibt Wege, damit umzugehen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Kennst du auch das Feuer im Bauch? Wann spürst du es?“",
+   "hashtags": "#Gefühle #Vorlesegeschichte #Kindergeschichten #Lernolotl #Wut",
+   "link": "https://www.lernolotl.de/wut1.html",
+   "datum": "2026-12-27"
+  },
+  {
+   "id": "GE06",
+   "kategorie": "tier",
+   "marke": "Tiergeschichte",
+   "kopf": "Tilda, die kleine Eule",
+   "unter": "Eine kleine Eule hilft in der Nacht",
+   "abzeichen": "Tiergeschichte",
+   "bilder": [
+    "bilder/tiergeschichten/t6.webp"
+   ],
+   "frage": "Was würdest du tun, wenn du ein verlorenes Tier im Wald treffen würdest?",
+   "titel": "Tilda, die kleine Eule – Tiergeschichte",
+   "beschreibung": "Eine kleine Eule hilft in der Nacht. Eine Tiergeschichte zum Vorlesen für Kinder von 3 bis 10 Jahren – über Freundschaft, Mut und Hilfsbereitschaft. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was würdest du tun, wenn du ein verlorenes Tier im Wald treffen würdest?“",
+   "hashtags": "#Tiergeschichten #Vorlesen #Kindergeschichten #Lernolotl #Eule",
+   "link": "https://www.lernolotl.de/tilda-kleine-eule.html",
+   "datum": "2026-12-28"
+  },
+  {
+   "id": "GE07",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Prüfungsangst",
+   "unter": "Wenn vor dem Test der Kopf leer wird",
+   "abzeichen": "Schule",
+   "bilder": [
+    "lernolotl-thinking.png",
+    "char-schule-herr-mayer.webp"
+   ],
+   "frage": "Kennst du das Gefühl vor einer Prüfung oder einem schwierigen Moment? Was hilft dir?",
+   "titel": "Prüfungsangst – Lernolotls Welt",
+   "beschreibung": "Wenn vor dem Test der Kopf leer wird. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Kennst du das Gefühl vor einer Prüfung oder einem schwierigen Moment? Was hilft dir?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Prüfungsangst",
+   "link": "https://www.lernolotl.de/lernolotl/schule-geschichte-pruefungsangst.html",
+   "datum": "2026-12-29"
+  },
+  {
+   "id": "GE08",
+   "kategorie": "gutenacht",
+   "marke": "Gute-Nacht-Geschichte",
+   "kopf": "Die kleine Wolkenkatze und der Schlafwind",
+   "unter": "Die Wolkenkatze bringt den Schlafwind",
+   "abzeichen": "Gute Nacht",
+   "bilder": [
+    "bilder/gutenacht/gn5.webp"
+   ],
+   "frage": "Wie hat Miri dem Schlafwind geholfen?",
+   "titel": "Die kleine Wolkenkatze und der Schlafwind – Gute-Nacht-Geschichte",
+   "beschreibung": "Die Wolkenkatze bringt den Schlafwind. Eine ruhige Gute-Nacht-Geschichte zum Vorlesen am Abend: wenig Spannung, viel Ruhe, ein sanftes Ende zum Einschlafen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Wie hat Miri dem Schlafwind geholfen?“",
+   "hashtags": "#GuteNachtGeschichte #Einschlafen #Vorlesen #Lernolotl #Einschlafritual",
+   "link": "https://www.lernolotl.de/wolkenkatze.html",
+   "datum": "2026-12-30"
+  },
+  {
+   "id": "GE09",
+   "kategorie": "gefuehle",
+   "marke": "Gefühlsgeschichte",
+   "kopf": "Ben Bär vermisst seinen Freund",
+   "unter": "Wenn man einen Freund vermisst",
+   "abzeichen": "Gefühl: Traurigkeit",
+   "bilder": [
+    "bilder/gefühle/traurig2.webp"
+   ],
+   "frage": "Hast du auch schon mal jemanden vermisst?",
+   "titel": "Ben Bär vermisst seinen Freund – Gefühlsgeschichte",
+   "beschreibung": "Wenn man einen Freund vermisst. Eine kurze Geschichte über Gefühle zum Vorlesen für Kinder von 3 bis 10 Jahren. Sie zeigt: Dieses Gefühl darf da sein – und es gibt Wege, damit umzugehen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Hast du auch schon mal jemanden vermisst?“",
+   "hashtags": "#Gefühle #Vorlesegeschichte #Kindergeschichten #Lernolotl #Traurigkeit",
+   "link": "https://www.lernolotl.de/traurigkeit2.html",
+   "datum": "2026-12-31"
+  },
+  {
+   "id": "GE10",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Lena und die Wunderwelt",
+   "unter": "7 Abenteuer zum Weiterlesen",
+   "abzeichen": "Fortsetzung",
+   "bilder": [
+    "bilder/abenteuer/lena/lena.webp"
+   ],
+   "frage": "Was glaubst du, was Lena in der Wunderwelt erlebt?",
+   "titel": "Lena und die Wunderwelt – Fortsetzungsgeschichte",
+   "beschreibung": "7 Abenteuer zum Weiterlesen. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was glaubst du, was Lena in der Wunderwelt erlebt?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Wunderwelt",
+   "link": "https://www.lernolotl.de/lena-und-die-wunderwelt.html",
+   "datum": "2027-01-01"
+  },
+  {
+   "id": "GE11",
+   "kategorie": "gefuehle",
+   "marke": "Gefühlsgeschichte",
+   "kopf": "Ben und die hohe Kletterwand",
+   "unter": "Ganz oben an der Kletterwand",
+   "abzeichen": "Gefühl: Mut",
+   "bilder": [
+    "bilder/gefühle/mut2.webp"
+   ],
+   "frage": "Hast du auch schon mal etwas Schritt für Schritt gelernt?",
+   "titel": "Ben und die hohe Kletterwand – Gefühlsgeschichte",
+   "beschreibung": "Ganz oben an der Kletterwand. Eine kurze Geschichte über Gefühle zum Vorlesen für Kinder von 3 bis 10 Jahren. Sie zeigt: Dieses Gefühl darf da sein – und es gibt Wege, damit umzugehen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Hast du auch schon mal etwas Schritt für Schritt gelernt?“",
+   "hashtags": "#Gefühle #Vorlesegeschichte #Kindergeschichten #Lernolotl #Mut",
+   "link": "https://www.lernolotl.de/mut2.html",
+   "datum": "2027-01-02"
+  },
+  {
+   "id": "GE12",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Mobbing",
+   "unter": "Wenn andere gemein sind",
+   "abzeichen": "Freunde",
+   "bilder": [
+    "lernolotl-sad.webp",
+    "char-schule-finn.webp"
+   ],
+   "frage": "Wem würdest du vertrauen, wenn jemand gemein zu dir ist?",
+   "titel": "Mobbing – Lernolotls Welt",
+   "beschreibung": "Wenn andere gemein sind. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Wem würdest du vertrauen, wenn jemand gemein zu dir ist?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Mobbing",
+   "link": "https://www.lernolotl.de/lernolotl/freunde-geschichte-mobbing.html",
+   "datum": "2027-01-03"
+  },
+  {
+   "id": "GE13",
+   "kategorie": "gutenacht",
+   "marke": "Gute-Nacht-Geschichte",
+   "kopf": "Der kleine Igel und das flüsternde Sternenkissen",
+   "unter": "Ein Sternenkissen, das leise flüstert",
+   "abzeichen": "Gute Nacht",
+   "bilder": [
+    "bilder/gutenacht/gn3.webp"
+   ],
+   "frage": "Was hilft dir beim Einschlafen?",
+   "titel": "Der kleine Igel und das flüsternde Sternenkissen – Gute-Nacht-Geschichte",
+   "beschreibung": "Ein Sternenkissen, das leise flüstert. Eine ruhige Gute-Nacht-Geschichte zum Vorlesen am Abend: wenig Spannung, viel Ruhe, ein sanftes Ende zum Einschlafen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was hilft dir beim Einschlafen?“",
+   "hashtags": "#GuteNachtGeschichte #Einschlafen #Vorlesen #Lernolotl #Igel",
+   "link": "https://www.lernolotl.de/derkleineigel.html",
+   "datum": "2027-01-04"
+  },
+  {
+   "id": "GE14",
+   "kategorie": "gefuehle",
+   "marke": "Gefühlsgeschichte",
+   "kopf": "Paul und der Turm, der immer wieder fiel",
+   "unter": "Wenn der Turm immer wieder fällt",
+   "abzeichen": "Gefühl: Frust",
+   "bilder": [
+    "bilder/gefühle/frustration1.webp"
+   ],
+   "frage": "Hast du dich auch schon mal frustriert gefühlt, weil etwas nicht klappte?",
+   "titel": "Paul und der Turm, der immer wieder fiel – Gefühlsgeschichte",
+   "beschreibung": "Wenn der Turm immer wieder fällt. Eine kurze Geschichte über Gefühle zum Vorlesen für Kinder von 3 bis 10 Jahren. Sie zeigt: Dieses Gefühl darf da sein – und es gibt Wege, damit umzugehen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Hast du dich auch schon mal frustriert gefühlt, weil etwas nicht klappte?“",
+   "hashtags": "#Gefühle #Vorlesegeschichte #Kindergeschichten #Lernolotl #Frustration",
+   "link": "https://www.lernolotl.de/frustration1.html",
+   "datum": "2027-01-05"
+  },
+  {
+   "id": "GE15",
+   "kategorie": "maerchen",
+   "marke": "Märchen",
+   "kopf": "Sophie und die Zauberblume",
+   "unter": "Ein Märchen über Mitgefühl",
+   "abzeichen": "Märchen",
+   "bilder": [
+    "bilder/maerchen/sophie-zauberblume.webp"
+   ],
+   "frage": "Hast du schon einmal etwas Gutes für jemand anderen gewünscht?",
+   "titel": "Sophie und die Zauberblume – Märchen",
+   "beschreibung": "Ein Märchen über Mitgefühl. Ein neues Märchen zum Vorlesen für Kinder von 3 bis 10 Jahren – mit Zauber, Mut und einem guten Ende. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Hast du schon einmal etwas Gutes für jemand anderen gewünscht?“",
+   "hashtags": "#Märchen #Vorlesen #Kindergeschichten #Lernolotl #Zauberblume",
+   "link": "https://www.lernolotl.de/sophie-zauberblume.html",
+   "datum": "2027-01-06"
+  },
+  {
+   "id": "GE16",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Bildschirmzeit",
+   "unter": "Wann ist genug genug?",
+   "abzeichen": "Zuhause",
+   "bilder": [
+    "lernolotl-happy.png",
+    "char-familie-mama.webp"
+   ],
+   "frage": "Was wäre ein guter Plan für das Ende deiner Bildschirmzeit? Was würde dir helfen?",
+   "titel": "Bildschirmzeit – Lernolotls Welt",
+   "beschreibung": "Wann ist genug genug?. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was wäre ein guter Plan für das Ende deiner Bildschirmzeit? Was würde dir helfen?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Bildschirmzeit",
+   "link": "https://www.lernolotl.de/lernolotl/zuhause-geschichte-bildschirmzeit.html",
+   "datum": "2027-01-07"
+  },
+  {
+   "id": "GE17",
+   "kategorie": "gefuehle",
+   "marke": "Gefühlsgeschichte",
+   "kopf": "Max und die neue Schaukel",
+   "unter": "Wenn jemand anderes dran ist",
+   "abzeichen": "Gefühl: Eifersucht",
+   "bilder": [
+    "bilder/gefühle/neid3.webp"
+   ],
+   "frage": "Kennst du das Gefühl, wenn jemand anderes zuerst dran ist?",
+   "titel": "Max und die neue Schaukel – Gefühlsgeschichte",
+   "beschreibung": "Wenn jemand anderes dran ist. Eine kurze Geschichte über Gefühle zum Vorlesen für Kinder von 3 bis 10 Jahren. Sie zeigt: Dieses Gefühl darf da sein – und es gibt Wege, damit umzugehen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Kennst du das Gefühl, wenn jemand anderes zuerst dran ist?“",
+   "hashtags": "#Gefühle #Vorlesegeschichte #Kindergeschichten #Lernolotl #Eifersucht",
+   "link": "https://www.lernolotl.de/eifersucht3.html",
+   "datum": "2027-01-08"
+  },
+  {
+   "id": "GE18",
+   "kategorie": "tier",
+   "marke": "Tiergeschichte",
+   "kopf": "Lilli, die kleine Entdeckermaus",
+   "unter": "Eine neugierige Maus auf Entdeckungstour",
+   "abzeichen": "Tiergeschichte",
+   "bilder": [
+    "bilder/tiergeschichten/t1.webp"
+   ],
+   "frage": "Was würdest du tun, wenn du ein magisches Blatt finden würdest?",
+   "titel": "Lilli, die kleine Entdeckermaus – Tiergeschichte",
+   "beschreibung": "Eine neugierige Maus auf Entdeckungstour. Eine Tiergeschichte zum Vorlesen für Kinder von 3 bis 10 Jahren – über Freundschaft, Mut und Hilfsbereitschaft. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was würdest du tun, wenn du ein magisches Blatt finden würdest?“",
+   "hashtags": "#Tiergeschichten #Vorlesen #Kindergeschichten #Lernolotl #Maus",
+   "link": "https://www.lernolotl.de/lilli-entdeckermaus.html",
+   "datum": "2027-01-09"
+  },
+  {
+   "id": "GE19",
+   "kategorie": "hub",
+   "marke": "Lernolotl",
+   "kopf": "Geschichten über Gefühle",
+   "unter": "Alle Gefühle dürfen da sein",
+   "abzeichen": "Sammlung",
+   "bilder": [
+    "bilder/gefühle/GefühleBanner1.webp"
+   ],
+   "frage": "Welches Gefühl kennst du heute besonders gut?",
+   "titel": "Geschichten über Gefühle",
+   "beschreibung": "Alle Gefühle dürfen da sein. Auf lernolotl.de gibt es über 150 kostenlose Vorlesegeschichten für Kinder von 3 bis 10 Jahren – mit Fragen für das Gespräch danach. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Welches Gefühl kennst du heute besonders gut?“",
+   "hashtags": "#Vorlesen #Kindergeschichten #Leseförderung #Lernolotl #Gefühlsgeschichten",
+   "link": "https://www.lernolotl.de/geschichten-ueber-gefuehle.html",
+   "datum": "2027-01-10"
+  },
+  {
+   "id": "GE20",
+   "kategorie": "gutenacht",
+   "marke": "Gute-Nacht-Geschichte",
+   "kopf": "Der kleine Mondfuchs und der verlorene Schlaf",
+   "unter": "Wenn der Schlaf verloren geht",
+   "abzeichen": "Gute Nacht",
+   "bilder": [
+    "bilder/gutenacht/gn4.webp"
+   ],
+   "frage": "Was hat Lumo geholfen, den Schlaf zu finden?",
+   "titel": "Der kleine Mondfuchs und der verlorene Schlaf – Gute-Nacht-Geschichte",
+   "beschreibung": "Wenn der Schlaf verloren geht. Eine ruhige Gute-Nacht-Geschichte zum Vorlesen am Abend: wenig Spannung, viel Ruhe, ein sanftes Ende zum Einschlafen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was hat Lumo geholfen, den Schlaf zu finden?“",
+   "hashtags": "#GuteNachtGeschichte #Einschlafen #Vorlesen #Lernolotl #Fuchs",
+   "link": "https://www.lernolotl.de/derkleinemondfuchs.html",
+   "datum": "2027-01-11"
+  },
+  {
+   "id": "GE21",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Geschwisterstreit",
+   "unter": "Warum bekommt er/sie immer mehr?",
+   "abzeichen": "Zuhause",
+   "bilder": [
+    "lernolotl-thinking.png",
+    "char-familie-lea.webp"
+   ],
+   "frage": "Gibt es etwas, das du dir wünschst, aber noch nie gefragt hast? Was hält dich davon ab?",
+   "titel": "Geschwisterstreit – Lernolotls Welt",
+   "beschreibung": "Warum bekommt er/sie immer mehr?. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Gibt es etwas, das du dir wünschst, aber noch nie gefragt hast? Was hält dich davon ab?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Geschwister",
+   "link": "https://www.lernolotl.de/lernolotl/zuhause-geschichte-geschwister.html",
+   "datum": "2027-01-12"
+  },
+  {
+   "id": "GE22",
+   "kategorie": "gefuehle",
+   "marke": "Gefühlsgeschichte",
+   "kopf": "Lena und die Pause ohne Plan",
+   "unter": "Allein in der Pause",
+   "abzeichen": "Gefühl: Einsamkeit",
+   "bilder": [
+    "bilder/gefühle/einsam2.webp"
+   ],
+   "frage": "Hast du dich auch schon mal einsam gefühlt, obwohl viele Menschen um dich waren?",
+   "titel": "Lena und die Pause ohne Plan – Gefühlsgeschichte",
+   "beschreibung": "Allein in der Pause. Eine kurze Geschichte über Gefühle zum Vorlesen für Kinder von 3 bis 10 Jahren. Sie zeigt: Dieses Gefühl darf da sein – und es gibt Wege, damit umzugehen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Hast du dich auch schon mal einsam gefühlt, obwohl viele Menschen um dich waren?“",
+   "hashtags": "#Gefühle #Vorlesegeschichte #Kindergeschichten #Lernolotl #Einsamkeit",
+   "link": "https://www.lernolotl.de/einsamkeit2.html",
+   "datum": "2027-01-13"
+  },
+  {
+   "id": "GE23",
+   "kategorie": "maerchen",
+   "marke": "Märchen",
+   "kopf": "Max und die Nacht der Glühwürmchen",
+   "unter": "Eine Nacht voller Glühwürmchen",
+   "abzeichen": "Märchen",
+   "bilder": [
+    "bilder/maerchen/max-gluehwuermchen.webp"
+   ],
+   "frage": "Hast du schon einmal jemandem in der Dunkelheit geholfen?",
+   "titel": "Max und die Nacht der Glühwürmchen – Märchen",
+   "beschreibung": "Eine Nacht voller Glühwürmchen. Ein neues Märchen zum Vorlesen für Kinder von 3 bis 10 Jahren – mit Zauber, Mut und einem guten Ende. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Hast du schon einmal jemandem in der Dunkelheit geholfen?“",
+   "hashtags": "#Märchen #Vorlesen #Kindergeschichten #Lernolotl #Glühwürmchen",
+   "link": "https://www.lernolotl.de/max-gluehwuermchen.html",
+   "datum": "2027-01-14"
+  },
+  {
+   "id": "GE24",
+   "kategorie": "gefuehle",
+   "marke": "Gefühlsgeschichte",
+   "kopf": "Lina und die Uhr mit den langsamen Zeigern",
+   "unter": "Wenn die Zeit nicht vergehen will",
+   "abzeichen": "Gefühl: Geduld",
+   "bilder": [
+    "bilder/gefühle/geduld2.webp"
+   ],
+   "frage": "Was hilft dir beim Warten?",
+   "titel": "Lina und die Uhr mit den langsamen Zeigern – Gefühlsgeschichte",
+   "beschreibung": "Wenn die Zeit nicht vergehen will. Eine kurze Geschichte über Gefühle zum Vorlesen für Kinder von 3 bis 10 Jahren. Sie zeigt: Dieses Gefühl darf da sein – und es gibt Wege, damit umzugehen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was hilft dir beim Warten?“",
+   "hashtags": "#Gefühle #Vorlesegeschichte #Kindergeschichten #Lernolotl #Geduld",
+   "link": "https://www.lernolotl.de/geduld2.html",
+   "datum": "2027-01-15"
+  },
+  {
+   "id": "GE25",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Nein sagen",
+   "unter": "Ich darf meine Grenzen schützen",
+   "abzeichen": "Ich bin ich",
+   "bilder": [
+    "lernolotl-brave.png",
+    "char-schule-herr-mayer.webp"
+   ],
+   "frage": "Gab es eine Situation, in der du Nein sagen wolltest, aber Ja gesagt hast? Wie hat sich das angefühlt?",
+   "titel": "Nein sagen – Lernolotls Welt",
+   "beschreibung": "Ich darf meine Grenzen schützen. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Gab es eine Situation, in der du Nein sagen wolltest, aber Ja gesagt hast? Wie hat sich das angefühlt?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #NeinSagen",
+   "link": "https://www.lernolotl.de/lernolotl/ichbinich-geschichte-neinsagen.html",
+   "datum": "2027-01-16"
+  },
+  {
+   "id": "GE26",
+   "kategorie": "gutenacht",
+   "marke": "Gute-Nacht-Geschichte",
+   "kopf": "Der kleine Waschbär und die leise Nachtuhr",
+   "unter": "Noch nicht müde? Die leise Nachtuhr",
+   "abzeichen": "Gute Nacht",
+   "bilder": [
+    "bilder/gutenacht/gn9.webp"
+   ],
+   "frage": "Kennst du das Gefühl, noch nicht müde zu sein, wenn es Schlafenszeit ist?",
+   "titel": "Der kleine Waschbär und die leise Nachtuhr – Gute-Nacht-Geschichte",
+   "beschreibung": "Noch nicht müde? Die leise Nachtuhr. Eine ruhige Gute-Nacht-Geschichte zum Vorlesen am Abend: wenig Spannung, viel Ruhe, ein sanftes Ende zum Einschlafen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Kennst du das Gefühl, noch nicht müde zu sein, wenn es Schlafenszeit ist?“",
+   "hashtags": "#GuteNachtGeschichte #Einschlafen #Vorlesen #Lernolotl #Schlafenszeit",
+   "link": "https://www.lernolotl.de/derkleinewaschbaer.html",
+   "datum": "2027-01-17"
+  },
+  {
+   "id": "GE27",
+   "kategorie": "tier",
+   "marke": "Tiergeschichte",
+   "kopf": "Fina, die kleine Fuchsfreundin",
+   "unter": "Eine Fuchsfreundin hilft gern",
+   "abzeichen": "Tiergeschichte",
+   "bilder": [
+    "bilder/tiergeschichten/t3.webp"
+   ],
+   "frage": "Hast du auch schon mal jemandem geholfen, der in Schwierigkeiten war?",
+   "titel": "Fina, die kleine Fuchsfreundin – Tiergeschichte",
+   "beschreibung": "Eine Fuchsfreundin hilft gern. Eine Tiergeschichte zum Vorlesen für Kinder von 3 bis 10 Jahren – über Freundschaft, Mut und Hilfsbereitschaft. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Hast du auch schon mal jemandem geholfen, der in Schwierigkeiten war?“",
+   "hashtags": "#Tiergeschichten #Vorlesen #Kindergeschichten #Lernolotl #Freundschaft",
+   "link": "https://www.lernolotl.de/fina-fuchsfreundin.html",
+   "datum": "2027-01-18"
+  },
+  {
+   "id": "GE28",
+   "kategorie": "gefuehle",
+   "marke": "Gefühlsgeschichte",
+   "kopf": "Paul und die wackelnden Worte",
+   "unter": "Wenn die Worte wackeln",
+   "abzeichen": "Gefühl: Unsicherheit",
+   "bilder": [
+    "bilder/gefühle/scham1.webp"
+   ],
+   "frage": "Hast du dich schon mal unsicher gefühlt, wenn du etwas sagen solltest?",
+   "titel": "Paul und die wackelnden Worte – Gefühlsgeschichte",
+   "beschreibung": "Wenn die Worte wackeln. Eine kurze Geschichte über Gefühle zum Vorlesen für Kinder von 3 bis 10 Jahren. Sie zeigt: Dieses Gefühl darf da sein – und es gibt Wege, damit umzugehen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Hast du dich schon mal unsicher gefühlt, wenn du etwas sagen solltest?“",
+   "hashtags": "#Gefühle #Vorlesegeschichte #Kindergeschichten #Lernolotl #Selbstvertrauen",
+   "link": "https://www.lernolotl.de/unsicherheit1.html",
+   "datum": "2027-01-19"
+  },
+  {
+   "id": "GE29",
+   "kategorie": "spiel",
+   "marke": "Lernspiele",
+   "kopf": "Lernolotls Teich",
+   "unter": "Ruhige Lernspiele ohne Zeitdruck",
+   "abzeichen": "Lernspiele",
+   "bilder": [
+    "spiele/teich/bilder/teaser.jpg"
+   ],
+   "frage": "Welches Spiel probierst du zuerst?",
+   "titel": "Lernolotls Teich – kostenlose Lernspiele für Kinder",
+   "beschreibung": "Ruhige Lernspiele ohne Zeitdruck. Kostenlose Lernspiele mit dem Lernolotl: Zahlen, Muster, Wege, Tippen, Memory und Suchspiel – ohne Werbung, ohne Zeitdruck, mit reizarmem Modus. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Welches Spiel probierst du zuerst?“",
+   "hashtags": "#Lernspiele #Grundschule #Vorschule #Lernolotl #Lernspiele",
+   "link": "https://www.lernolotl.de/spiele/teich/",
+   "datum": "2027-01-20"
+  },
+  {
+   "id": "GE30",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Der Lernolotl verliert",
+   "unter": "Verlieren tut weh – und dann?",
+   "abzeichen": "Sport",
+   "bilder": [
+    "lernolotl-thinking.png"
+   ],
+   "frage": "Hast du schon mal verloren, obwohl du alles richtig gemacht hast? Wie hat sich das angefühlt?",
+   "titel": "Der Lernolotl verliert – Lernolotls Welt",
+   "beschreibung": "Verlieren tut weh – und dann?. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Hast du schon mal verloren, obwohl du alles richtig gemacht hast? Wie hat sich das angefühlt?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Verlieren",
+   "link": "https://www.lernolotl.de/lernolotl/sport-geschichte-2-verlieren.html",
+   "datum": "2027-01-21"
+  },
+  {
+   "id": "GE31",
+   "kategorie": "gefuehle",
+   "marke": "Gefühlsgeschichte",
+   "kopf": "Tom und der Sturm im Kopf",
+   "unter": "Wenn ein Sturm im Kopf tobt",
+   "abzeichen": "Gefühl: Wut",
+   "bilder": [
+    "bilder/gefühle/wut3.webp"
+   ],
+   "frage": "Kennst du auch Momente, in denen ein Sturm in dir tobt?",
+   "titel": "Tom und der Sturm im Kopf – Gefühlsgeschichte",
+   "beschreibung": "Wenn ein Sturm im Kopf tobt. Eine kurze Geschichte über Gefühle zum Vorlesen für Kinder von 3 bis 10 Jahren. Sie zeigt: Dieses Gefühl darf da sein – und es gibt Wege, damit umzugehen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Kennst du auch Momente, in denen ein Sturm in dir tobt?“",
+   "hashtags": "#Gefühle #Vorlesegeschichte #Kindergeschichten #Lernolotl #Wutanfall",
+   "link": "https://www.lernolotl.de/wut3.html",
+   "datum": "2027-01-22"
+  },
+  {
+   "id": "GE32",
+   "kategorie": "gutenacht",
+   "marke": "Gute-Nacht-Geschichte",
+   "kopf": "Das kleine Licht im Flur",
+   "unter": "Wenn die Gedanken nicht still sind",
+   "abzeichen": "Gute Nacht",
+   "bilder": [
+    "bilder/gutenacht/gn14.webp"
+   ],
+   "frage": "Hast du auch manchmal Schwierigkeiten einzuschlafen, wenn deine Gedanken wandern?",
+   "titel": "Das kleine Licht im Flur – Gute-Nacht-Geschichte",
+   "beschreibung": "Wenn die Gedanken nicht still sind. Eine ruhige Gute-Nacht-Geschichte zum Vorlesen am Abend: wenig Spannung, viel Ruhe, ein sanftes Ende zum Einschlafen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Hast du auch manchmal Schwierigkeiten einzuschlafen, wenn deine Gedanken wandern?“",
+   "hashtags": "#GuteNachtGeschichte #Einschlafen #Vorlesen #Lernolotl #Abendritual",
+   "link": "https://www.lernolotl.de/daskleinelichtimflur.html",
+   "datum": "2027-01-23"
+  },
+  {
+   "id": "GE33",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Willi der Wurm",
+   "unter": "Abenteuer in der Tiefsee",
+   "abzeichen": "Fortsetzung",
+   "bilder": [
+    "bilder/abenteuer/willi/willi.webp"
+   ],
+   "frage": "Was glaubst du, findet Willi in der Tiefsee?",
+   "titel": "Willi der Wurm – Fortsetzungsgeschichte",
+   "beschreibung": "Abenteuer in der Tiefsee. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was glaubst du, findet Willi in der Tiefsee?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Meer",
+   "link": "https://www.lernolotl.de/abenteuer-willi.html",
+   "datum": "2027-01-24"
+  },
+  {
+   "id": "GE34",
+   "kategorie": "gefuehle",
+   "marke": "Gefühlsgeschichte",
+   "kopf": "Tom und der langsame Nachmittag",
+   "unter": "Das Glück eines langsamen Nachmittags",
+   "abzeichen": "Gefühl: Freude",
+   "bilder": [
+    "bilder/gefühle/freude2.webp"
+   ],
+   "frage": "Kennst du auch Tage, an denen erst alles langweilig wirkt?",
+   "titel": "Tom und der langsame Nachmittag – Gefühlsgeschichte",
+   "beschreibung": "Das Glück eines langsamen Nachmittags. Eine kurze Geschichte über Gefühle zum Vorlesen für Kinder von 3 bis 10 Jahren. Sie zeigt: Dieses Gefühl darf da sein – und es gibt Wege, damit umzugehen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Kennst du auch Tage, an denen erst alles langweilig wirkt?“",
+   "hashtags": "#Gefühle #Vorlesegeschichte #Kindergeschichten #Lernolotl #Freude",
+   "link": "https://www.lernolotl.de/freude2.html",
+   "datum": "2027-01-25"
+  },
+  {
+   "id": "GE35",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Wenn der Plan sich ändert",
+   "unter": "Wutanfälle bei Überraschungen",
+   "abzeichen": "Kita",
+   "bilder": [
+    "lernolotl-sad.webp",
+    "char-kita-frau-brandt.webp"
+   ],
+   "frage": "Was ist ein „Plan B\"? Kannst du dir einen Plan B für etwas ausdenken, das du gerne machst?",
+   "titel": "Wenn der Plan sich ändert – Lernolotls Welt",
+   "beschreibung": "Wutanfälle bei Überraschungen. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was ist ein „Plan B\"? Kannst du dir einen Plan B für etwas ausdenken, das du gerne machst?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Routinen",
+   "link": "https://www.lernolotl.de/lernolotl/kita-geschichte-4-planaenderung.html",
+   "datum": "2027-01-26"
+  },
+  {
+   "id": "GE36",
+   "kategorie": "maerchen",
+   "marke": "Märchen",
+   "kopf": "Leon und das Zauberschloss im Nebel",
+   "unter": "Ein Schloss im Nebel",
+   "abzeichen": "Märchen",
+   "bilder": [
+    "bilder/maerchen/leon-zauberschloss.webp"
+   ],
+   "frage": "Was würdest du tun, wenn du ein geheimnisvolles Schloss im Nebel entdecken würdest?",
+   "titel": "Leon und das Zauberschloss im Nebel – Märchen",
+   "beschreibung": "Ein Schloss im Nebel. Ein neues Märchen zum Vorlesen für Kinder von 3 bis 10 Jahren – mit Zauber, Mut und einem guten Ende. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was würdest du tun, wenn du ein geheimnisvolles Schloss im Nebel entdecken würdest?“",
+   "hashtags": "#Märchen #Vorlesen #Kindergeschichten #Lernolotl #Schloss",
+   "link": "https://www.lernolotl.de/leon-zauberschloss.html",
+   "datum": "2027-01-27"
+  },
+  {
+   "id": "GE37",
+   "kategorie": "gefuehle",
+   "marke": "Gefühlsgeschichte",
+   "kopf": "Emma und die mutige Frage",
+   "unter": "Sich trauen, eine Frage zu stellen",
+   "abzeichen": "Gefühl: Mut",
+   "bilder": [
+    "bilder/gefühle/mut3.webp"
+   ],
+   "frage": "Hast du dich schon einmal getraut, etwas ganz Neues zu fragen?",
+   "titel": "Emma und die mutige Frage – Gefühlsgeschichte",
+   "beschreibung": "Sich trauen, eine Frage zu stellen. Eine kurze Geschichte über Gefühle zum Vorlesen für Kinder von 3 bis 10 Jahren. Sie zeigt: Dieses Gefühl darf da sein – und es gibt Wege, damit umzugehen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Hast du dich schon einmal getraut, etwas ganz Neues zu fragen?“",
+   "hashtags": "#Gefühle #Vorlesegeschichte #Kindergeschichten #Lernolotl #Selbstbewusstsein",
+   "link": "https://www.lernolotl.de/mut3.html",
+   "datum": "2027-01-28"
+  },
+  {
+   "id": "GE38",
+   "kategorie": "gutenacht",
+   "marke": "Gute-Nacht-Geschichte",
+   "kopf": "Luna und der flüsternde Stern",
+   "unter": "Ein Stern, der leise flüstert",
+   "abzeichen": "Gute Nacht",
+   "bilder": [
+    "bilder/gutenacht/gn1.webp"
+   ],
+   "frage": "Wenn ein Stern zu dir käme, welche Farbe hätte er?",
+   "titel": "Luna und der flüsternde Stern – Gute-Nacht-Geschichte",
+   "beschreibung": "Ein Stern, der leise flüstert. Eine ruhige Gute-Nacht-Geschichte zum Vorlesen am Abend: wenig Spannung, viel Ruhe, ein sanftes Ende zum Einschlafen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Wenn ein Stern zu dir käme, welche Farbe hätte er?“",
+   "hashtags": "#GuteNachtGeschichte #Einschlafen #Vorlesen #Lernolotl #Sterne",
+   "link": "https://www.lernolotl.de/lunaundderfluesterndestern.html",
+   "datum": "2027-01-29"
+  },
+  {
+   "id": "GE39",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Wenn es zu laut wird",
+   "unter": "Reizüberflutung im Klassenzimmer",
+   "abzeichen": "Schule",
+   "bilder": [
+    "lernolotl-sad.webp",
+    "char-schule-herr-mayer.webp"
+   ],
+   "frage": "Was hilft dir, wenn es um dich herum zu laut wird?",
+   "titel": "Wenn es zu laut wird – Lernolotls Welt",
+   "beschreibung": "Reizüberflutung im Klassenzimmer. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was hilft dir, wenn es um dich herum zu laut wird?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Reizüberflutung",
+   "link": "https://www.lernolotl.de/lernolotl/schule-geschichte-laerm.html",
+   "datum": "2027-01-30"
+  },
+  {
+   "id": "GE40",
+   "kategorie": "tier",
+   "marke": "Tiergeschichte",
+   "kopf": "Lilo, das kleine Igelmädchen",
+   "unter": "Klein, aber mutig",
+   "abzeichen": "Tiergeschichte",
+   "bilder": [
+    "bilder/tiergeschichten/t4.webp"
+   ],
+   "frage": "Was hättest du gemacht, wenn du eine sprechende Glaskugel gefunden hättest?",
+   "titel": "Lilo, das kleine Igelmädchen – Tiergeschichte",
+   "beschreibung": "Klein, aber mutig. Eine Tiergeschichte zum Vorlesen für Kinder von 3 bis 10 Jahren – über Freundschaft, Mut und Hilfsbereitschaft. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was hättest du gemacht, wenn du eine sprechende Glaskugel gefunden hättest?“",
+   "hashtags": "#Tiergeschichten #Vorlesen #Kindergeschichten #Lernolotl #Igel",
+   "link": "https://www.lernolotl.de/lilo-igelmaedchen.html",
+   "datum": "2027-01-31"
+  },
+  {
+   "id": "GE41",
+   "kategorie": "gefuehle",
+   "marke": "Gefühlsgeschichte",
+   "kopf": "Jonas und das abendliche Danke",
+   "unter": "Ein kleines Danke am Abend",
+   "abzeichen": "Gefühl: Dankbarkeit",
+   "bilder": [
+    "bilder/gefühle/dankbar1.webp"
+   ],
+   "frage": "Wofür warst du heute dankbar?",
+   "titel": "Jonas und das abendliche Danke – Gefühlsgeschichte",
+   "beschreibung": "Ein kleines Danke am Abend. Eine kurze Geschichte über Gefühle zum Vorlesen für Kinder von 3 bis 10 Jahren. Sie zeigt: Dieses Gefühl darf da sein – und es gibt Wege, damit umzugehen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Wofür warst du heute dankbar?“",
+   "hashtags": "#Gefühle #Vorlesegeschichte #Kindergeschichten #Lernolotl #Dankbarkeit",
+   "link": "https://www.lernolotl.de/dankbarkeit3.html",
+   "datum": "2027-02-01"
+  },
+  {
+   "id": "GE42",
+   "kategorie": "hub",
+   "marke": "Lernolotl",
+   "kopf": "Gute-Nacht-Geschichten",
+   "unter": "Sanfte Geschichten zum Einschlafen",
+   "abzeichen": "Sammlung",
+   "bilder": [
+    "bilder/gutenacht/gnmain.webp"
+   ],
+   "frage": "Was hilft dir heute Abend beim Ruhigwerden?",
+   "titel": "Gute-Nacht-Geschichten",
+   "beschreibung": "Sanfte Geschichten zum Einschlafen. Auf lernolotl.de gibt es über 150 kostenlose Vorlesegeschichten für Kinder von 3 bis 10 Jahren – mit Fragen für das Gespräch danach. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was hilft dir heute Abend beim Ruhigwerden?“",
+   "hashtags": "#Vorlesen #Kindergeschichten #Leseförderung #Lernolotl #Schlafen",
+   "link": "https://www.lernolotl.de/gute-nacht-geschichten.html",
+   "datum": "2027-02-02"
+  },
+  {
+   "id": "GE43",
+   "kategorie": "gefuehle",
+   "marke": "Gefühlsgeschichte",
+   "kopf": "Mia und der versprochene Nachmittag",
+   "unter": "Wenn ein Versprechen platzt",
+   "abzeichen": "Gefühl: Enttäuschung",
+   "bilder": [
+    "bilder/gefühle/frustration2.webp"
+   ],
+   "frage": "Wurdest du auch schon mal enttäuscht?",
+   "titel": "Mia und der versprochene Nachmittag – Gefühlsgeschichte",
+   "beschreibung": "Wenn ein Versprechen platzt. Eine kurze Geschichte über Gefühle zum Vorlesen für Kinder von 3 bis 10 Jahren. Sie zeigt: Dieses Gefühl darf da sein – und es gibt Wege, damit umzugehen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Wurdest du auch schon mal enttäuscht?“",
+   "hashtags": "#Gefühle #Vorlesegeschichte #Kindergeschichten #Lernolotl #Enttäuschung",
+   "link": "https://www.lernolotl.de/frustration2.html",
+   "datum": "2027-02-03"
+  },
+  {
+   "id": "GE44",
+   "kategorie": "welt",
+   "marke": "Lernolotls Welt",
+   "kopf": "Wenn die Eltern streiten",
+   "unter": "Wenn Erwachsene laut werden",
+   "abzeichen": "Zuhause",
+   "bilder": [
+    "lernolotl-thinking.png",
+    "char-familie-mama.webp"
+   ],
+   "frage": "Was könntest du tun, wenn es zu Hause laut wird?",
+   "titel": "Wenn die Eltern streiten – Lernolotls Welt",
+   "beschreibung": "Wenn Erwachsene laut werden. Eine Vorlesegeschichte aus Lernolotls Welt für Kita- und Grundschulkinder – mit Gesprächsfragen für Eltern, Erzieherinnen und Lehrkräfte. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was könntest du tun, wenn es zu Hause laut wird?“",
+   "hashtags": "#Vorlesegeschichte #Kita #Grundschule #Lernolotl #Familie",
+   "link": "https://www.lernolotl.de/lernolotl/zuhause-geschichte-eltern-streiten.html",
+   "datum": "2027-02-04"
+  },
+  {
+   "id": "GE45",
+   "kategorie": "gutenacht",
+   "marke": "Gute-Nacht-Geschichte",
+   "kopf": "Der kleine Dachs und das leise Gute-Nacht-Licht",
+   "unter": "Ein leises Licht gegen die Dunkelheit",
+   "abzeichen": "Gute Nacht",
+   "bilder": [
+    "bilder/gutenacht/gn6.webp"
+   ],
+   "frage": "Hast du manchmal auch Angst vor der Dunkelheit?",
+   "titel": "Der kleine Dachs und das leise Gute-Nacht-Licht – Gute-Nacht-Geschichte",
+   "beschreibung": "Ein leises Licht gegen die Dunkelheit. Eine ruhige Gute-Nacht-Geschichte zum Vorlesen am Abend: wenig Spannung, viel Ruhe, ein sanftes Ende zum Einschlafen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Hast du manchmal auch Angst vor der Dunkelheit?“",
+   "hashtags": "#GuteNachtGeschichte #Einschlafen #Vorlesen #Lernolotl #Dunkelheit",
+   "link": "https://www.lernolotl.de/derkleinedachs.html",
+   "datum": "2027-02-05"
+  },
+  {
+   "id": "GE46",
+   "kategorie": "serie",
+   "marke": "Fortsetzungsgeschichte",
+   "kopf": "Toms wunderbare Kindergartenwelt",
+   "unter": "Abenteuer rund um den Kindergarten",
+   "abzeichen": "Fortsetzung",
+   "bilder": [
+    "bilder/abenteuer/tom/tom.webp"
+   ],
+   "frage": "Was war dein schönstes Abenteuer im Kindergarten?",
+   "titel": "Toms wunderbare Kindergartenwelt – Fortsetzungsgeschichte",
+   "beschreibung": "Abenteuer rund um den Kindergarten. Eine Fortsetzungsgeschichte zum Vorlesen: jeden Abend eine Episode, ca. 5–7 Minuten. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was war dein schönstes Abenteuer im Kindergarten?“",
+   "hashtags": "#Fortsetzungsgeschichte #Vorlesen #Abenteuer #Lernolotl #Kindergarten",
+   "link": "https://www.lernolotl.de/abenteuer-tom.html",
+   "datum": "2027-02-06"
+  },
+  {
+   "id": "GE47",
+   "kategorie": "gefuehle",
+   "marke": "Gefühlsgeschichte",
+   "kopf": "Der kleine Drache Fin und das große Dunkel",
+   "unter": "Der kleine Drache und das große Dunkel",
+   "abzeichen": "Gefühl: Angst",
+   "bilder": [
+    "bilder/gefühle/angst3.webp"
+   ],
+   "frage": "Wovor hatte Fin Angst?",
+   "titel": "Der kleine Drache Fin und das große Dunkel – Gefühlsgeschichte",
+   "beschreibung": "Der kleine Drache und das große Dunkel. Eine kurze Geschichte über Gefühle zum Vorlesen für Kinder von 3 bis 10 Jahren. Sie zeigt: Dieses Gefühl darf da sein – und es gibt Wege, damit umzugehen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Wovor hatte Fin Angst?“",
+   "hashtags": "#Gefühle #Vorlesegeschichte #Kindergeschichten #Lernolotl #Drache",
+   "link": "https://www.lernolotl.de/angst3.html",
+   "datum": "2027-02-07"
+  },
+  {
+   "id": "GE48",
+   "kategorie": "hub",
+   "marke": "Lernolotl",
+   "kopf": "Steckbrief des Lernolotl",
+   "unter": "Lerne den Lernolotl kennen",
+   "abzeichen": "Steckbrief",
+   "bilder": [
+    "lernolotl-waving.png"
+   ],
+   "frage": "Was ist deine Superkraft?",
+   "titel": "Steckbrief: Wer ist der Lernolotl?",
+   "beschreibung": "Lerne den Lernolotl kennen. Auf lernolotl.de gibt es über 150 kostenlose Vorlesegeschichten für Kinder von 3 bis 10 Jahren – mit Fragen für das Gespräch danach. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was ist deine Superkraft?“",
+   "hashtags": "#Vorlesen #Kindergeschichten #Leseförderung #Lernolotl #Axolotl",
+   "link": "https://www.lernolotl.de/lernolotl/lernolotl-steckbrief.html",
+   "datum": "2027-02-08"
+  },
+  {
+   "id": "GE49",
+   "kategorie": "gutenacht",
+   "marke": "Gute-Nacht-Geschichte",
+   "kopf": "Die kleine Schildkröte und die wandernde Müdigkeit",
+   "unter": "Wenn die Müdigkeit auf Wanderschaft geht",
+   "abzeichen": "Gute Nacht",
+   "bilder": [
+    "bilder/gutenacht/gn8.webp"
+   ],
+   "frage": "Was machst du, wenn du müde bist, aber nicht einschlafen kannst?",
+   "titel": "Die kleine Schildkröte und die wandernde Müdigkeit – Gute-Nacht-Geschichte",
+   "beschreibung": "Wenn die Müdigkeit auf Wanderschaft geht. Eine ruhige Gute-Nacht-Geschichte zum Vorlesen am Abend: wenig Spannung, viel Ruhe, ein sanftes Ende zum Einschlafen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Was machst du, wenn du müde bist, aber nicht einschlafen kannst?“",
+   "hashtags": "#GuteNachtGeschichte #Einschlafen #Vorlesen #Lernolotl #Schildkröte",
+   "link": "https://www.lernolotl.de/diekleineschildkroete.html",
+   "datum": "2027-02-09"
+  },
+  {
+   "id": "GE50",
+   "kategorie": "gefuehle",
+   "marke": "Gefühlsgeschichte",
+   "kopf": "Lina und der Mut in der Muschel",
+   "unter": "Mut, versteckt in einer Muschel",
+   "abzeichen": "Gefühl: Angst",
+   "bilder": [
+    "bilder/gefühle/angst2.webp"
+   ],
+   "frage": "Wovor hatte Lina Angst? Kannst du das verstehen?",
+   "titel": "Lina und der Mut in der Muschel – Gefühlsgeschichte",
+   "beschreibung": "Mut, versteckt in einer Muschel. Eine kurze Geschichte über Gefühle zum Vorlesen für Kinder von 3 bis 10 Jahren. Sie zeigt: Dieses Gefühl darf da sein – und es gibt Wege, damit umzugehen. Kostenlos auf lernolotl.de, ohne Anmeldung. Danach gemeinsam reden, zum Beispiel: „Wovor hatte Lina Angst? Kannst du das verstehen?“",
+   "hashtags": "#Gefühle #Vorlesegeschichte #Kindergeschichten #Lernolotl #Mutmachen",
+   "link": "https://www.lernolotl.de/angst2.html",
+   "datum": "2027-02-10"
+  }
+ ]
+}

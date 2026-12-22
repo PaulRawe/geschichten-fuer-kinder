@@ -25,3 +25,12 @@
 - Pro Pinnwand bleibt immer der neueste Pin stehen, damit keine Liste leer wird.
 - Frist ändern: `FRIST_TAGE` oben in `scripts/pin_aufraeumen.py`.
 - `quellen/` – große Cover (aus den KDP-Cover-PDFs), aus denen die Buch-Pins gebaut werden. Werden nicht automatisch gelöscht.
+
+## Geschichten-Pins (IDs GE..), seit 22.12.2026
+
+- `geschichten_pins.json` – 50 Pins für die Vorlesegeschichten, Gute-Nacht-Geschichten, Märchen, Tiergeschichten,
+  Lernolotls Welt, Fortsetzungsgeschichten und Lernolotls Teich – ein Pin pro Tag vom 23.12.2026 bis 10.02.2027.
+- `scripts/geschichten_pins.py` baut daraus die Bilder in `bilder/` (Bild aus der Geschichte + Frage „Danach gemeinsam reden“)
+  und trägt die Pins in `plan.json` ein (gleiche ID = wird ersetzt).
+- Alle GE-Pins laufen über die vorhandene Pinnwand „Bilderbücher über Gefühle und Familienalltag“ – bei Pinterest ist nichts neu einzurichten.
+- Verlängern: neue Einträge (GE51 …) mit späterem Datum in `geschichten_pins.json` ergänzen und das Skript erneut starten.
