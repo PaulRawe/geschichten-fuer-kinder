@@ -14,6 +14,8 @@ import html
 import json
 import os
 import sys
+import urllib.error
+import urllib.request
 from email.utils import format_datetime
 from zoneinfo import ZoneInfo
 
@@ -41,6 +43,26 @@ def beschreibung(pin):
     if tags and len(text) + 2 + len(tags) <= MAX_TEXT:
         return text + "\n\n" + tags
     return kuerzen(text, MAX_TEXT)
+
+
+_ONLINE = {}
+
+
+def ist_online(link):
+    """23.12.2026: Pins mit "nur_wenn_online" warten, bis ihre Zielseite da ist (Server-Update).
+    Nur ein klares „gibt es nicht“ (404/410) hält den Pin zurück – ist der Server nur kurz nicht erreichbar, läuft alles weiter."""
+    if link not in _ONLINE:
+        try:
+            anfrage = urllib.request.Request(link, headers={"User-Agent": "Lernolotl-Pin-Autopilot"})
+            with urllib.request.urlopen(anfrage, timeout=20):
+                _ONLINE[link] = True
+        except urllib.error.HTTPError as fehler:
+            _ONLINE[link] = fehler.code not in (404, 410)
+        except (OSError, ValueError):
+            _ONLINE[link] = True
+        if not _ONLINE[link]:
+            print(f"Zielseite noch nicht online, Pins warten: {link}")
+    return _ONLINE[link]
 
 
 def feed_xml(seite, feed, pinnwand, eintraege):
@@ -85,10 +107,13 @@ def main():
     seite = plan["seite"].rstrip("/")
     pins = plan["pins"]
 
+    def faellig(p):
+        return dt.date.fromisoformat(p["datum"]) <= heute and (not p.get("nur_wenn_online") or ist_online(p["link"]))
+
     feeds = {}
     for pin in pins:
         feeds.setdefault(pin["feed"], {"pinnwand": pin["pinnwand"], "eintraege": []})
-        if dt.date.fromisoformat(pin["datum"]) <= heute:
+        if faellig(pin):
             feeds[pin["feed"]]["eintraege"].append(pin)
 
     geaendert = 0
@@ -100,7 +125,7 @@ def main():
             open(pfad, "w", encoding="utf-8").write(neu)
             geaendert += 1
 
-    frei = sum(1 for p in pins if dt.date.fromisoformat(p["datum"]) <= heute)
+    frei = sum(1 for p in pins if faellig(p))
     print(f"{heute}: {frei} von {len(pins)} Pins freigegeben, {len(feeds)} Feeds, {geaendert} geändert.")
 
 

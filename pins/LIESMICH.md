@@ -46,6 +46,19 @@
 - Alle CR-Pins laufen über vorhandene Pinnwände – bei Pinterest ist nichts neu einzurichten.
 - Übungshefte, Sport, Zeugnis, Klassenplaner und DaZ sind bewusst nicht dabei (eigene Pins vorhanden bzw. Bücher erst nach Erscheinen).
 
+## Lernstands-Pins (IDs LS..), seit 23.12.2026
+
+- 34 Pins für die Seite „Wo steht mein Kind?“ (creator.lernolotl.de/fuer/eltern/lernstand-testen/), 02.01. bis 14.09.2027.
+- Dicht rund um die Halbjahreszeugnisse (29.01. viele Länder, 08.–12.02. Grundschulen NRW, 19.02. Bayern), dann Oster-, Sommerferien, Schulstart.
+- `scripts/lernstand_pins.py` enthält Texte und Zeitplan und baut die Bilder (braucht Playwright); Aufgaben-Bilder: `quellen/lernstand/`.
+- `"nur_wenn_online": true` in `plan.json`: Der Pin wartet, solange die Zielseite „nicht gefunden“ meldet.
+- Sechs vorhandene Pinnwände – bei Pinterest ist nichts neu einzurichten.
+
+## Achtung
+
+- `scripts/creator_pins.py` nicht einfach neu starten: Es vergibt die CR-Nummern neu, schon gezeigte Pins kämen doppelt.
+  Neue Creator-Seiten lieber als eigene kleine Gruppe anhängen (wie LS).
+
 ## Erinnerung
 
 - Eine geplante Aufgabe prüft jeden Montag `plan.json` und meldet sich nur, wenn eine Gruppe in den nächsten 10 Tagen endet.
