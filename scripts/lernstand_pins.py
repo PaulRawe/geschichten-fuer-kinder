@@ -30,14 +30,14 @@ TAGS = {"zuhause": "#Grundschule #Elterntipps #LernenZuHause #Lernstand #Lernolo
 
 # (Datum, Art, Pinnwand, Überschrift, Unterzeile, Etikett, Bild oder Punkte, Pin-Titel, Beschreibung)
 PINS = [
- ("2027-01-02", "liste", "zuhause", "Wo steht mein Kind?", "Lernstand in der Grundschule kostenlos prüfen", "Klasse 1–4",
+ ("2026-12-26", "liste", "zuhause", "Wo steht mein Kind?", "Lernstand in der Grundschule kostenlos prüfen", "Klasse 1–4",
   ["Fach und Klasse wählen", "Dein Kind löst Aufgaben am Bildschirm", "Du siehst: Das klappt, hier fangt ihr an", "Mit passenden Blättern üben"],
   "Lernstand testen Grundschule – wo steht mein Kind?", "Mathe, Deutsch oder Englisch: Der Lernstands-Check zeigt dir Thema für Thema, was schon sitzt und wo sich Üben lohnt."),
  ("2027-01-04", "aufgabe", "mathe", "Kann dein Kind das schon sicher?", "Plus über den Zehner", "Aufgabe aus dem Check", "m_plus100",
   "Plus bis 100 mit Übergang – sitzt es schon?", "Beim Plusrechnen über den Zehner stocken viele Kinder. Der Lernstands-Check Mathe findet heraus, ob es daran liegt oder an einer Grundlage davor."),
  ("2027-01-06", "aufgabe", "deutsch", "Zwei Wörter. Nur eins stimmt.", "Doppelte Mitlaute sicher schreiben", "Aufgabe aus dem Check", "d_doppel",
   "Doppelte Mitlaute: Welches Wort ist richtig?", "Antippen statt Diktat: Der Lernstands-Check Deutsch zeigt, welche Rechtschreibregeln dein Kind schon kann und welche ihr noch üben könnt."),
- ("2027-01-08", "foto", "zuhause", "So sieht das Ergebnis aus", "Was klappt? Wo geht es los?", "echte Ansicht", "m_erg",
+ ("2026-12-29", "foto", "zuhause", "So sieht das Ergebnis aus", "Was klappt? Wo geht es los?", "echte Ansicht", "m_erg",
   "Lernstand in Mathe auf einen Blick – Klasse 1–4", "Keine Note, kein Vergleich mit anderen Kindern. Nach dem Check siehst du eine kurze Liste: Das klappt schon, hier fangt ihr an, das kommt danach."),
  ("2027-01-10", "aufgabe", "englisch", "Versteht dein Kind diesen Satz?", "Englisch in Klasse 3 und 4", "Aufgabe aus dem Check", "e_where",
   "Englisch Klasse 3 und 4: Was kann mein Kind schon?", "Wörter und kurze Sätze lesen und verstehen: Der Lernstands-Check Englisch zeigt, welche Themen sitzen. Hören und Sprechen prüft er nicht."),

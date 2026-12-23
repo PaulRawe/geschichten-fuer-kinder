@@ -48,11 +48,17 @@
 
 ## Lernstands-Pins (IDs LS..), seit 23.12.2026
 
-- 34 Pins für die Seite „Wo steht mein Kind?“ (creator.lernolotl.de/fuer/eltern/lernstand-testen/), 02.01. bis 14.09.2027.
+- 34 Pins für die Seite „Wo steht mein Kind?“ (creator.lernolotl.de/fuer/eltern/lernstand-testen/), 26.12.2026 bis 14.09.2027.
 - Dicht rund um die Halbjahreszeugnisse (29.01. viele Länder, 08.–12.02. Grundschulen NRW, 19.02. Bayern), dann Oster-, Sommerferien, Schulstart.
 - `scripts/lernstand_pins.py` enthält Texte und Zeitplan und baut die Bilder (braucht Playwright); Aufgaben-Bilder: `quellen/lernstand/`.
 - `"nur_wenn_online": true` in `plan.json`: Der Pin wartet, solange die Zielseite „nicht gefunden“ meldet.
 - Sechs vorhandene Pinnwände – bei Pinterest ist nichts neu einzurichten.
+
+## Ausgewählte Pins (IDs SU.., TR.., BU39–BU42), seit 23.12.2026
+
+- `scripts/auswahl_pins.py` (Texte, Zeitplan, Bilder; Quellen in `quellen/auswahl/`): 16 ausgesuchte Sachthemen mit Kinderfrage,
+  9 Pins zu Themenreihen (Themen verbinden), 4 Pins zu den Büchern „mit klarer Struktur“ (Mathe 1, Lesen und Schreiben 1).
+- Bewusst nur eine Auswahl, zur passenden Jahreszeit – nicht alle Sachthemen einzeln pinnen.
 
 ## Achtung
 
