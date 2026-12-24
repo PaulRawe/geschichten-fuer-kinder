@@ -65,6 +65,25 @@ def ist_online(link):
     return _ONLINE[link]
 
 
+_TEXT = {}
+
+
+def steht_da(link, text):
+    """24.12.2026: Pins mit "nur_wenn_text" warten, bis dieser Text auf der Zielseite steht (z. B. Versuch im Admin freigegeben).
+    Ist die Seite nicht lesbar, wartet der Pin bis zum nächsten Tag."""
+    if link not in _TEXT:
+        try:
+            anfrage = urllib.request.Request(link.split("#")[0], headers={"User-Agent": "Lernolotl-Pin-Autopilot"})
+            with urllib.request.urlopen(anfrage, timeout=20) as antwort:
+                _TEXT[link] = antwort.read().decode("utf-8", "replace")
+        except (OSError, ValueError):
+            _TEXT[link] = ""
+    if text not in _TEXT[link]:
+        print(f"Text noch nicht auf der Seite, Pin wartet: {link}")
+        return False
+    return True
+
+
 def feed_xml(seite, feed, pinnwand, eintraege):
     x = html.escape
     teile = [
@@ -108,7 +127,8 @@ def main():
     pins = plan["pins"]
 
     def faellig(p):
-        return dt.date.fromisoformat(p["datum"]) <= heute and (not p.get("nur_wenn_online") or ist_online(p["link"]))
+        return (dt.date.fromisoformat(p["datum"]) <= heute and (not p.get("nur_wenn_online") or ist_online(p["link"]))
+                and (not p.get("nur_wenn_text") or steht_da(p["link"], p["nur_wenn_text"])))
 
     feeds = {}
     for pin in pins:
