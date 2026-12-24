@@ -24,7 +24,7 @@ ENDE = " Im Creator gibt es dazu ein Versuchsblatt mit Material, Schritten, Sich
 PINS = [
  ("2027-01-21", "1–4", "Versuche", "Versuch geplant, aber keine Zeit?", "78 fertige Versuche für den Sachunterricht", "T020", "#versuche",
   "Versuche Sachunterricht Grundschule – 78 fertige Versuchsblätter", "Magnet, Wasser, Pflanzen, Strom: einfache Versuche mit Dingen aus Schule und Haushalt, ohne Feuer und ohne Strom aus der Steckdose.", "Versuche"),
- ("2027-02-03", "2–4", "Bauen", "Kann Papier ein Buch tragen?", "Versuch: Wie wird eine Papierbrücke stark?", "T054", "sachunterricht-bruecken-bauen/#versuch",
+ ("2027-02-03", "2–4", "Bauen", "Wie viel trägt ein Blatt Papier?", "Versuch: Wie wird eine Papierbrücke stark?", "T054", "sachunterricht-bruecken-bauen/#versuch",
   "Papierbrücke bauen – Versuch für die Grundschule Klasse 2 bis 4", "Die Kinder finden heraus, wie eine Brücke aus Papier stark wird.", "Bauen"),
  ("2027-02-13", "2–4", "Schall", "Kannst du ein Geräusch sehen?", "Versuch: Tanzender Reis", "T019", "sachunterricht-schall-hoeren/#versuch",
   "Schall sichtbar machen – Versuch für die Grundschule", "Töne hört man. Aber kann man sie auch sehen? Ein kurzer Versuch von etwa 10 Minuten.", "Schall"),
