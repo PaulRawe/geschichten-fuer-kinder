@@ -1,0 +1,338 @@
+{
+ "_info": "Reels-Autopilot: siehe scripts/reels_plan.py. Ein Reel pro Datum, montags und freitags.",
+ "reels": [
+  {
+   "nr": "06",
+   "datum": "2026-12-28",
+   "name": "Eltern Konzentration 3 Tipps",
+   "video_url": "https://www.lernolotl.de/reels/reel-06.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-06.jpg",
+   "ziel": "https://creator.lernolotl.de/fuer/eltern/konzentration-foerdern/",
+   "caption": "Nach 5 Minuten ist die Luft raus? 😵‍💫\nMeist liegt es nicht am Wollen. 3 von 8 Tipps:\n1️⃣ Kurz: 10–15 Minuten, dann Pause\n2️⃣ Bewegung: 10 Hampelmänner zwischendurch\n3️⃣ Eine Aufgabe nach der anderen – den Rest abdecken\n\nAlle 8 Tipps + ruhige Übungsblätter: Link in der Bio 💚\n📌 Speichern\n\n#konzentration #grundschule #hausaufgaben #elterntipps #lernolotl"
+  },
+  {
+   "nr": "28",
+   "datum": "2027-01-01",
+   "name": "Eltern Ein Thema vier Seiten",
+   "video_url": "https://www.lernolotl.de/reels/reel-28.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-28.jpg",
+   "ziel": "https://creator.lernolotl.de/uebungshefte/",
+   "caption": "10 Minuten am Tag üben – so geht’s leicht ⏱️\nIn jedem Lernolotl-Heft hat ein Thema vier Seiten:\n1️⃣ Elternseite: worum geht es, wie erkläre ich es?\n2️⃣ Blatt leicht\n3️⃣ Blatt schwer\n4️⃣ Lösung zum Nachschauen\n\nMathe 1–4 und Deutsch 1–2 als Taschenbuch – Leseprobe: Link in der Bio 💚\n\n#üben #hausaufgaben #grundschule #elterntipps #lernolotl"
+  },
+  {
+   "nr": "13",
+   "datum": "2027-01-04",
+   "name": "Lehrkraefte Differenzieren 3 Niveaus",
+   "video_url": "https://www.lernolotl.de/reels/reel-13.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-13.jpg",
+   "ziel": "https://creator.lernolotl.de/arbeitsblaetter/differenzierung-drei-niveaus/",
+   "caption": "Eine Klasse. Drei Niveaus. Ohne doppelte Arbeit. 🎯\n1️⃣ Thema wählen\n2️⃣ Leicht, mittel, schwer nacheinander erstellen\n3️⃣ Gleiche Optik – niemand fühlt sich bloßgestellt\n\nLösungen kommen automatisch. Mehr: Link in der Bio 💚\n📌 Speichern für die nächste Planung\n\n#differenzierung #grundschule #lehrerleben #grundschullehrerin #lernolotl"
+  },
+  {
+   "nr": "41",
+   "datum": "2027-01-08",
+   "name": "Eltern Lernstand Wo steht mein Kind",
+   "video_url": "https://www.lernolotl.de/reels/reel-41.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-41.jpg",
+   "ziel": "https://creator.lernolotl.de/fuer/eltern/lernstand-testen/",
+   "caption": "Wo steht mein Kind? 💚\nMit dem Lernstands-Check von Lernolotl findest du es heraus:\n1️⃣ Fach und Klasse antippen\n2️⃣ Dein Kind löst Aufgaben – ohne Zeitdruck, Pausen sind jederzeit möglich\n3️⃣ Du siehst, was klappt und wo Üben sich lohnt\n4️⃣ Mit passenden Blättern gezielt weiterüben\n\n✅ Mathe und Deutsch: Klasse 1–4\n✅ Englisch: Klasse 3 und 4\n✅ kostenlos und ohne Anmeldung\n✅ keine Note, kein Vergleich mit anderen Kindern\n\nLink in der Bio. Der Check gibt einen Hinweis, keine Diagnose.\n📌 Speichern und in Ruhe ausprobieren\n\n#lernstand #mathe #deutsch #englisch #lernolotl"
+  },
+  {
+   "nr": "18",
+   "datum": "2027-01-11",
+   "name": "Lehrkraefte Zeugniskommentare",
+   "video_url": "https://www.lernolotl.de/reels/reel-18.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-18.jpg",
+   "ziel": "https://creator.lernolotl.de/zeugnis-formulierungen/",
+   "caption": "Zeugniszeit: viele Kinder, wenig Zeit? 📄\nSo ist ein guter Kommentar aufgebaut:\n1️⃣ Stärken zuerst\n2️⃣ Entwicklung beschreiben\n3️⃣ Nächster Schritt + Ermutigung\n\nTipps und der Zeugnis-Creator: Link in der Bio 💚\n📌 Speichern für die Zeugniszeit\n\n#zeugnis #zeugniskommentare #zeugnisse #grundschule #lernolotl"
+  },
+  {
+   "nr": "08",
+   "datum": "2027-01-15",
+   "name": "Eltern Klassenarbeit Lernplan",
+   "video_url": "https://www.lernolotl.de/reels/reel-08.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-08.jpg",
+   "ziel": "https://creator.lernolotl.de/fuer/eltern/klassenarbeit-vorbereiten/",
+   "caption": "Klassenarbeit nächste Woche? 📝\nLernplan in 5 Tagen:\n1️⃣ Tag 1: gemischtes Probeblatt – wo hakt es?\n2️⃣ Tag 2–3: nur die Lücken üben\n3️⃣ Tag 4: neues gemischtes Blatt, selbst kontrollieren\n4️⃣ Tag 5: kurz wiederholen, früh schlafen\n\nGemischte Blätter mit Lösung: Link in der Bio 💚\n📌 Speichern für die nächste Arbeit\n\n#klassenarbeit #grundschule #lernplan #elterntipps #lernolotl"
+  },
+  {
+   "nr": "17",
+   "datum": "2027-01-18",
+   "name": "Lehrkraefte Vertretungsmappe Knopfdruck",
+   "video_url": "https://www.lernolotl.de/reels/reel-17.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-17.jpg",
+   "ziel": "https://creator.lernolotl.de/klassenplaner/vertretungsmappe/",
+   "caption": "Morgen krank – und die Vertretung? 🤒\nDie ganze Mappe auf Knopfdruck:\n1️⃣ Einmal Stundenplan, Tagesablauf und Regeln eintragen\n2️⃣ Im Notfall: Tag wählen, drucken\n3️⃣ Sitzplan, Dienste, Material und Rückmeldebogen sind dabei\n\nMehr: Link in der Bio 💚\n\n#vertretung #vertretungsmappe #klassenleitung #grundschule #lernolotl"
+  },
+  {
+   "nr": "46",
+   "datum": "2027-01-22",
+   "name": "Eltern Lobkarten Brotdose",
+   "video_url": "https://www.lernolotl.de/reels/reel-46.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-46.jpg",
+   "ziel": "https://creator.lernolotl.de/lobkarten/brotdose/",
+   "caption": "Ein Zettel in der Brotdose 🍎\n3 Ideen, was draufstehen kann:\n1️⃣ Einfach mal so: „Schön, dass es dich gibt.“\n2️⃣ Für lange Tage: „Halbzeit! Den Rest schaffst du auch noch.“\n3️⃣ Zum Weiterreden: „Erzählst du mir später, worüber du gelacht hast?“\n\n16 fertige Kärtchen mit Bild gibt es kostenlos als PDF, ohne Anmeldung: Link in der Bio 💚\nTipp: Die Karte außen an die Dose oder in den Ranzen stecken, nicht direkt ans Essen.\n📌 Speichern für morgen früh\n\n#brotdose #pausenbrot #brotdosenliebe #grundschule #lernolotl"
+  },
+  {
+   "nr": "47",
+   "datum": "2027-01-25",
+   "name": "Lehrkraefte Lobkarten mit Namen fuer die Klasse",
+   "video_url": "https://www.lernolotl.de/reels/reel-47.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-47.jpg",
+   "ziel": "https://creator.lernolotl.de/lobkarten/grundschule/",
+   "caption": "Lobkärtchen mit Namen für die ganze Klasse 💚\n1️⃣ Anlass wählen: Zeugnis, Geburtstag, Einschulung, warme Dusche …\n2️⃣ Klassenliste einfügen, ein Name pro Zeile\n3️⃣ Drucken, ausschneiden, fertig\n\nDie Namen bleiben in deinem Browser. Sie werden nicht gespeichert und nicht verschickt.\nDer erste Name bekommt die erste Karte. So bestimmst du, welches Lob zu welchem Kind passt.\n\nKostenlos und ohne Anmeldung: Link in der Bio\n📌 Speichern für den Zeugnistag\n\n#zeugnis #warmedusche #klassenrat #grundschule #lernolotl"
+  },
+  {
+   "nr": "48",
+   "datum": "2027-01-29",
+   "name": "Eltern Zeugnistag Sag zuerst das",
+   "video_url": "https://www.lernolotl.de/reels/reel-48.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-48.jpg",
+   "ziel": "https://creator.lernolotl.de/lobkarten/zeugnis/",
+   "caption": "Zeugnistag? Sag zuerst das. 💚\n1️⃣ „Ich sehe, was du alles geschafft hast.“\n2️⃣ „Was noch wackelt, üben wir weiter. Das klappt!“\n3️⃣ „Ich mag dich. Mit jedem Zeugnis.“\n\nÜber die Noten könnt ihr danach in Ruhe reden.\n16 Kärtchen zum Zeugnis gibt es kostenlos zum Ausdrucken, auf Wunsch mit Namen: Link in der Bio\nWelcher Satz hätte dir als Kind gutgetan? Schreib ihn in die Kommentare.\n📌 Speichern für den Zeugnistag\n\n#zeugnis #zeugnistag #halbjahreszeugnis #grundschule #lernolotl"
+  },
+  {
+   "nr": "40",
+   "datum": "2027-02-01",
+   "name": "Eltern Lernstand Eine Drei in Mathe",
+   "video_url": "https://www.lernolotl.de/reels/reel-40.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-40.jpg",
+   "ziel": "https://creator.lernolotl.de/fuer/eltern/lernstand-testen/",
+   "caption": "Eine 3 in Mathe. Und jetzt? 🤔\nDie Note sagt dir nicht, woran es liegt. Oft fehlt eine Grundlage aus einem früheren Schuljahr.\n\nDer Lernstands-Check von Lernolotl hilft beim Suchen:\n1️⃣ Dein Kind rechnet am Handy, Tablet oder PC – ohne Zeitdruck\n2️⃣ Klappt etwas nicht, geht der Check zurück und sucht die Grundlage, die fehlt\n3️⃣ Du siehst: Das klappt schon. Hier fangt ihr an.\n\nKlasse 1–4, kostenlos und ohne Anmeldung: Link in der Bio 💚\nGut zu wissen: Der Check prüft das Rechnen, keine Geometrie und keine Sachaufgaben. Er gibt einen Hinweis, keine Diagnose.\n📌 Speichern fürs Halbjahreszeugnis\n\n#mathe #zeugnis #halbjahreszeugnis #matheüben #lernolotl"
+  },
+  {
+   "nr": "49",
+   "datum": "2027-02-05",
+   "name": "Eltern Statt Brav besser loben",
+   "video_url": "https://www.lernolotl.de/reels/reel-49.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-49.jpg",
+   "ziel": "https://creator.lernolotl.de/lobkarten/",
+   "caption": "Statt „Brav!“ 💚\n3 Wege, Kinder genauer zu loben:\n1️⃣ Sag, was du siehst: „Du hast gewartet, bis du dran warst.“\n2️⃣ Lobe das Tun: „Du hast geübt, und das merkt man.“\n3️⃣ Lobe den ersten Schritt: „Du hast mit der Aufgabe angefangen.“\n\n192 fertige Sätze mit Bild gibt es als kostenlose Kärtchen zum Ausdrucken, ohne Anmeldung: Link in der Bio\nWelchen Satz probierst du heute aus?\n📌 Speichern\n\n#loben #erziehungstipps #kinderstärken #grundschule #lernolotl"
+  },
+  {
+   "nr": "42",
+   "datum": "2027-02-08",
+   "name": "Eltern Lernstand Elterngespraech vorbereiten",
+   "video_url": "https://www.lernolotl.de/reels/reel-42.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-42.jpg",
+   "ziel": "https://creator.lernolotl.de/fuer/eltern/lernstand-testen/",
+   "caption": "Elterngespräch nach dem Zeugnis? 🗓️\n3 Tipps, damit du gut vorbereitet bist:\n1️⃣ Mit Stärken anfangen: Was klappt zu Hause schon gut?\n2️⃣ Lernstand anschauen: Der kostenlose Check zeigt, wo Üben sich lohnt\n3️⃣ Übersicht ausdrucken, mitnehmen und fragen: „Wie sehen Sie das?“\n\nDer Check gibt einen Hinweis, keine Diagnose. Die Lehrkraft sieht dein Kind jeden Tag – ihr Blick zählt.\nMathe und Deutsch Klasse 1–4, Englisch Klasse 3 und 4. Ohne Anmeldung: Link in der Bio 💚\n📌 Speichern für den nächsten Termin\n\n#elterngespräch #elternsprechtag #zeugnis #halbjahreszeugnis #lernolotl"
+  },
+  {
+   "nr": "10",
+   "datum": "2027-02-12",
+   "name": "Eltern Erste Klasse begleiten",
+   "video_url": "https://www.lernolotl.de/reels/reel-10.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-10.jpg",
+   "ziel": "https://creator.lernolotl.de/fuer/eltern/erste-klasse/",
+   "caption": "Dein Kind ist in Klasse 1? 🎒\nSo begleitest du zu Hause ohne Druck:\n1️⃣ Kurz üben, 5–10 Minuten, mit Erfolg aufhören\n2️⃣ Mit echten Dingen zählen\n3️⃣ Fragen statt verbessern: „Wie hast du das gemacht?“\n\nBlätter für Klasse 1 mit Lösung: Link in der Bio 💚\n\n#ersteklasse #einschulung #grundschule #klasse1 #lernolotl"
+  },
+  {
+   "nr": "15",
+   "datum": "2027-02-15",
+   "name": "Lehrkraefte Reizarme Arbeitsblaetter",
+   "video_url": "https://www.lernolotl.de/reels/reel-15.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-15.jpg",
+   "ziel": "https://creator.lernolotl.de/arbeitsblaetter/reizarme-arbeitsblaetter/",
+   "caption": "Zu viel Deko auf dem Arbeitsblatt? 🌿\nReizarme Blätter zeigen nur das Nötige:\n1️⃣ keine Dekobilder und Rahmen\n2️⃣ viel Weißraum\n3️⃣ wenige Aufgaben pro Seite\n\nHilft Kindern mit ADHS, Autismus – und allen, die sich schnell ablenken lassen.\nBeispiele: Link in der Bio 💚\n\n#reizarm #adhs #autismus #inklusion #lernolotl"
+  },
+  {
+   "nr": "04",
+   "datum": "2027-02-19",
+   "name": "Eltern Rechtschreib Trick Verlaengern",
+   "video_url": "https://www.lernolotl.de/reels/reel-04.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-04.jpg",
+   "ziel": "https://creator.lernolotl.de/fuer/eltern/rechtschreibung-ueben/",
+   "caption": "Hund oder Hunt? 🐶\n3 Rechtschreib-Tricks, die Kinder selbst anwenden können:\n1️⃣ Verlängern: Hund → Hunde\n2️⃣ Ableiten: Bäume kommt von Baum\n3️⃣ Silben schwingen: jede Silbe hat einen Vokal\n\nRechtschreib-Blätter mit Lösung: Link in der Bio 💚\n📌 Speichern vor dem nächsten Diktat\n\n#rechtschreibung #grundschule #deutsch #diktat #lernolotl"
+  },
+  {
+   "nr": "16",
+   "datum": "2027-02-22",
+   "name": "Lehrkraefte Lernkontrolle Nachschreiber",
+   "video_url": "https://www.lernolotl.de/reels/reel-16.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-16.jpg",
+   "ziel": "https://creator.lernolotl.de/arbeitsblaetter/lernkontrolle/",
+   "caption": "Nachschreiber? Neues Blatt per Klick. 🔁\n1️⃣ Themen mischen\n2️⃣ Punkte auf Blatt und Lösung\n3️⃣ Neue Variante: gleiche Anforderung, andere Aufgaben\n\nMehr: Link in der Bio 💚\n📌 Speichern für die nächste Lernkontrolle\n\n#lernkontrolle #klassenarbeit #grundschule #lehrerleben #lernolotl"
+  },
+  {
+   "nr": "05",
+   "datum": "2027-02-26",
+   "name": "Eltern Rechenschwaeche Zerlegen",
+   "video_url": "https://www.lernolotl.de/reels/reel-05.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-05.jpg",
+   "ziel": "https://creator.lernolotl.de/fuer/eltern/rechenschwaeche-ueben/",
+   "caption": "Zählt dein Kind auch in Klasse 2 noch alles an den Fingern? ✋\nOft fehlt das Zahlverständnis – nicht der Fleiß. 3 Schritte:\n1️⃣ Mengen sehen, ohne zu zählen\n2️⃣ Zerlegen: 7 ist 5 und 2\n3️⃣ Erst greifbar mit Nudeln oder Münzen, dann aufs Blatt\n\nDas sind Hinweise, keine Diagnose – sprich bei Sorgen mit der Lehrkraft.\nMathe-Blätter in 3 Stufen mit Lösung: Link in der Bio 💚\n\n#rechenschwäche #dyskalkulie #mathe #grundschule #lernolotl"
+  },
+  {
+   "nr": "43",
+   "datum": "2027-03-01",
+   "name": "Lehrkraefte Versuche im Sachunterricht",
+   "video_url": "https://www.lernolotl.de/reels/reel-43.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-43.jpg",
+   "ziel": "https://creator.lernolotl.de/arbeitsblaetter/sachunterricht/#versuche",
+   "caption": "Versuch geplant, aber keine Zeit? 🔍\nIm Sachunterricht-Creator von Lernolotl gehören jetzt 78 Versuche und Forscheraufträge zu den Themen:\n1️⃣ Eine Kinderfrage als Einstieg\n2️⃣ Vermuten, ausprobieren, eintragen, erklären\n3️⃣ Für dich: Vorbereitung, Sicherheitshinweise und das erwartete Ergebnis\n\nMit einfachen Dingen aus Schule und Haushalt, ohne Feuer und ohne Strom aus der Steckdose. Bitte jeden Versuch vorher einmal selbst ausprobieren.\nLink in der Bio 💚\n📌 Speichern für die nächste Sachunterrichtsstunde\n\n#versuche #experimente #sachunterricht #grundschule #lernolotl"
+  },
+  {
+   "nr": "35",
+   "datum": "2027-03-05",
+   "name": "Eltern Vorschule Silben Reime Anlaute",
+   "video_url": "https://www.lernolotl.de/reels/reel-35.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-35.jpg",
+   "ziel": "https://creator.lernolotl.de/fuer/vorschule/silben-klatschen/",
+   "caption": "Lesen lernen fängt beim Hören an 👂\n3 Spiele für die Vorschule – ganz ohne Buchstaben:\n1️⃣ Silben klatschen: Ba-na-ne\n2️⃣ Reime finden: Maus – Haus\n3️⃣ Anfänge hören: „Mmm-ond“ – welchen Laut hörst du zuerst?\n\nTipp: Sag den Laut („mmm“), nicht den Buchstabennamen („em“).\nKostenlose Blätter zum Ausdrucken: Link in der Bio 💚\n📌 Speichern\n\n#lesenlernen #silben #reime #vorschule #lernolotl"
+  },
+  {
+   "nr": "14",
+   "datum": "2027-03-08",
+   "name": "Lehrkraefte Nachteilsausgleich Blatt anpassen",
+   "video_url": "https://www.lernolotl.de/reels/reel-14.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-14.jpg",
+   "ziel": "https://creator.lernolotl.de/arbeitsblaetter/nachteilsausgleich-arbeitsblaetter/",
+   "caption": "Nachteilsausgleich? Arbeitsblatt anpassen in 1 Minute. ✍️\n1️⃣ Große Schrift\n2️⃣ Klare Struktur: eine Aufgabe nach der anderen\n3️⃣ Lineatur wählbar: Kl. 1–4, einfache Linie, Karo oder ohne\n\nInhalt und Anforderung bleiben gleich, nur die Form passt sich an. Regeln je Bundesland verschieden.\nMehr: Link in der Bio 💚\n\n#nachteilsausgleich #inklusion #förderschule #grundschule #lernolotl"
+  },
+  {
+   "nr": "07",
+   "datum": "2027-03-12",
+   "name": "Eltern Rechtschreibschwaeche kleine Schritte",
+   "video_url": "https://www.lernolotl.de/reels/reel-07.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-07.jpg",
+   "ziel": "https://creator.lernolotl.de/fuer/eltern/rechtschreibschwaeche-lrs-ueben/",
+   "caption": "Schreibt dein Kind „Hnd“ statt „Hund“? ✏️\nDas kommt oft vor. So übt ihr in kleinen Schritten:\n1️⃣ Erst hören: Silben klatschen\n2️⃣ Dann Wörter schreiben, die man so schreibt, wie man sie spricht\n3️⃣ Kurz und oft: 10 Minuten am Tag\n\nKeine Diagnose – bei Sorgen zuerst mit der Lehrkraft sprechen.\nPassende Übungsblätter mit Lösung: Link in der Bio 💚\n\n#lrs #rechtschreibschwäche #legasthenie #grundschule #lernolotl"
+  },
+  {
+   "nr": "38",
+   "datum": "2027-03-15",
+   "name": "Kita Gruppe kostenlos kopieren",
+   "video_url": "https://www.lernolotl.de/reels/reel-38.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-38.jpg",
+   "ziel": "https://creator.lernolotl.de/fuer/vorschule/",
+   "caption": "Für die Kita-Gruppe: kostenlos kopieren 🖨️\n104 Vorschulblätter von Lernolotl:\n✅ Kopieren für deine Gruppe ist erlaubt\n✅ 24 Themen – vom Schneiden bis zum Schulweg\n✅ Auf jedem Blatt steht, was es übt – und wie es leichter oder schwerer geht\n\nOhne Anmeldung als PDF. Bitte nicht verkaufen oder woanders hochladen – teil lieber den Link 💚\nAlle Blätter: Link in der Bio\n📌 Speichern und ans Team schicken\n\n#erzieherin #kitaalltag #vorschularbeit #vorschulgruppe #lernolotl"
+  },
+  {
+   "nr": "12",
+   "datum": "2027-03-19",
+   "name": "Eltern Am Tablet ausfuellen",
+   "video_url": "https://www.lernolotl.de/reels/reel-12.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-12.jpg",
+   "ziel": "https://creator.lernolotl.de/fuer/eltern/am-tablet-ausfuellen/",
+   "caption": "Korrigieren? Macht das Tablet. 📱\nArbeitsblätter digital ausfüllen:\n1️⃣ Grün = richtig, orange = nochmal schauen\n2️⃣ Tipp zeigt einen Weg, ohne die Lösung zu verraten\n3️⃣ Abzeichen für jedes fertige Blatt\n\nIm Browser, ohne App. Mehr dazu: Link in der Bio 💚\n\n#digitallernen #tablet #grundschule #elterntipps #lernolotl"
+  },
+  {
+   "nr": "19",
+   "datum": "2027-03-22",
+   "name": "Lehrkraefte Klassentier auf dem Blatt",
+   "video_url": "https://www.lernolotl.de/reels/reel-19.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-19.jpg",
+   "ziel": "https://creator.lernolotl.de/arbeitsblaetter/klassenmaskottchen/",
+   "caption": "Igelklasse? Eulenklasse? 🦔🦉\nEuer Klassentier oben auf jedem Arbeitsblatt:\n1️⃣ aus der Bibliothek – fast 100 Tiere und Symbole\n2️⃣ oder ein eigenes Bild, z. B. euer gemaltes Maskottchen\n3️⃣ auch auf dem Lösungsblatt\n\nMehr: Link in der Bio 💚\n\n#klassentier #klassenmaskottchen #klassenzimmer #grundschule #lernolotl"
+  },
+  {
+   "nr": "36",
+   "datum": "2027-03-26",
+   "name": "Eltern Vorschule Stift und Schwunguebungen",
+   "video_url": "https://www.lernolotl.de/reels/reel-36.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-36.jpg",
+   "ziel": "https://creator.lernolotl.de/fuer/vorschule/nachspuren-schwunguebungen/",
+   "caption": "Stift halten und Linien malen üben? ✏️\nSo geht’s leicht – ganz ohne Druck:\n1️⃣ Erst groß: Schwünge in der Luft oder mit Kreide auf dem Hof\n2️⃣ Finger stark machen: kneten, schneiden, fädeln\n3️⃣ Nachspuren statt schreiben – Buchstaben kommen in der Schule\n\nKostenlose Schwungübungen zum Ausdrucken: Link in der Bio 💚\n📌 Speichern\n\n#schwungübungen #feinmotorik #stifthaltung #vorschule #lernolotl"
+  },
+  {
+   "nr": "26",
+   "datum": "2027-03-29",
+   "name": "Eltern Mathe Hefte Klasse 1 bis 4",
+   "video_url": "https://www.lernolotl.de/reels/reel-26.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-26.jpg",
+   "ziel": "https://creator.lernolotl.de/uebungshefte/",
+   "caption": "Mathe üben – aber wie erklär ich das? 🤔\nDie Lernolotl-Hefte „einfach erklärt“ für Klasse 1 bis 4:\n✅ Zu jedem Thema eine Elternseite\n✅ Drei Blätter: leicht, mittel, schwer\n✅ Alle Lösungen hinten im Heft\n\nAls Taschenbuch bei Amazon – Leseprobe: Link in der Bio 💚\n📌 Speichern für später\n\n#mathe #matheüben #einmaleins #grundschule #lernolotl"
+  },
+  {
+   "nr": "09",
+   "datum": "2027-04-02",
+   "name": "Eltern Englisch ohne Englischkenntnisse",
+   "video_url": "https://www.lernolotl.de/reels/reel-09.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-09.jpg",
+   "ziel": "https://creator.lernolotl.de/fuer/eltern/englisch-ueben/",
+   "caption": "Englisch üben, obwohl du selbst kaum Englisch kannst? 🇬🇧\nKein Problem:\n1️⃣ Wörter mit Bildern – das Bild erklärt das Wort\n2️⃣ Im Alltag benennen: plate, cup, spoon\n3️⃣ Lieder und Reime statt Vokabellisten\n\nEnglisch-Blätter mit Lösung zum Nachschauen: Link in der Bio 💚\n\n#englisch #grundschule #englischlernen #klasse3 #lernolotl"
+  },
+  {
+   "nr": "44",
+   "datum": "2027-04-05",
+   "name": "Lehrkraefte Drei Fragen an deine Klasse",
+   "video_url": "https://www.lernolotl.de/reels/reel-44.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-44.jpg",
+   "ziel": "https://creator.lernolotl.de/arbeitsblaetter/sachunterricht/#versuche",
+   "caption": "3 Fragen, über die deine Klasse staunt 🦆\n1️⃣ Warum bleibt die Ente trocken?\n2️⃣ Wie viel trägt ein Blatt Papier?\n3️⃣ Was braucht Kresse zum Keimen: Erde, Licht, Wasser oder Wärme?\n\nUnser Tipp: Nicht gleich auflösen. Lass die Kinder zuerst vermuten und aufschreiben, was sie denken. Dann ausprobieren und vergleichen.\n\nZu allen drei Fragen gibt es im Sachunterricht-Creator ein fertiges Versuchsblatt mit Lösung: Link in der Bio 💚\nWelche Frage würdest du nehmen? Schreib sie in die Kommentare.\n📌 Speichern\n\n#versuche #forschen #experimente #sachunterricht #lernolotl"
+  },
+  {
+   "nr": "37",
+   "datum": "2027-04-09",
+   "name": "Eltern Vorschule Zaehlen und Mengen",
+   "video_url": "https://www.lernolotl.de/reels/reel-37.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-37.jpg",
+   "ziel": "https://creator.lernolotl.de/fuer/vorschule/zaehlen-bis-10/",
+   "caption": "Bis 10 zählen klappt – aber wie viele sind das? 🎲\nZählen und Mengen verstehen sind zwei Schritte. 3 Ideen:\n1️⃣ Antippen: Jedes Ding bekommt genau eine Zahl\n2️⃣ Würfelbilder: Die 5 sieht man auf einen Blick\n3️⃣ Im Alltag zählen: Wie viele Teller brauchen wir?\n\nKostenlose Zählblätter zum Ausdrucken: Link in der Bio 💚\n📌 Speichern\n\n#zählen #zahlen #mathevorschule #vorschule #lernolotl"
+  },
+  {
+   "nr": "23",
+   "datum": "2027-04-12",
+   "name": "Lehrkraefte DaZ Kind in der Regelklasse",
+   "video_url": "https://www.lernolotl.de/reels/reel-23.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-23.jpg",
+   "ziel": "https://creator.lernolotl.de/fuer/daz/",
+   "caption": "Neues Kind, kaum Deutsch – und morgen Unterricht? 🏫\n3 Ideen für die Regelklasse:\n1️⃣ Gleiches Thema, Stufe leicht, mit Bildern\n2️⃣ Satzmuster vorgeben: „Das ist der …“\n3️⃣ Kurze Texte in einfacher Sprache\n\nDaZ-Blätter mit Lösung: Link in der Bio 💚\n\n#daz #deutschalszweitsprache #regelklasse #inklusion #lernolotl"
+  },
+  {
+   "nr": "11",
+   "datum": "2027-04-16",
+   "name": "Eltern Fit fuer Klasse 5",
+   "video_url": "https://www.lernolotl.de/reels/reel-11.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-11.jpg",
+   "ziel": "https://creator.lernolotl.de/fuer/eltern/fit-fuer-klasse-5/",
+   "caption": "Bald Klasse 5? 🏫\nDas sollte vor dem Wechsel sitzen:\n1️⃣ Mathe: schriftlich rechnen, Einmaleins\n2️⃣ Deutsch: Wortarten, Zeitformen, das oder dass\n3️⃣ Lesen: Sachtext lesen und Fragen beantworten\n\nEin paar Lücken sind normal – in Klasse 5 wird vieles wiederholt.\nWiederholungsblätter mit Lösung: Link in der Bio 💚\n\n#klasse5 #übergang #grundschule #klasse4 #lernolotl"
+  },
+  {
+   "nr": "20",
+   "datum": "2027-04-19",
+   "name": "OGS Lernzeit Selbstkontrolle",
+   "video_url": "https://www.lernolotl.de/reels/reel-20.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-20.jpg",
+   "ziel": "https://creator.lernolotl.de/fuer/ogs-hausaufgabenbetreuung/",
+   "caption": "Fertig mit den Hausaufgaben – und jetzt? 🏫\nSinnvolle Übung im Ganztag:\n1️⃣ kurzes Blatt zum aktuellen Thema\n2️⃣ Lösungsblatt zur Selbstkontrolle\n3️⃣ dasselbe Thema leicht, mittel oder schwer\n\nMehr für OGS und Nachhilfe: Link in der Bio 💚\n\n#ogs #ganztag #hausaufgabenbetreuung #nachhilfe #lernolotl"
+  },
+  {
+   "nr": "27",
+   "datum": "2027-04-23",
+   "name": "Eltern Deutsch Hefte Klasse 1 und 2",
+   "video_url": "https://www.lernolotl.de/reels/reel-27.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-27.jpg",
+   "ziel": "https://creator.lernolotl.de/uebungshefte/",
+   "caption": "Lesen, Schreiben, Rechtschreibung – wo fang ich an? ✏️\nDie Lernolotl-Hefte „Deutsch – einfach erklärt“:\n✅ Klasse 1: Buchstaben, Silben, erstes Lesen\n✅ Klasse 2: Rechtschreibung, ie, ck, tz, Wortarten\n✅ Elternseite + drei Stufen + Lösungen\n\nAls Taschenbuch bei Amazon – Leseprobe: Link in der Bio 💚\n\n#deutsch #lesenlernen #rechtschreibung #erstklässler #lernolotl"
+  },
+  {
+   "nr": "24",
+   "datum": "2027-04-26",
+   "name": "Lehrkraefte Mathe mit Sprachhilfe",
+   "video_url": "https://www.lernolotl.de/reels/reel-24.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-24.jpg",
+   "ziel": "https://creator.lernolotl.de/fuer/daz/mathe-mit-sprachhilfe/",
+   "caption": "Kann rechnen – aber versteht die Aufgabe nicht? 🔢\nMathe ist auch Sprache:\n1️⃣ Fachwörter mit Artikel zeigen: der Zehner, die Summe\n2️⃣ Sätze zum Erklären vorgeben\n3️⃣ Nur Wörter der eigenen Klasse\n\nNeu: Wortspeicher oben auf jedem Mathe-Blatt. Link in der Bio 💚\n\n#daz #mathe #deutschalszweitsprache #sprachsensibel #lernolotl"
+  },
+  {
+   "nr": "21",
+   "datum": "2027-04-30",
+   "name": "Eltern Deutsch lernen zu Hause",
+   "video_url": "https://www.lernolotl.de/reels/reel-21.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-21.jpg",
+   "ziel": "https://creator.lernolotl.de/fuer/daz/familien/",
+   "caption": "Ihr sprecht zu Hause eine andere Sprache? 🌍\nSo helft ihr eurem Kind trotzdem beim Deutschlernen:\n1️⃣ Erzählt und lest vor – in eurer stärksten Sprache\n2️⃣ Neue Wörter immer mit Artikel: der Ball, die Puppe, das Auto\n3️⃣ 10 Minuten am Tag, mit Lob\n\nMehrsprachig ist eine Stärke 💚\nBlätter mit Bildern und Lösung: Link in der Bio\n\n#deutschlernen #daz #deutschalszweitsprache #mehrsprachig #lernolotl"
+  },
+  {
+   "nr": "45",
+   "datum": "2027-05-03",
+   "name": "Lehrkraefte Themenreihe zusammenstellen",
+   "video_url": "https://www.lernolotl.de/reels/reel-45.mp4",
+   "cover_url": "https://www.lernolotl.de/reels/reel-45.jpg",
+   "ziel": "https://creator.lernolotl.de/arbeitsblaetter/sachunterricht/#themenreihen",
+   "caption": "Ein Thema reicht nicht? 📚\nIm Sachunterricht-Creator von Lernolotl verbindest du mehrere Themen zu einer Unterrichtsreihe:\n1️⃣ 2 bis 5 Themen auswählen, zum Beispiel Strom im Alltag, Stromkreis, Leiter und Batterien\n2️⃣ Gemeinsamer Einstieg, eigene Blätter je Thema\n3️⃣ Eine Lernkontrolle am Ende, alles mit Lösungen\n\n30 Reihen sind schon fertig, oder du stellst deine eigene zusammen. Link in der Bio 💚\n📌 Speichern für deine Planung\n\n#unterrichtsreihe #unterrichtsplanung #sachunterricht #grundschule #lernolotl"
+  }
+ ]
+}
