@@ -52,7 +52,7 @@ Der Lernolotl ist ein freundlicher, pastellgrüner Axolotl mit runder Brille. Di
 - [Impressum](https://www.lernolotl.de/impressum.html), [Datenschutz](https://www.lernolotl.de/datenschutz.html)
 - [Alle Seiten (Sitemap)](https://www.lernolotl.de/sitemap.xml)
 
-## Alle Seiten (automatisch erstellt, Stand 2026-12-24)
+## Alle Seiten (automatisch erstellt, Stand 2026-12-25)
 
 ### Geschichten und Seiten
 
