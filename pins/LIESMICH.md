@@ -60,6 +60,12 @@
   9 Pins zu Themenreihen (Themen verbinden), 4 Pins zu den Büchern „mit klarer Struktur“ (Mathe 1, Lesen und Schreiben 1).
 - Bewusst nur eine Auswahl, zur passenden Jahreszeit – nicht alle Sachthemen einzeln pinnen.
 
+## Lobkärtchen-Pins (IDs LK..), seit 26.12.2026
+
+- 26 Pins für creator.lernolotl.de/lobkarten/ (Übersicht und 13 Seiten), 08.01. bis 20.10.2027, nach Anlass verteilt.
+- `scripts/lobkarten_pins.py` (Texte, Zeitplan, Bilder; Quellen in `quellen/lobkarten/`). Alle mit `"nur_wenn_online": true`.
+- Fünf vorhandene Pinnwände – bei Pinterest ist nichts neu einzurichten.
+
 ## Achtung
 
 - `scripts/creator_pins.py` nicht einfach neu starten: Es vergibt die CR-Nummern neu, schon gezeigte Pins kämen doppelt.
