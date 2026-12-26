@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14",
+ "stand": "2026-12-26",
  "themen": [
   {
    "key": "gefuehle",
@@ -954,6 +954,78 @@
    "asin": "B0HKDXXFGT",
    "seite": "/buecher/der-ruhe-same/",
    "bild": "/bilder/produkte/kdp-048.jpg"
+  },
+  {
+   "id": "kdp-057",
+   "typ": "buch",
+   "titel": "Deutsch Klasse 3 – einfach erklärt – Übungsheft Grundschule mit Lösungen und Elternseiten",
+   "kurz": "45 Arbeitsblätter in drei Stufen, alle Lösungen und zu jedem Thema eine Elternseite: Wortarten, Zeitformen, wörtliche Rede, Rechtschreibung und Lesen",
+   "alter": "8–9",
+   "reihe": "Lernolotl – einfach erklärt",
+   "band": "7",
+   "hauptthema": "schule-lernen",
+   "themen": [
+    "schule-lernen"
+   ],
+   "amazon": "https://www.amazon.de/dp/B0HX4YZCLW",
+   "asin": "B0HX4YZCLW",
+   "seite": "/buecher/einfach-erklaert/#deutsch-3",
+   "bild": "/bilder/produkte/kdp-057.jpg",
+   "leseprobe": "https://creator.lernolotl.de/uebungshefte/deutsch-klasse-3-einfach-erklaert/?utm_source=lernolotl.de"
+  },
+  {
+   "id": "kdp-058",
+   "typ": "buch",
+   "titel": "Deutsch Klasse 4 – einfach erklärt – Übungsheft Grundschule mit Lösungen und Elternseiten",
+   "kurz": "45 Arbeitsblätter in drei Stufen, alle Lösungen und zu jedem Thema eine Elternseite: die vier Fälle, Satzglieder, das oder dass, Zeitformen und Lesen",
+   "alter": "9–10",
+   "reihe": "Lernolotl – einfach erklärt",
+   "band": "8",
+   "hauptthema": "schule-lernen",
+   "themen": [
+    "schule-lernen"
+   ],
+   "amazon": "https://www.amazon.de/dp/B0HX4WXRK6",
+   "asin": "B0HX4WXRK6",
+   "seite": "/buecher/einfach-erklaert/#deutsch-4",
+   "bild": "/bilder/produkte/kdp-058.jpg",
+   "leseprobe": "https://creator.lernolotl.de/uebungshefte/deutsch-klasse-4-einfach-erklaert/?utm_source=lernolotl.de"
+  },
+  {
+   "id": "kdp-059",
+   "typ": "buch",
+   "titel": "Englisch Klasse 3 – einfach erklärt – Übungsheft Grundschule mit Lösungen und Elternseiten",
+   "kurz": "45 Arbeitsblätter in drei Stufen, alle Lösungen und zu jedem Thema eine Elternseite: die ersten englischen Wörter mit Bildern, auch wenn Eltern selbst kein Englisch sprechen",
+   "alter": "8–9",
+   "reihe": "Lernolotl – einfach erklärt",
+   "band": "9",
+   "hauptthema": "schule-lernen",
+   "themen": [
+    "schule-lernen"
+   ],
+   "amazon": "https://www.amazon.de/dp/B0HV5Q9THF",
+   "asin": "B0HV5Q9THF",
+   "seite": "/buecher/einfach-erklaert/#englisch-3",
+   "bild": "/bilder/produkte/kdp-059.jpg",
+   "leseprobe": "https://creator.lernolotl.de/uebungshefte/englisch-klasse-3-einfach-erklaert/?utm_source=lernolotl.de"
+  },
+  {
+   "id": "kdp-060",
+   "typ": "buch",
+   "titel": "Deutsch lernen mit Bildern – Band 1 (Deutsch als Zweitsprache, Grundschule)",
+   "kurz": "15 Wortfelder mit Bild, Artikel und Mehrzahl, Wortspeicher-Seiten und Elternseiten in einfacher Sprache",
+   "alter": "6–10",
+   "reihe": "Deutsch lernen mit Bildern",
+   "band": "1",
+   "hauptthema": "schule-lernen",
+   "themen": [
+    "schule-lernen"
+   ],
+   "amazon": "https://www.amazon.de/dp/B0HV5PFYFK",
+   "asin": "B0HV5PFYFK",
+   "seite": "/buecher/#daz-1",
+   "bild": "/bilder/produkte/kdp-060.jpg",
+   "leseprobe": "https://creator.lernolotl.de/uebungshefte/daz-deutsch-lernen-mit-bildern-band-1/?utm_source=lernolotl.de"
   }
  ],
  "geschichten": [
