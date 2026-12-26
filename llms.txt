@@ -52,7 +52,7 @@ Der Lernolotl ist ein freundlicher, pastellgrüner Axolotl mit runder Brille. Di
 - [Impressum](https://www.lernolotl.de/impressum.html), [Datenschutz](https://www.lernolotl.de/datenschutz.html)
 - [Alle Seiten (Sitemap)](https://www.lernolotl.de/sitemap.xml)
 
-## Alle Seiten (automatisch erstellt, Stand 2026-12-25)
+## Alle Seiten (automatisch erstellt, Stand 2026-12-26)
 
 ### Geschichten und Seiten
 
@@ -265,7 +265,7 @@ Der Lernolotl ist ein freundlicher, pastellgrüner Axolotl mit runder Brille. Di
 - [Guck mich an! – Wenn ein kurzer Blick aufs Handy sich riesig anfühlt](https://www.lernolotl.de/buecher/guck-mich-an/): Bilderbuch über Handys, Blickkontakt und echtes Zuhören in der Familie. Für Kinder von 3–8 Jahren — ohne Vorwurf, für Eltern und Kind gleichermaßen.
 - [Lernolotl macht sich bereit! – Mein Schulstarter-Heft](https://www.lernolotl.de/buecher/schulstarter-heft/): Schulstarter-Heft mit 50 Aufgabenblättern aus 7 Lernbereichen, entwickelt von einer Grundschullehrerin mit Inklusionserfahrung. Mit Differenzierungen für Kinder mit ADHS, Autismus oder sensorischen Besonderheiten.
 - [Lernolotl Spielezeit – Die große Sammelausgabe](https://www.lernolotl.de/buecher/lernolotl-spielezeit/): Lernolotl Spielezeit Sammelausgabe: 100 Spiel- und Beschäftigungsideen für Badewanne, Regentage, draußen, unterwegs und Feste — mit Altersangabe, Material, Zeitaufwand und pädagogischem Hinweis zu jedem Spiel.
-- [Lernolotl – einfach erklärt: Übungshefte für die Grundschule mit Elternseiten](https://www.lernolotl.de/buecher/einfach-erklaert/): Mathe Klasse 1–4 und Deutsch Klasse 1–2 (bald 3–4, Englisch 3–4): Übungshefte mit Arbeitsblättern in drei Stufen, allen Lösungen und zu jedem Thema einer Elternseite.
+- [Lernolotl – einfach erklärt: Übungshefte für die Grundschule mit Elternseiten](https://www.lernolotl.de/buecher/einfach-erklaert/): Mathe Klasse 1–4, Deutsch Klasse 1–4 und Englisch Klasse 3: Übungshefte mit Arbeitsblättern in drei Stufen, allen Lösungen und zu jedem Thema einer Elternseite.
 
 ### Spiele
 
