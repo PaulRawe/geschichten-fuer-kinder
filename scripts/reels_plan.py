@@ -6,6 +6,7 @@ Reels-Autopilot (Instagram „lernolotl“), 26.12.2026
 Baut reels/plan.json: welches Reel an welchem Tag erscheint, mit Videoadresse, Titelbild und Beschreibung.
 Eine geplante Aufgabe von Claude liest den Plan montags und freitags gegen 19:10 Uhr und postet das Reel mit dem heutigen Datum.
 Reihenfolge ändern: Liste ORDNUNG anpassen und neu starten. Aussetzen: Nummer aus ORDNUNG nehmen.
+Schon geplante Reels bleiben, wie sie sind; im Ordner müssen nur die neuen liegen.
 Aufruf:  python3 scripts/reels_plan.py <Ordner mit Reel_XX_*.mp4, Reel_XX_Cover.jpg, Reel_XX_Texte.txt>
 Instagram erlaubt seit Dezember 2025 höchstens 5 Hashtags: Es bleiben die ersten vier und #lernolotl.
 """
@@ -18,7 +19,7 @@ import shutil
 import sys
 
 START = dt.date(2026, 12, 28)      # Montag
-ORDNUNG = """06 28 13 41 18 08 17 46 47 48 40 49 42 10 15 04 16 05 43 35 14 07 38 12 19 36 26 09 44 37 23 11 20 27 24 21 45""".split()
+ORDNUNG = """06 28 13 41 18 33 32 46 47 48 40 31 42 29 08 17 30 49 43 50 15 10 51 04 16 53 05 52 35 14 07 38 12 19 36 26 09 44 37 23 11 20 27 24 21 45""".split()   # 29.12.2026: Buch-Reels 29–33 und 50–53 dazwischen
 WEB = "https://www.lernolotl.de/reels/"
 
 
@@ -26,7 +27,12 @@ def main():
     q = sys.argv[1]
     assert len(ORDNUNG) == len(set(ORDNUNG))
     tag, plan = START, []
+    alt = {r["nr"]: r for r in json.load(open("reels/plan.json", encoding="utf-8"))["reels"]}
     for nr in ORDNUNG:
+        if nr in alt and not os.path.exists(f"{q}/Reel_{nr}_Texte.txt"):   # schon im Repo und nicht neu geliefert: nur das Datum neu
+            plan.append(dict(alt[nr], datum=tag.isoformat()))
+            tag += dt.timedelta(days=4 if tag.weekday() == 0 else 3)
+            continue
         t = open(f"{q}/Reel_{nr}_Texte.txt", encoding="utf-8").read().replace("\r\n", "\n")
         text = re.search(r"--- INSTAGRAM[^\n]*\n(.*?)\n--- YOUTUBE", t, re.S).group(1).strip()
         rumpf, tags = text.rsplit("\n\n", 1)
