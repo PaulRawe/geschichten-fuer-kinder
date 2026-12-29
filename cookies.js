@@ -24,8 +24,8 @@ function showBanner() {
         if (text) {
             text.innerHTML = '<strong>Hinweis zum Datenschutz</strong><br>' +
                 'Wir nutzen nur technisch nötige Speicherung und eine cookielose, anonyme Besucherzählung. ' +
-                'Werbe- oder Tracking-Cookies gibt es nicht. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a> ' +
-                'und der <a href="cookie-richtlinie.html">Cookie-Richtlinie</a>.';
+                'Werbe- oder Tracking-Cookies gibt es nicht. Mehr dazu in der <a href="/datenschutz.html">Datenschutzerklärung</a> ' +
+                'und der <a href="/cookie-richtlinie.html">Cookie-Richtlinie</a>.';
         }
         if (knoepfe) {
             knoepfe.innerHTML = '<button class="cookie-btn cookie-accept" type="button">Verstanden</button>';
