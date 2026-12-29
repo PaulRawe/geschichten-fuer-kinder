@@ -19,7 +19,7 @@ import shutil
 import sys
 
 START = dt.date(2026, 12, 28)      # Montag
-ORDNUNG = """06 28 13 41 18 33 32 46 47 48 40 31 42 29 08 17 30 49 43 50 15 10 51 04 16 53 05 52 35 14 07 38 12 19 36 26 09 44 37 23 11 20 27 24 21 45""".split()   # 29.12.2026: Buch-Reels 29–33 und 50–53 dazwischen
+ORDNUNG = """06 28 13 41 18 33 32 46 47 48 40 31 42 54 08 29 17 30 49 43 55 15 50 10 51 04 16 53 05 52 35 14 07 38 12 19 36 26 09 44 37 23 11 20 27 24 21 45""".split()   # 29.12.2026: Buch-Reels 29–33 und 50–53 dazwischen, Ausmalbücher 54 und 55
 WEB = "https://www.lernolotl.de/reels/"
 
 
