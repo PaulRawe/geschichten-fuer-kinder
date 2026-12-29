@@ -17,6 +17,13 @@
 - Dafür gibt es eine 22. Pinnwand: „Bilderbücher über Gefühle und Familienalltag“
   → Feed `https://www.lernolotl.de/pins/feed-bilderbuecher-gefuehle-familienalltag.xml`.
 
+## Neues Buch erschienen (seit 29.12.2026)
+
+- `scripts/neuerscheinungen_pins.py` enthält Texte und Wunschtermine: Schulhefte je 3 Pins (Cover, Blick ins Heft, Themen),
+  „Die kleinen Entdecker“ je Band 1 Pin (BU55–BU81). Neues Heft: Block in `SCHULE` anhängen, nächste freie BU-Nummer (zuletzt BU81), Bilder nach `quellen/buecher/`.
+- Das Skript sucht selbst einen Tag mit höchstens 7 Pins und ohne anderen Buch-Pin. Schon eingeplante Pins behalten ihr Datum.
+- Der ganze Ablauf (Websites, Creator, Pins, Reels) steht auf Pauls PC in `Aufgabengeneratoren/ABLAUF_Buch_erschienen.md`.
+
 ## Aufräumen (damit die Website nicht vollläuft)
 
 - Jeden Morgen löscht `scripts/pin_aufraeumen.py` die Bilder aller Pins, deren Datum mehr als 30 Tage zurückliegt.

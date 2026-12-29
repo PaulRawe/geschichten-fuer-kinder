@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26",
+ "stand": "2026-12-29",
  "themen": [
   {
    "key": "gefuehle",
@@ -1010,6 +1010,24 @@
    "leseprobe": "https://creator.lernolotl.de/uebungshefte/englisch-klasse-3-einfach-erklaert/?utm_source=lernolotl.de"
   },
   {
+   "id": "kdp-061",
+   "typ": "buch",
+   "titel": "Englisch Klasse 4 – einfach erklärt – Übungsheft Grundschule mit Lösungen und Elternseiten",
+   "kurz": "45 Arbeitsblätter in drei Stufen, alle Lösungen und zu jedem Thema eine Elternseite: Uhrzeit, Wochentage, Tagesablauf, Hobbys, Zuhause und mehr",
+   "alter": "9–10",
+   "reihe": "Lernolotl – einfach erklärt",
+   "band": "10",
+   "hauptthema": "schule-lernen",
+   "themen": [
+    "schule-lernen"
+   ],
+   "amazon": "https://www.amazon.de/dp/B0HY4K1STG",
+   "asin": "B0HY4K1STG",
+   "seite": "/buecher/einfach-erklaert/#englisch-4",
+   "bild": "/bilder/produkte/kdp-061.jpg",
+   "leseprobe": "https://creator.lernolotl.de/uebungshefte/englisch-klasse-4-einfach-erklaert/?utm_source=lernolotl.de"
+  },
+  {
    "id": "kdp-060",
    "typ": "buch",
    "titel": "Deutsch lernen mit Bildern – Band 1 (Deutsch als Zweitsprache, Grundschule)",
@@ -1026,6 +1044,24 @@
    "seite": "/buecher/#daz-1",
    "bild": "/bilder/produkte/kdp-060.jpg",
    "leseprobe": "https://creator.lernolotl.de/uebungshefte/daz-deutsch-lernen-mit-bildern-band-1/?utm_source=lernolotl.de"
+  },
+  {
+   "id": "kdp-062",
+   "typ": "buch",
+   "titel": "Deutsch lernen mit Bildern – Band 2 (Deutsch als Zweitsprache, Grundschule)",
+   "kurz": "Vom Wort zum Satz: 15 Themen mit Satzmustern, Erzählen im Perfekt, Satzspeicher-Seiten und Elternseiten in einfacher Sprache",
+   "alter": "6–10",
+   "reihe": "Deutsch lernen mit Bildern",
+   "band": "2",
+   "hauptthema": "schule-lernen",
+   "themen": [
+    "schule-lernen"
+   ],
+   "amazon": "https://www.amazon.de/dp/B0HY49FCYG",
+   "asin": "B0HY49FCYG",
+   "seite": "/buecher/#daz-2",
+   "bild": "/bilder/produkte/kdp-062.jpg",
+   "leseprobe": "https://creator.lernolotl.de/uebungshefte/daz-deutsch-lernen-mit-bildern-band-2/?utm_source=lernolotl.de"
   }
  ],
  "geschichten": [

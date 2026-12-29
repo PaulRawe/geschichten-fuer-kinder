@@ -48,6 +48,7 @@ MARK_A, MARK_E = "<!-- pbild -->", "<!-- /pbild -->"
 
 # Kostenlose Geschichten: alle. Kaufbares: gedeckelt, mit Link auf die Suche.
 MAX_BUCH = 12
+MAX_BUCH_JE_THEMA = {"schule-lernen": 40}   # 29.12.2026: Uebungshefte alle zeigen, sonst fehlt jedes neue Heft
 MAX_PDF  = 12
 
 
@@ -275,7 +276,7 @@ def seite_bauen(thema, texte, geschichten, produkte, alle_themen):
     if buecher or pdfs:
         teile.append('<section class="card">' + WERBEHINWEIS)
         if buecher:
-            sicht = buecher[:MAX_BUCH]
+            sicht = buecher[:MAX_BUCH_JE_THEMA.get(key, MAX_BUCH)]
             teile.append('<h2>Passende B&uuml;cher</h2><div class="produkte">%s</div>'
                          % "".join(karte_produkt(p) for p in sicht))
             if len(buecher) > len(sicht):
