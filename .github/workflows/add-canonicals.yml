@@ -45,9 +45,10 @@ jobs:
             # og:url bereits auf www? Trotzdem auf die exakte Seiten-URL setzen
             sed -i "s|<meta property=\"og:url\" content=\"${BASE_URL}[^\"]*\"|<meta property=\"og:url\" content=\"${URL}\"|g" "$file"
 
-            # 3) JSON-LD "url" vereinheitlichen (non-www → www)
-            sed -i "s|\"url\": \"${WRONG_BASE}[^\"]*\"|\"url\": \"${URL}\"|g" "$file"
-            sed -i "s|\"url\": \"${BASE_URL}[^\"]*\"|\"url\": \"${URL}\"|g" "$file"
+            # 3) JSON-LD "url" vereinheitlichen (non-www → www). 29.12.2026: NICHT im Marken-Steckbrief (data-geo) –
+            #    dort steht die Adresse des Lernolotl (Startseite), sonst überschreiben sich dieser Ablauf und geo.yml dauernd
+            sed -i "/data-geo=/! s|\"url\": \"${WRONG_BASE}[^\"]*\"|\"url\": \"${URL}\"|g" "$file"
+            sed -i "/data-geo=/! s|\"url\": \"${BASE_URL}[^\"]*\"|\"url\": \"${URL}\"|g" "$file"
 
             echo "✅ $RELATIVE → $URL"
           done

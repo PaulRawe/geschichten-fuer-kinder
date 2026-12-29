@@ -8,7 +8,7 @@ Läuft automatisch nach jedem Push (.github/workflows/geo.yml). Macht zwei Dinge
    - die Marke „Der Lernolotl“ als Organisation – verknüpft mit dem Lernolotl Creator (sameAs),
      damit KI-Suchen beide Seiten als EINE Marke erkennen
    - die Website und die Seite selbst mit Titel, Beschreibung, Bild und Datum der letzten echten Änderung
-     (dateModified; Bot-Commits zählen nicht – gleiche Regel wie die Sitemap)
+     (dateModified; nur echte Textänderungen – gleiche Regel wie die Sitemap)
    Vorhandene Angaben (Bücher, Artikel …) bleiben unverändert. Der Block wird bei jedem Lauf ersetzt, nie doppelt eingefügt.
 2. llms.txt wird neu gebaut: der Kopf aus scripts/llms_kopf.md (von Hand gepflegt) + automatisch alle Seiten mit Titel
    und Beschreibung. So kennt eine KI-Suche jede Geschichte und jede Bibliotheksseite, auch neue.

@@ -1,7 +1,7 @@
 name: Generate Sitemap
 
 # Ersetzt die alte Version. Neu: <lastmod> = Datum deiner letzten echten Änderung
-# an der Seite (Bot-Commits zählen nicht), noindex-Seiten werden ausgelassen.
+# an der Seite (nur Text zählt, siehe scripts/seiten_datum.py), noindex-Seiten werden ausgelassen.
 on:
   push:
     branches: [main]

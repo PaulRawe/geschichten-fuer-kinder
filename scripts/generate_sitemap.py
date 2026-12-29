@@ -5,10 +5,9 @@ Lernolotl – Sitemap-Generator
 Erzeugt sitemap.xml aus allen HTML-Seiten des Repos.
 
 Unterschied zur alten Version:
-- <lastmod> ist das Datum der letzten ECHTEN inhaltlichen Änderung der Datei
-  (letzter Commit von dir, nicht von einem GitHub-Actions-Bot). Automatische
-  Massen-Commits (Canonicals, Favicons, Querverlinkung, Aufräumen) zählen nicht,
-  sonst hätten wieder alle Seiten dasselbe Datum.
+- <lastmod> ist das Datum der letzten echten Änderung am TEXT der Seite
+  (scripts/seiten_datum.py). Menü, Fußzeile, eingesetzte Kästen, Querverweise
+  und Tippfehler zählen nicht – egal, wer sie gespeichert hat.
 - Seiten mit <meta name="robots" content="noindex..."> werden automatisch
   ausgelassen (Google mag keine noindex-Seiten in der Sitemap).
 - <changefreq> und <priority> entfallen: Google ignoriert beide Angaben.
@@ -24,39 +23,25 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import quote
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import seiten_datum  # noqa: E402
+
 REPO = Path(__file__).resolve().parents[1]
 BASE_URL = "https://www.lernolotl.de"
 
 EXCLUDE_NAMES = ("googlebe", "datenschutz", "impressum", "cookie-richtlinie",
                  "kontakt", "pinterest-caf74")
 EXCLUDE_DIRS = {".git", ".github", "node_modules", "bilder", "ratgeberbilder", "scripts", "workflows"}
-BOT_AUTHORS = {"github actions", "github-actions", "github-actions[bot]"}
 
 NOINDEX_RE = re.compile(r'<meta\s+name=["\']robots["\']\s+content=["\'][^"\']*noindex', re.I)
 
 
 def git_dates():
-    """Liefert {pfad: (letztes_datum_mensch, letztes_datum_egal_wer)}."""
+    """{pfad: (datum, datum)} – Datum der letzten echten Textänderung, siehe seiten_datum.py (29.12.2026)."""
     try:
-        out = subprocess.run(
-            ["git", "-c", "core.quotepath=off", "log", "--format=@@%an|%cs", "--name-only"],
-            cwd=REPO, capture_output=True, text=True, check=True, encoding="utf-8",
-        ).stdout
+        return {p: (d, d) for p, d in seiten_datum.daten().items()}
     except (subprocess.CalledProcessError, FileNotFoundError):
         return {}
-    human, anyone = {}, {}
-    author, day = "", ""
-    for line in out.splitlines():
-        if line.startswith("@@"):
-            author, day = line[2:].rsplit("|", 1)
-            continue
-        path = line.strip()
-        if not path:
-            continue
-        anyone.setdefault(path, day)          # git log ist neueste zuerst
-        if author.strip().lower() not in BOT_AUTHORS:
-            human.setdefault(path, day)
-    return {p: (human.get(p), anyone[p]) for p in anyone}
 
 
 def collect_pages():
