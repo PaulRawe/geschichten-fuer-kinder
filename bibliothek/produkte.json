@@ -170,6 +170,44 @@
    "bild": "/bilder/produkte/kdp-011.jpg"
   },
   {
+   "id": "kdp-064",
+   "typ": "buch",
+   "titel": "Lernolotl – Ich bin ich – Ausmalbuch über Gefühle ab 3 Jahren",
+   "kurz": "Freude, Wut, Angst, Mut: 48 Ausmalbilder mit Satz zum Vorlesen und Frage zum Erzählen",
+   "alter": "3–6",
+   "reihe": "Lernolotl – Mein Ausmalbuch",
+   "band": "2",
+   "hauptthema": "gefuehle",
+   "themen": [
+    "gefuehle",
+    "beschaeftigung",
+    "sorgen-aengste"
+   ],
+   "amazon": "https://www.amazon.de/dp/B0HTBMJJNC",
+   "asin": "B0HTBMJJNC",
+   "seite": "/buecher/ausmalbuecher/#ich-bin-ich",
+   "bild": "/bilder/produkte/kdp-064.jpg"
+  },
+  {
+   "id": "kdp-063",
+   "typ": "buch",
+   "titel": "Lernolotl in der Kita – Ausmalbuch ab 3 Jahren",
+   "kurz": "Ein Kita-Tag in 48 Ausmalbildern, zu jedem ein Satz zum Vorlesen und eine Frage zum Erzählen",
+   "alter": "3–6",
+   "reihe": "Lernolotl – Mein Ausmalbuch",
+   "band": "1",
+   "hauptthema": "beschaeftigung",
+   "themen": [
+    "beschaeftigung",
+    "familie-alltag",
+    "freundschaft"
+   ],
+   "amazon": "https://www.amazon.de/dp/B0HTBVWX1P",
+   "asin": "B0HTBVWX1P",
+   "seite": "/buecher/ausmalbuecher/#kita",
+   "bild": "/bilder/produkte/kdp-063.jpg"
+  },
+  {
    "id": "kdp-012",
    "typ": "buch",
    "titel": "Lernolotl in der Schule",

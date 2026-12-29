@@ -67,6 +67,12 @@
   9 Pins zu Themenreihen (Themen verbinden), 4 Pins zu den Büchern „mit klarer Struktur“ (Mathe 1, Lesen und Schreiben 1).
 - Bewusst nur eine Auswahl, zur passenden Jahreszeit – nicht alle Sachthemen einzeln pinnen.
 
+## Ausmalbuch-Pins (BU82–BU89), seit 29.12.2026
+
+- 8 Pins für lernolotl.de/buecher/ausmalbuecher/ (17.01. bis 14.07.2027), je Band Cover, Blick ins Buch, kostenloses Ausmalbild, Themen.
+- `scripts/neuerscheinungen_pins.py`, Block `AUSMAL`; Bilder `quellen/buecher/ausmal-*.webp`. Kita-Start liegt bewusst im Juni/Juli.
+- Unter passenden Geschichten steht eine kleine Box: `scripts/book-config.json` → `ausmalbuecher`, danach `python3 scripts/inject_book_links.py`.
+
 ## Lobkärtchen-Pins (IDs LK..), seit 26.12.2026
 
 - 26 Pins für creator.lernolotl.de/lobkarten/ (Übersicht und 13 Seiten), 08.01. bis 20.10.2027, nach Anlass verteilt.

@@ -68,6 +68,55 @@
       "title": "Lernolotl Schulstarter-Heft",
       "blurb": "Übungsheft für den Schulstart – Aufgaben & Arbeitsblätter rund um den Lernolotl.",
       "welt_avatar_old": null
+    },
+    {
+      "key": "ausmal-kita",
+      "page": null,
+      "cover": "/bilder/buecher/ausmalbuecher/kita.webp",
+      "amazon": "https://www.amazon.de/dp/B0HTBVWX1P",
+      "title": "Ausmalbuch: In der Kita",
+      "blurb": "48 Bilder zum Ausmalen, Vorlesen und Erzählen – ab 3 Jahren.",
+      "welt_avatar_old": null
+    },
+    {
+      "key": "ausmal-ichbinich",
+      "page": null,
+      "cover": "/bilder/buecher/ausmalbuecher/ich-bin-ich.webp",
+      "amazon": "https://www.amazon.de/dp/B0HTBMJJNC",
+      "title": "Ausmalbuch: Ich bin ich",
+      "blurb": "48 Bilder zum Ausmalen, Vorlesen und Erzählen – ab 3 Jahren.",
+      "welt_avatar_old": null
+    }
+  ],
+  "ausmalbuecher": [
+    {
+      "key": "kita",
+      "title": "Lernolotl in der Kita – Mein Ausmalbuch",
+      "cover": "/bilder/buecher/ausmalbuecher/kita.webp",
+      "amazon": "https://www.amazon.de/dp/B0HTBVWX1P",
+      "probe": "/buecher/ausmalbuecher/ausmalbild-kita-lernolotl.pdf",
+      "seiten": {
+        "lernolotl/lernolotls-welt-kita": "Morgenkreis, Bauecke, Spielplatz, Laternenfest: ein ganzer Kita-Tag zum Ausmalen. 48 Bilder ab 3 Jahren, zu jedem ein kurzer Satz und eine Frage.",
+        "lernolotl/kita-geschichte-": "Lernolotl, Ben, Mia und Frau Brandt sind auch hier dabei – diesmal darf dein Kind selbst malen. 48 Bilder ab 3 Jahren, zu jedem ein kurzer Satz und eine Frage."
+      }
+    },
+    {
+      "key": "ich-bin-ich",
+      "title": "Lernolotl – Ich bin ich – Mein Ausmalbuch über Gefühle",
+      "cover": "/bilder/buecher/ausmalbuecher/ich-bin-ich.webp",
+      "amazon": "https://www.amazon.de/dp/B0HTBMJJNC",
+      "probe": "/buecher/ausmalbuecher/ausmalbild-gefuehle-atmen-lernolotl.pdf",
+      "seiten": {
+        "lernolotl/lernolotls-welt-ichbinich": "Freude, Wut, Angst und Mut zum Ausmalen und Darüberreden. 48 Bilder ab 3 Jahren, zu jedem ein kurzer Satz und eine Frage.",
+        "lernolotl/ichbinich-geschichte-": "Nach dem Vorlesen weitermalen: Lernolotl zeigt seine Gefühle und was er schon alles kann. 48 Bilder ab 3 Jahren, zu jedem ein kurzer Satz und eine Frage.",
+        "lernolotl/zuhause-geschichte-wut": "Lernolotls Turm ist umgefallen, er ist wütend. Dann pustet er langsam aus und baut neu. 48 Bilder ab 3 Jahren, zu jedem ein kurzer Satz und eine Frage.",
+        "geschichten-ueber-gefuehle": "Manche Kinder malen ihre Gefühle lieber, als darüber zu reden. Hier geht beides. 48 Bilder ab 3 Jahren, zu jedem ein kurzer Satz und eine Frage.",
+        "wut": "Lernolotls Turm ist umgefallen, er ist wütend. Dann pustet er langsam aus und baut neu. 48 Bilder ab 3 Jahren, zu jedem ein kurzer Satz und eine Frage.",
+        "angst": "Draußen donnert es, und Lernolotl hat ein bisschen Angst. Mit der Taschenlampe ist es gar nicht mehr so dunkel. 48 Bilder ab 3 Jahren, zu jedem ein kurzer Satz und eine Frage.",
+        "traurigkeit": "Lernolotls Luftballon ist geplatzt, er ist traurig. Dann kuschelt sich Kalli an ihn. 48 Bilder ab 3 Jahren, zu jedem ein kurzer Satz und eine Frage.",
+        "freude": "Wenn Lernolotl sich freut, tanzt er. Und was macht dein Kind? 48 Bilder ab 3 Jahren, zu jedem ein kurzer Satz und eine Frage.",
+        "mut": "Lernolotl traut sich ins Wasser und ist stolz auf sich. Wann war dein Kind schon einmal mutig? 48 Bilder ab 3 Jahren, zu jedem ein kurzer Satz und eine Frage."
+      }
     }
   ]
 }

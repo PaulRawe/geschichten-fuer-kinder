@@ -12,6 +12,9 @@ Liest scripts/book-config.json und:
 3. Fügt auf lernolotls-welt.html ein kompaktes "Bücherregal" mit allen Büchern
    (inkl. Schulstarter-Heft, das keine eigene Seite hat) ein.
 
+4. Seit 29.12.2026: Fügt unter passende Geschichten eine zweite, kleinere Box "Passend zum Ausmalen" ein
+   (book-config.json → "ausmalbuecher"; Seiten nach Anfang des Dateinamens, je Anfang ein eigener Satz).
+
 Idempotent: mehrfaches Ausführen überschreibt nur den Inhalt zwischen den Markern
 bzw. lässt bereits getauschte Bilder unangetastet. Sicher als GitHub Action nutzbar.
 """
@@ -30,6 +33,8 @@ SHELF_START = "<!-- LERNOLOTL-BOOKSHELF-START -->"
 SHELF_END = "<!-- LERNOLOTL-BOOKSHELF-END -->"
 
 RELATED_START = "<!-- LERNOLOTL-RELATED-START -->"
+AUSMAL_START = "<!-- LERNOLOTL-AUSMAL-START -->"
+AUSMAL_END = "<!-- LERNOLOTL-AUSMAL-END -->"
 
 
 def render_book_box(book: dict) -> str:
@@ -186,6 +191,50 @@ def update_welt_page(books: list[dict]) -> bool:
     return False
 
 
+def render_ausmal_box(buch: dict, text: str) -> str:
+    return f"""{AUSMAL_START}
+<style>
+.ll-ausmal{{max-width:900px;margin:0 auto 28px;background:#fff;border-radius:24px;box-shadow:0 12px 40px rgba(0,0,0,0.08);
+display:grid;grid-template-columns:130px 1fr;gap:24px;align-items:center;padding:22px 26px;font-family:'Nunito','Segoe UI',Verdana,sans-serif;text-align:left;}}
+.ll-ausmal img.cov{{width:100%;height:auto;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.2);display:block;}}
+.ll-ausmal .lab{{display:inline-block;background:#e8f4f8;color:#2f4657;font-size:.74em;font-weight:800;padding:5px 12px;border-radius:14px;margin-bottom:8px;}}
+.ll-ausmal h3{{font-size:1.2em;color:#232f3e;margin:0 0 6px;line-height:1.3;}}
+.ll-ausmal p{{color:#555;font-size:.94em;line-height:1.55;margin:0 0 14px;}}
+.ll-ausmal .kn{{display:flex;flex-wrap:wrap;gap:10px;}}
+.ll-ausmal .kn a{{font-weight:800;font-size:.9em;padding:10px 18px;border-radius:24px;text-decoration:none;background:#ff9900;color:#111;}}
+.ll-ausmal .kn a.zwei{{background:#fff;color:#2f4657;box-shadow:inset 0 0 0 2px #a8c5d9;}}
+@media (max-width:600px){{.ll-ausmal{{grid-template-columns:84px 1fr;gap:16px;padding:18px;align-items:start;}}.ll-ausmal .kn{{grid-column:1/-1;}}}}
+@media print{{.ll-ausmal{{display:none;}}}}
+</style>
+<section class="ll-ausmal">
+  <a href="/buecher/ausmalbuecher/#{buch['key']}"><img class="cov" src="{buch['cover']}" alt="Cover: {buch['title']}" width="640" height="905" loading="lazy"></a>
+  <div>
+    <span class="lab">Anzeige · Für Eltern: passend zum Ausmalen</span>
+    <h3>{buch['title']}</h3>
+    <p>{text}</p>
+    <div class="kn"><a href="{buch['amazon']}" target="_blank" rel="noopener sponsored">Bei Amazon ansehen</a><a class="zwei" href="{buch['probe']}" target="_blank">1 Ausmalbild kostenlos (PDF)</a></div>
+  </div>
+</section>
+{AUSMAL_END}"""
+
+
+def inject_ausmal(buecher: list[dict]) -> int:
+    geaendert = 0
+    for buch in buecher:
+        for anfang, text in buch["seiten"].items():
+            seiten = sorted(REPO_ROOT.glob(anfang + "*.html"))
+            if not seiten:
+                print(f"  [WARN] Keine Seite für '{anfang}'")
+            for pfad in seiten:
+                html = pfad.read_text(encoding="utf-8")
+                neu = upsert_between_markers(html, AUSMAL_START, AUSMAL_END, render_ausmal_box(buch, text), RELATED_START)
+                if neu != html:
+                    pfad.write_text(neu, encoding="utf-8")
+                    geaendert += 1
+    print(f"  [OK] {geaendert} Seiten mit Ausmalbuch-Box aktualisiert")
+    return geaendert
+
+
 def main() -> int:
     config = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
     books = config["books"]
@@ -202,6 +251,9 @@ def main() -> int:
 
     print("\n== Lernolotls Welt (Cover-Tausch + Bücherregal) ==")
     any_change |= update_welt_page(books)
+
+    print("\n== Ausmalbücher unter passenden Geschichten ==")
+    any_change |= inject_ausmal(config.get("ausmalbuecher", [])) > 0
 
     print("\nFertig." if any_change else "\nKeine Änderungen nötig (bereits aktuell).")
     return 0

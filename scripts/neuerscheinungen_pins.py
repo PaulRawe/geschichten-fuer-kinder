@@ -6,6 +6,7 @@ Ablauf bei jedem neuen Buch: siehe pins/LIESMICH.md, Abschnitt „Neues Buch ers
 
   SCHULE     je Heft 3 Pins (Cover, Blick ins Heft, Themen). Neues Heft: Block anhaengen, naechste BU-Nummern nehmen.
   ENTDECKER  je Band 1 Pin mit dem echten Cover, zur passenden Jahreszeit.
+  AUSMAL     je Ausmalbuch 4 Pins (Cover, Blick ins Buch, kostenloses Ausmalbild, Themen). Neuer Band: Block anhaengen.
 
 Das Datum ist ein Wunschtermin. Ist ein Pin noch nicht im Plan, rutscht er auf den naechsten Tag, an dem hoechstens
 MAX_AM_TAG Pins stehen und kein anderer Buch-Pin. Schon eingeplante Pins behalten ihr Datum.
@@ -96,8 +97,35 @@ ENTDECKER = {
 }
 
 
+# Reihe „Mein Ausmalbuch“ (29.12.2026). Ziel immer lernolotl.de/buecher/ausmalbuecher/#band
+A, AB, BILD = "https://www.lernolotl.de/buecher/ausmalbuecher/", "bilder/buecher/ausmalbuecher/", "bilderbuecher-gefuehle-familienalltag"
+AT = " Gedrucktes Buch bei Amazon, auf der Seite gibt es ein Ausmalbild kostenlos als PDF."
+HK, HI = "#Ausmalbuch #Kita #Kitastart #Ausmalbilder #Lernolotl", "#Ausmalbuch #GefühleKinder #Ausmalbilder #Kita #Lernolotl"
+FUESSE["ausmal"] = {"spruch": ["Malen, vorlesen,", "erzählen."], "zeile": "48 Bilder · 48 Sätze · 48 Fragen", "adresse": "lernolotl.de/buecher", "figur": "lernolotl-happy.png"}
+AUSMAL = [
+ dict(id="BU82", datum="2027-01-13", art="cover", feed=BILD, kopf="Ausmalbuch: Lernolotl in der Kita", unter="mit Fragen, die Kinder ins Erzählen bringen", bild=AB + "kita.webp", abzeichen="ab 3 Jahren", chips=["48 Bilder", "Satz zum Vorlesen", "Frage zum Erzählen"],
+      titel="Ausmalbuch Kita ab 3 Jahren – malen, vorlesen, erzählen", beschreibung="Morgenkreis, Bauecke, Spielplatz, Laternenfest: ein Kita-Tag zum Ausmalen. Zu jedem Bild gibt es einen kurzen Satz und eine Frage, zum Beispiel: Wer begrüßt dich in deiner Kita?" + AT, hashtags=HK, link=A + "#kita"),
+ dict(id="BU83", datum="2027-01-22", art="cover", feed=BILD, kopf="Ausmalbuch über Gefühle", unter="Lernolotl – Ich bin ich", bild=AB + "ich-bin-ich.webp", abzeichen="ab 3 Jahren", chips=["48 Bilder", "Freude, Wut, Angst, Mut", "mit Fragen"],
+      titel="Ausmalbuch Gefühle ab 3 Jahren: Freude, Wut, Angst und Mut", beschreibung="Zu jedem Gefühl ein großes Bild zum Ausmalen, ein kurzer Satz zum Vorlesen und eine Frage: Was macht dich wütend? Worauf bist du stolz? Dazu kleine Ideen, was in dem Moment hilft." + AT, hashtags=HI, link=A + "#ich-bin-ich"),
+ dict(id="BU84", datum="2027-02-10", art="cover", feed=BILD, kopf="Kostenloses Ausmalbild: langsam auspusten", unter="für Momente, in denen die Wut groß ist", bild=Q + "ausmal-ich-bin-ich-probe.webp", abzeichen="kostenlos", chips=["PDF zum Ausdrucken", "ohne Anmeldung", "ab 3 Jahren"],
+      titel="Ausmalbild Gefühle kostenlos: tief einatmen, langsam auspusten", beschreibung="Kannst du fünf Kerzen auspusten wie Lernolotl? Ein Ausmalbild zum Ausdrucken, das ihr gleich ausprobieren könnt. Kostenloses PDF ohne Anmeldung, auch für die Kita-Gruppe. Die Seite stammt aus dem Ausmalbuch „Lernolotl – Ich bin ich“.", hashtags=HI, link=A + "#probe"),
+ dict(id="BU85", datum="2027-02-24", art="einblick", feed=BILD, kopf="„Wie war’s in der Kita?“ – „Gut.“", unter="diese Fragen lassen sich leichter beantworten", seiten=[Q + "ausmal-kita-hallo.webp", Q + "ausmal-kita-auto.webp"], abzeichen="ab 3 Jahren", chips=["Bild ausmalen", "Satz vorlesen", "Frage stellen"],
+      titel="Vom Kita-Tag erzählen: Ausmalbilder mit Fragen ab 3 Jahren", beschreibung="Wer begrüßt dich in deiner Kita? Was könnt ihr tun, wenn zwei dasselbe wollen? Beim Ausmalen fällt vielen Kindern das Erzählen leichter. 48 Bilder rund um den Kita-Tag." + AT, hashtags=HK, link=A + "#kita"),
+ dict(id="BU86", datum="2027-03-10", art="einblick", feed=BILD, kopf="Über Wut und Angst reden – mit Stiften", unter="ein Blick ins Ausmalbuch „Ich bin ich“", seiten=[Q + "ausmal-ich-wut.webp", Q + "ausmal-ich-angst.webp"], abzeichen="ab 3 Jahren", chips=["Bild ausmalen", "Satz vorlesen", "Frage stellen"],
+      titel="Mit Kindern über Wut und Angst reden: Ausmalbilder mit Fragen", beschreibung="„Mein Turm ist umgefallen! Ich bin wütend!“ Dein Kind malt, du liest vor und fragst nach. Danach pustet Lernolotl langsam aus und baut neu." + AT, hashtags=HI, link=A + "#ich-bin-ich"),
+ dict(id="BU87", datum="2027-05-15", art="themen", feed=BILD, kopf="Gefühle benennen: Sätze für Kinder ab 3", unter="zum Vorlesen und Ausmalen", bild=AB + "ich-bin-ich.webp", abzeichen="ab 3 Jahren", chips=["48 Bilder", "großes A4-Format", "mit Fragen"], vorspann="Das kann dein Kind selbst sagen:", hinweis="Zu jedem Satz: ein Ausmalbild + eine Frage",
+      themen=["Ich bin wütend!", "Stopp! Das möchte ich nicht.", "Kannst du mir helfen?", "Ich bin stolz auf mich!"], titel="Gefühle benennen lernen: einfache Sätze für Kinder ab 3 Jahren", beschreibung="Kurze Sätze, die Kinder im Alltag selbst benutzen können, wenn sie wütend sind, Hilfe brauchen oder Stopp sagen wollen. Im Ausmalbuch „Lernolotl – Ich bin ich“ gehört zu jedem Satz ein Bild." + AT, hashtags=HI, link=A + "#ich-bin-ich"),
+ dict(id="BU88", datum="2027-06-30", art="cover", feed=BILD, kopf="Kostenloses Ausmalbild zum Kita-Start", unter="Guten Morgen! Lernolotl kommt in der Kita an", bild=Q + "ausmal-kita-probe.webp", abzeichen="kostenlos", chips=["PDF zum Ausdrucken", "ohne Anmeldung", "ab 3 Jahren"],
+      titel="Ausmalbild Kita-Start kostenlos ausdrucken (PDF)", beschreibung="Wem winkst du morgens zum Abschied? Ein Ausmalbild für die Tage vor dem Kita-Start, mit einem Satz zum Vorlesen und einer Frage. Kostenloses PDF ohne Anmeldung, auch für die Kita-Gruppe. Die Seite stammt aus dem Ausmalbuch „Lernolotl in der Kita“.", hashtags=HK, link=A + "#probe"),
+ dict(id="BU89", datum="2027-07-14", art="themen", feed=BILD, kopf="Bald in die Kita? Das passiert dort", unter="in Ruhe anschauen, bevor es losgeht", bild=AB + "kita.webp", abzeichen="Kita-Start", chips=["48 Bilder", "großes A4-Format", "mit Fragen"], vorspann="Das malt ihr zusammen aus:", hinweis="Zu jedem Bild: ein Satz + eine Frage",
+      themen=["Ankommen und Garderobe", "Morgenkreis", "Spielen und Frühstücken", "Abgeholt werden"], titel="Kita-Eingewöhnung vorbereiten: den Kita-Tag ausmalen", beschreibung="Was passiert in der Kita eigentlich den ganzen Tag? Vor der Eingewöhnung könnt ihr euch den Ablauf Bild für Bild anschauen, ausmalen und darüber reden. Kleines Geschenk zum Kita-Start." + AT, hashtags=HK, link=A + "#kita"),
+]
+for _p in AUSMAL:
+    _p.update(fuss="ausmal", fuer="für Eltern", marke="Lernolotl Ausmalbuch")
+
+
 def liste():
-    aus = []
+    aus = [dict(p) for p in AUSMAL]
     for (nr, datum, art, feed, kopf, unter, bilder, abz, chips, themen, titel, text, tags, seite, fuer) in SCHULE:
         aus.append(dict(id=nr, datum=datum, art=art, feed=feed, fuss="schule", fuer=fuer, marke="Lernolotl DaZ-Heft" if seite == Z2 else "Lernolotl Übungsheft", kopf=kopf, unter=unter, bild=bilder[0], seiten=bilder,
                         abzeichen=abz, chips=chips, themen=themen, titel=titel, beschreibung=text, hashtags=tags, link=HEFT + seite + "/"))
@@ -115,15 +143,15 @@ def main():
     alt = {p["id"]: p["datum"] for p in plan["pins"]}
     meine = {p["id"] for p in liste()}
     rest = [p for p in plan["pins"] if p["id"] not in meine]
-    am_tag = collections.Counter(p["datum"] for p in rest)
-    buchtage = {p["datum"] for p in rest if p["id"].startswith("BU")}
+    am_tag = collections.Counter(p["datum"] for p in plan["pins"])
+    buchtage = {p["datum"] for p in plan["pins"] if p["id"].startswith("BU")}
     neu = []
     for p in liste():
         assert len(p["titel"]) <= 100 and len(p["beschreibung"]) + 2 + len(p["hashtags"]) <= 500, (p["id"], len(p["beschreibung"]) + len(p["hashtags"]))
         tag = dt.date.fromisoformat(alt.get(p["id"], p["datum"]))
         while p["id"] not in alt and (am_tag[tag.isoformat()] >= MAX_AM_TAG or tag.isoformat() in buchtage):
             tag += dt.timedelta(days=1)
-        d = tag.isoformat(); am_tag[d] += 1; buchtage.add(d)
+        d = tag.isoformat(); am_tag[d] += p["id"] not in alt; buchtage.add(d)
         pfad = f"pins/bilder/{p['id']}.jpg"
         bp.pin_bauen(p, FUESSE, os.getcwd()).save(pfad, "JPEG", quality=84, progressive=True)
         neu.append({"id": p["id"], "gruppe": "buecher", "pinnwand": namen[p["feed"]], "feed": p["feed"], "titel": p["titel"], "beschreibung": p["beschreibung"], "hashtags": p["hashtags"],
